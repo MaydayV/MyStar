@@ -87,7 +87,12 @@ async function fetchStarsByApi(username) {
     page += 1;
   }
 
-  return all.map((item) => item.repo || item);
+  return all.map((item) => {
+    if (item.repo) {
+      return { ...item.repo, starred_at: item.starred_at };
+    }
+    return item;
+  });
 }
 
 async function fetchStarsByScrape(username) {
@@ -151,7 +156,7 @@ async function main() {
       topics: repo.topics || [],
       homepage: repo.homepage || "",
       updatedAt: repo.updated_at,
-      starredAt: repo.updated_at,
+      starredAt: repo.starred_at || repo.updated_at,
       category,
     };
   });

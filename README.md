@@ -31,9 +31,11 @@ npm run dev
 
 在 GitHub 仓库 Secrets 添加：
 
-- `STAR_SYNC_TOKEN`: GitHub Personal Access Token（建议只给 `public_repo`）
+- `STAR_SYNC_TOKEN`: GitHub Personal Access Token
+  - 只同步公开 Star：classic token 可给 `public_repo`
+  - 同步私有仓库 Star：classic token 需要 `repo` 权限，fine-grained token 需要覆盖对应私有仓库
 
-> 注：不配 token 也可运行，但有 API 频率限制。
+> 注：不配 token 也可运行，但有 API 频率限制。私有仓库会写入 `src/data/repos.json`，公开部署前请确认是否可以展示。
 
 ## 部署到 Vercel
 
