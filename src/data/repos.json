@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T13:31:26.639Z",
+  "generatedAt": "2026-12-31T22:52:46.749Z",
   "username": "MaydayV",
   "total": 651,
   "categories": [
@@ -22,8 +22,8 @@
       "htmlUrl": "https://github.com/openclaw/openclaw",
       "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
       "language": "TypeScript",
-      "stars": 397187,
-      "forks": 83335,
+      "stars": 397207,
+      "forks": 83347,
       "topics": [
         "ai",
         "assistant",
@@ -34,7 +34,7 @@
         "personal"
       ],
       "homepage": "https://openclaw.ai",
-      "updatedAt": "2026-12-31T13:30:22Z",
+      "updatedAt": "2026-12-31T22:35:18Z",
       "starredAt": "2026-01-25T13:08:12Z",
       "category": "AI"
     },
@@ -46,8 +46,8 @@
       "htmlUrl": "https://github.com/obra/superpowers",
       "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
-      "stars": 346447,
-      "forks": 30690,
+      "stars": 346558,
+      "forks": 30704,
       "topics": [
         "ai",
         "brainstorming",
@@ -59,7 +59,7 @@
         "superpowers"
       ],
       "homepage": "",
-      "updatedAt": "2026-12-31T13:29:41Z",
+      "updatedAt": "2026-12-31T22:46:07Z",
       "starredAt": "2026-02-05T11:25:41Z",
       "category": "AI"
     },
@@ -71,8 +71,8 @@
       "htmlUrl": "https://github.com/affaan-m/ECC",
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
       "language": "JavaScript",
-      "stars": 332494,
-      "forks": 48359,
+      "stars": 332690,
+      "forks": 48388,
       "topics": [
         "ai-agents",
         "anthropic",
@@ -84,7 +84,7 @@
         "productivity"
       ],
       "homepage": "https://ecc.tools",
-      "updatedAt": "2026-12-31T13:29:34Z",
+      "updatedAt": "2026-12-31T22:43:59Z",
       "starredAt": "2026-01-28T08:24:35Z",
       "category": "AI"
     },
@@ -96,8 +96,8 @@
       "htmlUrl": "https://github.com/deepseek-ai/deepseek-harness",
       "description": "DeepSeek Harness: Everything is a Plugin.",
       "language": "TypeScript",
-      "stars": 303256,
-      "forks": 38234,
+      "stars": 303384,
+      "forks": 38248,
       "topics": [
         "ai-agents",
         "cordis",
@@ -105,7 +105,7 @@
         "dsh-plugin"
       ],
       "homepage": "https://deepseek.com/harness",
-      "updatedAt": "2026-12-31T13:30:11Z",
+      "updatedAt": "2026-12-31T22:45:05Z",
       "starredAt": "2026-08-13T13:06:40Z",
       "category": "AI"
     },
@@ -117,8 +117,8 @@
       "htmlUrl": "https://github.com/NousResearch/hermes-agent",
       "description": "The agent that grows with you",
       "language": "Python",
-      "stars": 278487,
-      "forks": 64002,
+      "stars": 278570,
+      "forks": 64033,
       "topics": [
         "ai",
         "ai-agent",
@@ -135,7 +135,7 @@
         "openai"
       ],
       "homepage": "https://hermesagent.com",
-      "updatedAt": "2026-12-31T13:27:05Z",
+      "updatedAt": "2026-12-31T22:48:40Z",
       "starredAt": "2026-04-11T11:27:57Z",
       "category": "AI"
     },
@@ -147,11 +147,11 @@
       "htmlUrl": "https://github.com/anomalyco/opencode",
       "description": "The open source coding agent.",
       "language": "Rust",
-      "stars": 238200,
-      "forks": 33067,
+      "stars": 238341,
+      "forks": 33090,
       "topics": [],
       "homepage": "https://opencode.ai",
-      "updatedAt": "2026-12-31T13:29:53Z",
+      "updatedAt": "2026-12-31T22:47:59Z",
       "starredAt": "2026-01-26T12:25:45Z",
       "category": "AI"
     },
@@ -163,8 +163,8 @@
       "htmlUrl": "https://github.com/stablyai/orca",
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
-      "stars": 227678,
-      "forks": 14884,
+      "stars": 228231,
+      "forks": 14931,
       "topics": [
         "ade",
         "agent-ide",
@@ -188,7 +188,7 @@
         "yc-backed"
       ],
       "homepage": "https://orca.dev",
-      "updatedAt": "2026-12-31T13:30:44Z",
+      "updatedAt": "2026-12-31T22:51:33Z",
       "starredAt": "2026-07-13T02:30:56Z",
       "category": "AI"
     },
@@ -200,8 +200,8 @@
       "htmlUrl": "https://github.com/DietrichGebert/ponytail",
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
       "language": "JavaScript",
-      "stars": 223023,
-      "forks": 13306,
+      "stars": 223210,
+      "forks": 13324,
       "topics": [
         "agent-skills",
         "ai-agents",
@@ -215,7 +215,7 @@
         "yagni"
       ],
       "homepage": "https://ponytail.dev",
-      "updatedAt": "2026-12-31T13:30:14Z",
+      "updatedAt": "2026-12-31T22:52:11Z",
       "starredAt": "2026-11-28T01:37:45Z",
       "category": "AI"
     },
@@ -227,8 +227,8 @@
       "htmlUrl": "https://github.com/n8n-io/n8n",
       "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
       "language": "TypeScript",
-      "stars": 216121,
-      "forks": 62062,
+      "stars": 216155,
+      "forks": 62076,
       "topics": [
         "ai",
         "apis",
@@ -252,7 +252,7 @@
         "workflow-automation"
       ],
       "homepage": "https://n8n.io",
-      "updatedAt": "2026-12-31T13:26:39Z",
+      "updatedAt": "2026-12-31T22:46:18Z",
       "starredAt": "2025-06-13T07:36:28Z",
       "category": "AI"
     },
@@ -265,10 +265,10 @@
       "description": "Python - 100天从新手到大师",
       "language": "Jupyter Notebook",
       "stars": 188263,
-      "forks": 55506,
+      "forks": 55505,
       "topics": [],
       "homepage": "",
-      "updatedAt": "2026-12-31T13:28:51Z",
+      "updatedAt": "2026-12-31T18:48:00Z",
       "starredAt": "2020-03-18T04:49:50Z",
       "category": "Other"
     },
@@ -280,11 +280,11 @@
       "htmlUrl": "https://github.com/msitarzewski/agency-agents",
       "description": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.",
       "language": "Shell",
-      "stars": 179255,
-      "forks": 29284,
+      "stars": 179291,
+      "forks": 29293,
       "topics": [],
       "homepage": "",
-      "updatedAt": "2026-12-31T13:10:40Z",
+      "updatedAt": "2026-12-31T22:15:38Z",
       "starredAt": "2026-03-13T15:23:59Z",
       "category": "AI"
     },
@@ -296,7 +296,7 @@
       "htmlUrl": "https://github.com/clash-verge-rev/clash-verge-rev",
       "description": "A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience. DESKTOP devices only. ",
       "language": "Rust",
-      "stars": 169322,
+      "stars": 169390,
       "forks": 12057,
       "topics": [
         "clash",
@@ -309,7 +309,7 @@
         "windows"
       ],
       "homepage": "https://www.clashverge.dev",
-      "updatedAt": "2026-12-31T13:18:50Z",
+      "updatedAt": "2026-12-31T22:26:34Z",
       "starredAt": "2024-11-29T08:12:44Z",
       "category": "AI"
     },
@@ -321,8 +321,8 @@
       "htmlUrl": "https://github.com/langgenius/dify",
       "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
       "language": "Python",
-      "stars": 164033,
-      "forks": 26074,
+      "stars": 164046,
+      "forks": 26079,
       "topics": [
         "agent",
         "agentic-ai",
@@ -344,7 +344,7 @@
         "workflow"
       ],
       "homepage": "https://dify.ai",
-      "updatedAt": "2026-12-31T13:25:28Z",
+      "updatedAt": "2026-12-31T22:52:04Z",
       "starredAt": "2023-06-21T07:27:15Z",
       "category": "AI"
     },
@@ -356,8 +356,8 @@
       "htmlUrl": "https://github.com/open-webui/open-webui",
       "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
       "language": "Svelte",
-      "stars": 162593,
-      "forks": 23543,
+      "stars": 162621,
+      "forks": 23545,
       "topics": [
         "ai",
         "llm",
@@ -376,7 +376,7 @@
         "webui"
       ],
       "homepage": "https://openwebui.com",
-      "updatedAt": "2026-12-31T13:06:14Z",
+      "updatedAt": "2026-12-31T22:29:06Z",
       "starredAt": "2025-10-22T10:07:23Z",
       "category": "AI"
     },
@@ -388,8 +388,8 @@
       "htmlUrl": "https://github.com/github/spec-kit",
       "description": "💫 Toolkit to help you get started with SDD or any other process!",
       "language": "Python",
-      "stars": 157728,
-      "forks": 14134,
+      "stars": 157770,
+      "forks": 14138,
       "topics": [
         "ai",
         "copilot",
@@ -400,7 +400,7 @@
         "spec-driven"
       ],
       "homepage": "https://github.github.com/spec-kit/",
-      "updatedAt": "2026-12-31T13:03:52Z",
+      "updatedAt": "2026-12-31T22:39:41Z",
       "starredAt": "2026-01-09T15:31:03Z",
       "category": "AI"
     },
@@ -412,8 +412,8 @@
       "htmlUrl": "https://github.com/Comfy-Org/ComfyUI",
       "description": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.",
       "language": "Python",
-      "stars": 154086,
-      "forks": 18644,
+      "stars": 154129,
+      "forks": 18653,
       "topics": [
         "ai",
         "comfy",
@@ -423,7 +423,7 @@
         "stable-diffusion"
       ],
       "homepage": "https://www.comfy.org/",
-      "updatedAt": "2026-12-31T13:23:38Z",
+      "updatedAt": "2026-12-31T22:17:46Z",
       "starredAt": "2025-09-26T15:51:57Z",
       "category": "AI"
     },
@@ -435,8 +435,8 @@
       "htmlUrl": "https://github.com/garrytan/gstack",
       "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
       "language": "TypeScript",
-      "stars": 146653,
-      "forks": 21583,
+      "stars": 146689,
+      "forks": 21589,
       "topics": [
         "agent-skills",
         "ai-agents",
@@ -445,7 +445,7 @@
         "codex"
       ],
       "homepage": "",
-      "updatedAt": "2026-12-31T13:29:28Z",
+      "updatedAt": "2026-12-31T22:43:05Z",
       "starredAt": "2026-04-28T06:00:27Z",
       "category": "AI"
     },
@@ -457,8 +457,8 @@
       "htmlUrl": "https://github.com/microsoft/PowerToys",
       "description": "Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows",
       "language": "C",
-      "stars": 143345,
-      "forks": 8815,
+      "stars": 143357,
+      "forks": 8816,
       "topics": [
         "advanced-paste",
         "color-picker",
@@ -474,7 +474,7 @@
         "windows-11"
       ],
       "homepage": "",
-      "updatedAt": "2026-12-31T13:24:18Z",
+      "updatedAt": "2026-12-31T21:49:37Z",
       "starredAt": "2022-07-16T10:50:01Z",
       "category": "Other"
     },
@@ -486,8 +486,8 @@
       "htmlUrl": "https://github.com/pbakaus/impeccable",
       "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
       "language": "Rust",
-      "stars": 134481,
-      "forks": 8230,
+      "stars": 134658,
+      "forks": 8247,
       "topics": [
         "agent-skills",
         "ai",
@@ -496,7 +496,7 @@
         "slop"
       ],
       "homepage": "https://impeccable.style",
-      "updatedAt": "2026-12-31T13:30:14Z",
+      "updatedAt": "2026-12-31T22:51:39Z",
       "starredAt": "2026-03-09T10:10:12Z",
       "category": "AI"
     },
@@ -508,8 +508,8 @@
       "htmlUrl": "https://github.com/shadcn-ui/ui",
       "description": "Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize, extend, and make your own.",
       "language": "TypeScript",
-      "stars": 132137,
-      "forks": 11254,
+      "stars": 132171,
+      "forks": 11264,
       "topics": [
         "ai",
         "base-ui",
@@ -530,7 +530,7 @@
         "vite"
       ],
       "homepage": "https://ui.shadcn.com",
-      "updatedAt": "2026-12-31T13:08:05Z",
+      "updatedAt": "2026-12-31T22:33:55Z",
       "starredAt": "2024-11-28T16:44:10Z",
       "category": "AI"
     },
@@ -542,11 +542,11 @@
       "htmlUrl": "https://github.com/earendil-works/pi",
       "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
       "language": "TypeScript",
-      "stars": 130843,
-      "forks": 17072,
+      "stars": 130907,
+      "forks": 17078,
       "topics": [],
       "homepage": "",
-      "updatedAt": "2026-12-31T13:21:39Z",
+      "updatedAt": "2026-12-31T22:51:58Z",
       "starredAt": "2026-12-01T05:18:41Z",
       "category": "AI"
     },
@@ -558,8 +558,8 @@
       "htmlUrl": "https://github.com/JuliusBrussee/caveman",
       "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
       "language": "Go",
-      "stars": 129698,
-      "forks": 7611,
+      "stars": 129750,
+      "forks": 7617,
       "topics": [
         "ai",
         "anthropic",
@@ -573,7 +573,7 @@
         "tokens"
       ],
       "homepage": "https://docs.caveman.so/caveman",
-      "updatedAt": "2026-12-31T13:28:05Z",
+      "updatedAt": "2026-12-31T22:52:38Z",
       "starredAt": "2026-04-14T10:44:08Z",
       "category": "AI"
     },
@@ -585,8 +585,8 @@
       "htmlUrl": "https://github.com/mrdoob/three.js",
       "description": "JavaScript 3D Library.",
       "language": "JavaScript",
-      "stars": 123625,
-      "forks": 37664,
+      "stars": 123678,
+      "forks": 37679,
       "topics": [
         "3d",
         "augmented-reality",
@@ -602,7 +602,7 @@
         "webxr"
       ],
       "homepage": "https://threejs.org/",
-      "updatedAt": "2026-12-31T13:19:49Z",
+      "updatedAt": "2026-12-31T22:38:08Z",
       "starredAt": "2023-07-06T09:41:37Z",
       "category": "Backend"
     },
@@ -614,8 +614,8 @@
       "htmlUrl": "https://github.com/pingdotgg/t3code",
       "description": "The best way to control Claude Code, Codex and more from any computer or phone",
       "language": "TypeScript",
-      "stars": 119046,
-      "forks": 19365,
+      "stars": 119501,
+      "forks": 19410,
       "topics": [
         "agent-orchestration",
         "agents",
@@ -627,7 +627,7 @@
         "vibe-coding"
       ],
       "homepage": "https://t3.codes",
-      "updatedAt": "2026-12-31T13:29:32Z",
+      "updatedAt": "2026-12-31T22:50:08Z",
       "starredAt": "2026-11-23T07:52:51Z",
       "category": "AI"
     },
@@ -639,7 +639,7 @@
       "htmlUrl": "https://github.com/nexu-io/open-design",
       "description": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace.",
       "language": "TypeScript",
-      "stars": 114223,
+      "stars": 114255,
       "forks": 12741,
       "topics": [
         "agent-skills",
@@ -664,7 +664,7 @@
         "vibe-coding"
       ],
       "homepage": "https://open-design.ai",
-      "updatedAt": "2026-12-31T13:29:34Z",
+      "updatedAt": "2026-12-31T22:45:01Z",
       "starredAt": "2026-11-17T14:01:36Z",
       "category": "AI"
     },
@@ -676,8 +676,8 @@
       "htmlUrl": "https://github.com/hacksider/Deep-Live-Cam",
       "description": "real time face swap and one-click video deepfake with only a single image",
       "language": "Python",
-      "stars": 103666,
-      "forks": 14998,
+      "stars": 103675,
+      "forks": 15000,
       "topics": [
         "ai",
         "ai-deep-fake",
@@ -699,7 +699,7 @@
         "webcamera"
       ],
       "homepage": "https://deeplivecam.net/",
-      "updatedAt": "2026-12-31T13:21:24Z",
+      "updatedAt": "2026-12-31T22:34:36Z",
       "starredAt": "2026-04-04T17:55:59Z",
       "category": "AI"
     },
@@ -711,8 +711,8 @@
       "htmlUrl": "https://github.com/louislam/uptime-kuma",
       "description": "A fancy self-hosted monitoring tool",
       "language": "JavaScript",
-      "stars": 96127,
-      "forks": 9025,
+      "stars": 96135,
+      "forks": 9022,
       "topics": [
         "docker",
         "monitor",
@@ -728,7 +728,7 @@
         "websocket"
       ],
       "homepage": "https://uptime.kuma.pet",
-      "updatedAt": "2026-12-31T13:22:50Z",
+      "updatedAt": "2026-12-31T21:33:11Z",
       "starredAt": "2024-04-10T12:13:08Z",
       "category": "Backend"
     },
@@ -740,8 +740,8 @@
       "htmlUrl": "https://github.com/rtk-ai/rtk",
       "description": "CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies",
       "language": "Rust",
-      "stars": 91958,
-      "forks": 5981,
+      "stars": 92000,
+      "forks": 5984,
       "topics": [
         "agentic-coding",
         "ai-coding",
@@ -758,7 +758,7 @@
         "token-optimization"
       ],
       "homepage": "https://www.rtk-ai.app",
-      "updatedAt": "2026-12-31T13:23:08Z",
+      "updatedAt": "2026-12-31T22:50:55Z",
       "starredAt": "2026-04-16T13:26:44Z",
       "category": "AI"
     },
@@ -770,8 +770,8 @@
       "htmlUrl": "https://github.com/ChatGPTNextWeb/NextChat",
       "description": "✨ Zero-config AI chat assistant. No API key needed — sign up and instantly chat with GPT-5, Claude 4, Gemini 2.5, DeepSeek & 100+ top models. Pay-as-you-go saves you more. Available on Web, iOS, macOS, Android, Linux, Windows.",
       "language": "TypeScript",
-      "stars": 88961,
-      "forks": 58032,
+      "stars": 88969,
+      "forks": 58027,
       "topics": [
         "calclaude",
         "claude",
@@ -793,7 +793,7 @@
         "webui"
       ],
       "homepage": "https://nextchat.club",
-      "updatedAt": "2026-12-31T11:25:06Z",
+      "updatedAt": "2026-12-31T21:45:35Z",
       "starredAt": "2023-04-11T10:37:13Z",
       "category": "AI"
     },
@@ -805,8 +805,8 @@
       "htmlUrl": "https://github.com/hugohe3/ppt-master",
       "description": "AI turns documents or topics into real, native PowerPoint decks—with native shapes, transitions and animations, data-backed charts and tables on demand, audio narration from speaker notes, and support for your own .pptx templates. · by Hugo He",
       "language": "Python",
-      "stars": 87921,
-      "forks": 6742,
+      "stars": 87941,
+      "forks": 6744,
       "topics": [
         "ai-agent",
         "aippt",
@@ -820,7 +820,7 @@
         "slides"
       ],
       "homepage": "https://hugohe3.github.io/ppt-master-examples/",
-      "updatedAt": "2026-12-31T13:29:21Z",
+      "updatedAt": "2026-12-31T22:22:25Z",
       "starredAt": "2026-06-26T07:43:02Z",
       "category": "AI"
     },
@@ -832,8 +832,8 @@
       "htmlUrl": "https://github.com/lobehub/lobehub",
       "description": "🤯 LobeHub - Super-Agents on Your Team. Add super-agents to the chats your team already uses.They take on work by themselves and get better every week.",
       "language": "TypeScript",
-      "stars": 87034,
-      "forks": 16516,
+      "stars": 87036,
+      "forks": 16519,
       "topics": [
         "agent",
         "agent-collaboration",
@@ -847,7 +847,7 @@
         "task-management"
       ],
       "homepage": "https://lobehub.com",
-      "updatedAt": "2026-12-31T13:03:20Z",
+      "updatedAt": "2026-12-31T22:44:39Z",
       "starredAt": "2024-03-08T10:55:20Z",
       "category": "AI"
     },
@@ -859,8 +859,8 @@
       "htmlUrl": "https://github.com/obsproject/obs-studio",
       "description": "OBS Studio - Free and open source software for live streaming and screen recording",
       "language": "C",
-      "stars": 82061,
-      "forks": 11783,
+      "stars": 82071,
+      "forks": 11787,
       "topics": [
         "c",
         "c-plus-plus",
@@ -875,7 +875,7 @@
         "youtube-live"
       ],
       "homepage": "https://obsproject.com",
-      "updatedAt": "2026-12-31T13:04:45Z",
+      "updatedAt": "2026-12-31T21:50:59Z",
       "starredAt": "2026-01-27T17:50:45Z",
       "category": "Other"
     },
@@ -887,11 +887,11 @@
       "htmlUrl": "https://github.com/colbymchenry/codegraph",
       "description": "Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGravity, Kiro, CoPilot, and Hermes Agent — fewer tokens, fewer tool calls, 100% local",
       "language": "TypeScript",
-      "stars": 81547,
-      "forks": 5460,
+      "stars": 81563,
+      "forks": 5462,
       "topics": [],
       "homepage": "https://colbymchenry.github.io/codegraph/",
-      "updatedAt": "2026-12-31T13:18:57Z",
+      "updatedAt": "2026-12-31T22:36:24Z",
       "starredAt": "2026-06-07T00:17:45Z",
       "category": "AI"
     },
@@ -903,11 +903,11 @@
       "htmlUrl": "https://github.com/eternity4719/HowToLiveBetter",
       "description": "高性价比人生指南: 长寿防病、急救、省钱理财、法律红线、失业与工伤、医保社保、恋爱婚育、怀孕育儿、创业与做平台合规、出国与技能。每条写明成本、收益、证据等级和原始出处，只引期刊论文与官方文件。",
       "language": "HTML",
-      "stars": 80538,
-      "forks": 7140,
+      "stars": 80550,
+      "forks": 7139,
       "topics": [],
       "homepage": "https://eternity4719.github.io/HowToLiveBetter/",
-      "updatedAt": "2026-12-31T13:23:17Z",
+      "updatedAt": "2026-12-31T22:19:31Z",
       "starredAt": "2026-10-26T12:56:11Z",
       "category": "Data"
     },
@@ -919,8 +919,8 @@
       "htmlUrl": "https://github.com/concord-net/FlClash",
       "description": "A multi-platform proxy client based on ClashMeta,simple and easy to use, open-source and ad-free.",
       "language": "Dart",
-      "stars": 74892,
-      "forks": 4992,
+      "stars": 74963,
+      "forks": 5000,
       "topics": [
         "clash",
         "clash-meta",
@@ -933,7 +933,7 @@
         "vpn"
       ],
       "homepage": "https://concord-net.github.io/FlClash/",
-      "updatedAt": "2026-12-31T13:30:10Z",
+      "updatedAt": "2026-12-31T22:40:04Z",
       "starredAt": "2025-12-17T11:54:18Z",
       "category": "Mobile"
     },
@@ -945,8 +945,8 @@
       "htmlUrl": "https://github.com/binary-husky/gpt_academic",
       "description": "为GPT/GLM等LLM大语言模型提供实用化交互接口，特别优化论文阅读/润色/写作体验，模块化设计，支持自定义快捷按钮&函数插件，支持Python和C++等项目剖析&自译解功能，PDF/LaTex论文翻译&总结功能，支持并行问询多种LLM模型，支持chatglm3等本地模型。接入通义千问, deepseekcoder, 讯飞星火, 文心一言, llama2, rwkv, claude2, moss等。",
       "language": "Python",
-      "stars": 71813,
-      "forks": 8245,
+      "stars": 71814,
+      "forks": 8244,
       "topics": [
         "academic",
         "chatglm-6b",
@@ -955,7 +955,7 @@
         "large-language-models"
       ],
       "homepage": "https://github.com/binary-husky/gpt_academic/wiki/online",
-      "updatedAt": "2026-12-31T12:19:11Z",
+      "updatedAt": "2026-12-31T18:58:47Z",
       "starredAt": "2023-09-01T05:55:04Z",
       "category": "AI"
     },
@@ -967,8 +967,8 @@
       "htmlUrl": "https://github.com/code-yeongyu/oh-my-openagent",
       "description": "OmO: Just type \"mass ulw\" keyword with your prompt. Now you are the master of graph engineering.",
       "language": "TypeScript",
-      "stars": 71675,
-      "forks": 5865,
+      "stars": 71676,
+      "forks": 5867,
       "topics": [
         "ai",
         "ai-agents",
@@ -987,7 +987,7 @@
         "typescript"
       ],
       "homepage": "https://omo.dev",
-      "updatedAt": "2026-12-31T13:03:59Z",
+      "updatedAt": "2026-12-31T20:59:45Z",
       "starredAt": "2026-05-30T16:08:33Z",
       "category": "AI"
     },
@@ -999,8 +999,8 @@
       "htmlUrl": "https://github.com/Gathin23/cleanyourtv",
       "description": "Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.",
       "language": "Python",
-      "stars": 67882,
-      "forks": 9097,
+      "stars": 67942,
+      "forks": 9104,
       "topics": [
         "adb",
         "adblock",
@@ -1021,7 +1021,7 @@
         "xiaomi"
       ],
       "homepage": "https://cleanyour.tv",
-      "updatedAt": "2026-12-31T13:25:43Z",
+      "updatedAt": "2026-12-31T22:30:15Z",
       "starredAt": "2026-10-23T06:45:46Z",
       "category": "Backend"
     },
@@ -1033,7 +1033,7 @@
       "htmlUrl": "https://github.com/meta/docusaurus",
       "description": "Easy to maintain open source documentation websites.",
       "language": "TypeScript",
-      "stars": 67034,
+      "stars": 67037,
       "forks": 10169,
       "topics": [
         "documentation",
@@ -1044,7 +1044,7 @@
         "website"
       ],
       "homepage": "https://docusaurus.io",
-      "updatedAt": "2026-12-31T11:28:49Z",
+      "updatedAt": "2026-12-31T21:33:12Z",
       "starredAt": "2023-04-26T06:48:04Z",
       "category": "AI"
     },
@@ -1056,8 +1056,8 @@
       "htmlUrl": "https://github.com/bilibili/GPT-SoVITS",
       "description": "1 min voice data can also be used to train a good TTS model! (few shot voice cloning)",
       "language": "Python",
-      "stars": 66046,
-      "forks": 6991,
+      "stars": 66058,
+      "forks": 6994,
       "topics": [
         "text-to-speech",
         "tts",
@@ -1067,7 +1067,7 @@
         "voice-cloning"
       ],
       "homepage": "",
-      "updatedAt": "2026-12-31T13:30:31Z",
+      "updatedAt": "2026-12-31T21:37:47Z",
       "starredAt": "2024-09-16T12:30:06Z",
       "category": "AI"
     },
@@ -1079,8 +1079,8 @@
       "htmlUrl": "https://github.com/tw93/Pake",
       "description": "Turn any website into a lightweight desktop app with one command, on macOS, Windows and Linux.",
       "language": "Rust",
-      "stars": 64905,
-      "forks": 13212,
+      "stars": 64918,
+      "forks": 13213,
       "topics": [
         "chatgpt",
         "claude",
@@ -1102,7 +1102,7 @@
         "youtube"
       ],
       "homepage": "https://pake.run",
-      "updatedAt": "2026-12-31T12:59:08Z",
+      "updatedAt": "2026-12-31T22:29:10Z",
       "starredAt": "2023-05-13T10:37:13Z",
       "category": "AI"
     },
@@ -1115,14 +1115,14 @@
       "description": "👩🏿‍💻👨🏾‍💻👩🏼‍💻👨🏽‍💻👩🏻‍💻中国独立开发者项目列表 -- 分享大家都在做什么",
       "language": "",
       "stars": 63051,
-      "forks": 5823,
+      "forks": 5824,
       "topics": [
         "china",
         "indie",
         "indie-developer"
       ],
       "homepage": "",
-      "updatedAt": "2026-12-31T12:02:25Z",
+      "updatedAt": "2026-12-31T21:12:58Z",
       "starredAt": "2023-06-30T10:53:22Z",
       "category": "Other"
     },
@@ -1134,8 +1134,8 @@
       "htmlUrl": "https://github.com/twentyhq/twenty",
       "description": "The open alternative to Salesforce, designed for AI.",
       "language": "TypeScript",
-      "stars": 62989,
-      "forks": 10630,
+      "stars": 63006,
+      "forks": 10632,
       "topics": [
         "crm",
         "crm-system",
@@ -1156,7 +1156,7 @@
         "web"
       ],
       "homepage": "https://twenty.com",
-      "updatedAt": "2026-12-31T13:14:27Z",
+      "updatedAt": "2026-12-31T21:56:24Z",
       "starredAt": "2025-01-03T14:56:54Z",
       "category": "AI"
     },
@@ -1168,8 +1168,8 @@
       "htmlUrl": "https://github.com/router-for-me/CLIProxyAPI",
       "description": "Wrap Antigravity, ChatGPT Codex, Claude Code, Grok Build, Muse Code, Devin as an OpenAI/Gemini/Claude/Codex compatible API service, allowing you to enjoy the free Gemini Series, GPT Series, Grok Series, Claude model through API",
       "language": "Go",
-      "stars": 61571,
-      "forks": 9414,
+      "stars": 61580,
+      "forks": 9418,
       "topics": [
         "antigravity",
         "claude",
@@ -1181,7 +1181,7 @@
         "openai"
       ],
       "homepage": "",
-      "updatedAt": "2026-12-31T12:47:26Z",
+      "updatedAt": "2026-12-31T22:33:28Z",
       "starredAt": "2026-04-07T07:24:23Z",
       "category": "AI"
     },
@@ -1193,8 +1193,8 @@
       "htmlUrl": "https://github.com/starship/starship",
       "description": "☄🌌️  The minimal, blazing-fast, and infinitely customizable prompt for any shell!",
       "language": "Rust",
-      "stars": 61522,
-      "forks": 2829,
+      "stars": 61528,
+      "forks": 2831,
       "topics": [
         "bash",
         "fish",
@@ -1210,7 +1210,7 @@
         "zsh-theme"
       ],
       "homepage": "https://starship.rs",
-      "updatedAt": "2026-12-31T13:11:07Z",
+      "updatedAt": "2026-12-31T22:15:20Z",
       "starredAt": "2026-03-25T06:11:08Z",
       "category": "Backend"
     },
@@ -1222,11 +1222,11 @@
       "htmlUrl": "https://github.com/JustVugg/colibri",
       "description": "A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, cold ones streamed from NVMe. Written in C, runs on the hardware you already own.",
       "language": "C",
-      "stars": 58126,
-      "forks": 6997,
+      "stars": 58158,
+      "forks": 6999,
       "topics": [],
       "homepage": "https://justvugg.github.io/colibri",
-      "updatedAt": "2026-12-31T13:22:28Z",
+      "updatedAt": "2026-12-31T22:43:12Z",
       "starredAt": "2026-07-14T10:39:53Z",
       "category": "AI"
     },
@@ -1238,8 +1238,8 @@
       "htmlUrl": "https://github.com/herdrdev/herdr",
       "description": "the runtime your coding agents live on",
       "language": "Rust",
-      "stars": 57031,
-      "forks": 4572,
+      "stars": 57065,
+      "forks": 4579,
       "topics": [
         "agent",
         "agent-orchestration",
@@ -1261,7 +1261,7 @@
         "workspace-manager"
       ],
       "homepage": "https://herdr.dev",
-      "updatedAt": "2026-12-31T13:20:47Z",
+      "updatedAt": "2026-12-31T22:42:19Z",
       "starredAt": "2026-09-03T06:39:25Z",
       "category": "AI"
     },
@@ -1273,8 +1273,8 @@
       "htmlUrl": "https://github.com/odoo/odoo",
       "description": "Odoo. Open Source Apps To Grow Your Business.",
       "language": "Python",
-      "stars": 56787,
-      "forks": 34652,
+      "stars": 56794,
+      "forks": 34655,
       "topics": [
         "apps",
         "business",
@@ -1285,7 +1285,7 @@
         "python"
       ],
       "homepage": "https://www.odoo.com",
-      "updatedAt": "2026-12-31T12:58:54Z",
+      "updatedAt": "2026-12-31T20:45:12Z",
       "starredAt": "2026-01-05T06:01:36Z",
       "category": "Backend"
     },
@@ -1298,7 +1298,7 @@
       "description": "Declarative routing for React",
       "language": "TypeScript",
       "stars": 56677,
-      "forks": 11005,
+      "forks": 11007,
       "topics": [],
       "homepage": "https://reactrouter.com",
       "updatedAt": "2026-12-31T11:31:53Z",
@@ -1313,7 +1313,7 @@
       "htmlUrl": "https://github.com/ngosang/trackerslist",
       "description": "Updated list of public BitTorrent trackers",
       "language": "",
-      "stars": 56167,
+      "stars": 56173,
       "forks": 6539,
       "topics": [
         "bittorrent",
@@ -1333,7 +1333,7 @@
         "ws"
       ],
       "homepage": "https://ngosang.github.io/trackerslist/",
-      "updatedAt": "2026-12-31T11:31:58Z",
+      "updatedAt": "2026-12-31T20:47:28Z",
       "starredAt": "2020-03-20T14:07:08Z",
       "category": "Other"
     },
@@ -1345,8 +1345,8 @@
       "htmlUrl": "https://github.com/upscayl/upscayl",
       "description": "🆙 Upscayl - #1 Free and Open Source AI Image Upscaler for Linux, MacOS and Windows.",
       "language": "TypeScript",
-      "stars": 55356,
-      "forks": 2971,
+      "stars": 55370,
+      "forks": 2975,
       "topics": [
         "ai",
         "electron",
@@ -1361,7 +1361,7 @@
         "upscayl"
       ],
       "homepage": "https://upscayl.org",
-      "updatedAt": "2026-12-31T13:21:49Z",
+      "updatedAt": "2026-12-31T22:49:57Z",
       "starredAt": "2023-08-23T08:06:59Z",
       "category": "AI"
     },
@@ -1373,8 +1373,8 @@
       "htmlUrl": "https://github.com/CherryHQ/cherry-studio",
       "description": "Open-source AI workspace for multi-model chat and workflow automation. Build AI agents with Skills, MCP, and computer use.",
       "language": "TypeScript",
-      "stars": 55005,
-      "forks": 5516,
+      "stars": 55022,
+      "forks": 5517,
       "topics": [
         "agent-skills",
         "agent-workspace",
@@ -1391,7 +1391,7 @@
         "workflow-automation"
       ],
       "homepage": "https://cherryai.com",
-      "updatedAt": "2026-12-31T13:14:02Z",
+      "updatedAt": "2026-12-31T22:31:45Z",
       "starredAt": "2025-07-03T10:06:29Z",
       "category": "AI"
     },
@@ -1403,7 +1403,7 @@
       "htmlUrl": "https://github.com/QuantumNous/new-api",
       "description": "Open-source AI gateway. Self-hosted LLM gateway with OpenAI-, Claude- and Gemini-compatible APIs, model routing, access control, usage tracking and cost accounting.",
       "language": "Go",
-      "stars": 54488,
+      "stars": 54499,
       "forks": 13340,
       "topics": [
         "ai-gateway",
@@ -1419,7 +1419,7 @@
         "self-hosted"
       ],
       "homepage": "https://www.newapi.ai",
-      "updatedAt": "2026-12-31T12:31:52Z",
+      "updatedAt": "2026-12-31T22:49:42Z",
       "starredAt": "2024-04-17T09:21:48Z",
       "category": "AI"
     },
@@ -1431,8 +1431,8 @@
       "htmlUrl": "https://github.com/yetone/magpie",
       "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
       "language": "Go",
-      "stars": 53956,
-      "forks": 5181,
+      "stars": 54028,
+      "forks": 5188,
       "topics": [
         "ai-agents",
         "chatgpt",
@@ -1451,7 +1451,7 @@
         "windows"
       ],
       "homepage": "https://usemagpie.ai",
-      "updatedAt": "2026-12-31T13:31:03Z",
+      "updatedAt": "2026-12-31T22:26:10Z",
       "starredAt": "2026-10-20T06:28:19Z",
       "category": "AI"
     },
@@ -1463,11 +1463,11 @@
       "htmlUrl": "https://github.com/apple/container",
       "description": "A tool for creating and running Linux containers using lightweight virtual machines on a Mac. It is written in Swift, and optimized for Apple silicon. ",
       "language": "Swift",
-      "stars": 52857,
-      "forks": 1831,
+      "stars": 52863,
+      "forks": 1833,
       "topics": [],
       "homepage": "https://apple.github.io/container/documentation/",
-      "updatedAt": "2026-12-31T13:25:14Z",
+      "updatedAt": "2026-12-31T20:59:44Z",
       "starredAt": "2025-12-26T07:11:18Z",
       "category": "AI"
     },
@@ -1479,8 +1479,8 @@
       "htmlUrl": "https://github.com/AlistGo/alist",
       "description": "🗂️A file list/WebDAV program that supports multiple storages, powered by Gin and Solidjs. / 一个支持多存储的文件列表/WebDAV程序，使用 Gin 和 Solidjs。",
       "language": "Go",
-      "stars": 50598,
-      "forks": 7842,
+      "stars": 50599,
+      "forks": 7841,
       "topics": [
         "file-server",
         "gin",
@@ -1490,7 +1490,7 @@
         "webdav"
       ],
       "homepage": "https://alistgo.com",
-      "updatedAt": "2026-12-31T12:12:31Z",
+      "updatedAt": "2026-12-31T22:41:39Z",
       "starredAt": "2025-01-09T18:29:01Z",
       "category": "AI"
     },
@@ -1502,8 +1502,8 @@
       "htmlUrl": "https://github.com/slidevjs/slidev",
       "description": "Presentation Slides for Developers",
       "language": "TypeScript",
-      "stars": 50013,
-      "forks": 2377,
+      "stars": 50018,
+      "forks": 2380,
       "topics": [
         "markdown",
         "presentation",
@@ -1513,7 +1513,7 @@
         "vueuse"
       ],
       "homepage": "https://sli.dev",
-      "updatedAt": "2026-12-31T12:52:13Z",
+      "updatedAt": "2026-12-31T22:42:39Z",
       "starredAt": "2026-04-17T06:22:04Z",
       "category": "Frontend"
     },
@@ -1525,11 +1525,11 @@
       "htmlUrl": "https://github.com/omacom/omarchy",
       "description": "Beautiful, Modern & Opinionated Linux",
       "language": "Shell",
-      "stars": 49250,
-      "forks": 6903,
+      "stars": 49275,
+      "forks": 6908,
       "topics": [],
       "homepage": "https://omarchy.org",
-      "updatedAt": "2026-12-31T13:25:41Z",
+      "updatedAt": "2026-12-31T22:34:52Z",
       "starredAt": "2026-12-01T12:04:21Z",
       "category": "Other"
     },
@@ -1541,7 +1541,7 @@
       "htmlUrl": "https://github.com/GitHubDaily/GitHubDaily",
       "description": "坚持分享 GitHub 上高质量、有趣实用的开源技术教程、开发者工具、编程网站、技术资讯。A list cool, interesting projects of GitHub.",
       "language": "",
-      "stars": 48839,
+      "stars": 48841,
       "forks": 4719,
       "topics": [
         "ai",
@@ -1562,7 +1562,7 @@
         "web"
       ],
       "homepage": "https://githubdaily.com",
-      "updatedAt": "2026-12-31T12:06:07Z",
+      "updatedAt": "2026-12-31T17:39:57Z",
       "starredAt": "2025-07-06T10:44:44Z",
       "category": "AI"
     },
@@ -1574,8 +1574,8 @@
       "htmlUrl": "https://github.com/zhayujie/CowAgent",
       "description": "Open-source personal AI assistant & Agent Harness. Plans tasks, runs tools and skills, self-evolves with memory and knowledge. Multi-agent, multi-model, multi-channel. Lightweight, extensible, one-line install.",
       "language": "Python",
-      "stars": 48632,
-      "forks": 10547,
+      "stars": 48640,
+      "forks": 10550,
       "topics": [
         "ai",
         "ai-agent",
@@ -1596,7 +1596,7 @@
         "skills"
       ],
       "homepage": "https://cowagent.ai",
-      "updatedAt": "2026-12-31T12:21:45Z",
+      "updatedAt": "2026-12-31T22:32:27Z",
       "starredAt": "2023-05-23T07:44:30Z",
       "category": "AI"
     },
@@ -1608,8 +1608,8 @@
       "htmlUrl": "https://github.com/Wei-Shaw/sub2api",
       "description": "Sub2API 一站式开源中转服务，让 Claude、Openai 、Gemini、Grok订阅统一接入，支持拼车共享，更高效分摊成本，原生工具无缝使用。",
       "language": "Go",
-      "stars": 48442,
-      "forks": 10587,
+      "stars": 48443,
+      "forks": 10590,
       "topics": [
         "2api",
         "antigravity2api",
@@ -1622,52 +1622,8 @@
         "gemini"
       ],
       "homepage": "",
-      "updatedAt": "2026-12-31T13:04:00Z",
+      "updatedAt": "2026-12-31T19:53:27Z",
       "starredAt": "2026-02-05T01:04:19Z",
-      "category": "AI"
-    },
-    {
-      "id": 7569578,
-      "fullName": "discourse/discourse",
-      "name": "discourse",
-      "owner": "discourse",
-      "htmlUrl": "https://github.com/discourse/discourse",
-      "description": "A platform for community discussion. Free, open, simple.",
-      "language": "Ruby",
-      "stars": 48245,
-      "forks": 9066,
-      "topics": [
-        "discourse",
-        "ember",
-        "forum",
-        "javascript",
-        "postgresql",
-        "rails",
-        "ruby"
-      ],
-      "homepage": "https://www.discourse.org",
-      "updatedAt": "2026-12-31T10:46:00Z",
-      "starredAt": "2024-04-17T07:28:20Z",
-      "category": "AI"
-    },
-    {
-      "id": 1092047360,
-      "fullName": "luongnv89/claude-howto",
-      "name": "claude-howto",
-      "owner": "luongnv89",
-      "htmlUrl": "https://github.com/luongnv89/claude-howto",
-      "description": "A visual, example-driven guide to Claude Code — from basic concepts to advanced agents, with copy-paste templates that bring immediate value.",
-      "language": "Python",
-      "stars": 48201,
-      "forks": 5820,
-      "topics": [
-        "claude-code",
-        "guide",
-        "tutorial"
-      ],
-      "homepage": "http://luongnv.com/claude-howto/",
-      "updatedAt": "2026-12-31T12:37:44Z",
-      "starredAt": "2026-06-15T07:22:33Z",
       "category": "AI"
     },
     {
@@ -1678,8 +1634,8 @@
       "htmlUrl": "https://github.com/walidboulanouar/freefall",
       "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
       "language": "Python",
-      "stars": 48088,
-      "forks": 7839,
+      "stars": 48265,
+      "forks": 7862,
       "topics": [
         "ai-agent",
         "claude",
@@ -1701,8 +1657,52 @@
         "windows"
       ],
       "homepage": "freefall.run",
-      "updatedAt": "2026-12-31T13:29:34Z",
+      "updatedAt": "2026-12-31T22:36:18Z",
       "starredAt": "2026-12-17T12:14:42Z",
+      "category": "AI"
+    },
+    {
+      "id": 7569578,
+      "fullName": "discourse/discourse",
+      "name": "discourse",
+      "owner": "discourse",
+      "htmlUrl": "https://github.com/discourse/discourse",
+      "description": "A platform for community discussion. Free, open, simple.",
+      "language": "Ruby",
+      "stars": 48250,
+      "forks": 9066,
+      "topics": [
+        "discourse",
+        "ember",
+        "forum",
+        "javascript",
+        "postgresql",
+        "rails",
+        "ruby"
+      ],
+      "homepage": "https://www.discourse.org",
+      "updatedAt": "2026-12-31T18:39:15Z",
+      "starredAt": "2024-04-17T07:28:20Z",
+      "category": "AI"
+    },
+    {
+      "id": 1092047360,
+      "fullName": "luongnv89/claude-howto",
+      "name": "claude-howto",
+      "owner": "luongnv89",
+      "htmlUrl": "https://github.com/luongnv89/claude-howto",
+      "description": "A visual, example-driven guide to Claude Code — from basic concepts to advanced agents, with copy-paste templates that bring immediate value.",
+      "language": "Python",
+      "stars": 48203,
+      "forks": 5820,
+      "topics": [
+        "claude-code",
+        "guide",
+        "tutorial"
+      ],
+      "homepage": "http://luongnv.com/claude-howto/",
+      "updatedAt": "2026-12-31T18:13:22Z",
+      "starredAt": "2026-06-15T07:22:33Z",
       "category": "AI"
     },
     {
@@ -1713,8 +1713,8 @@
       "htmlUrl": "https://github.com/DIYgod/RSSHub",
       "description": "🧡 Everything is RSSible",
       "language": "TypeScript",
-      "stars": 47891,
-      "forks": 10334,
+      "stars": 47896,
+      "forks": 10332,
       "topics": [
         "bilibili",
         "douban",
@@ -1737,7 +1737,7 @@
         "zhihu"
       ],
       "homepage": "https://docs.rsshub.app",
-      "updatedAt": "2026-12-31T10:57:46Z",
+      "updatedAt": "2026-12-31T21:56:06Z",
       "starredAt": "2023-07-04T11:19:21Z",
       "category": "Tooling"
     },
@@ -1749,7 +1749,7 @@
       "htmlUrl": "https://github.com/iina/iina",
       "description": "The modern video player for macOS.",
       "language": "Swift",
-      "stars": 47778,
+      "stars": 47782,
       "forks": 3057,
       "topics": [
         "hacktoberfest",
@@ -1760,7 +1760,7 @@
         "video-player"
       ],
       "homepage": "https://iina.io",
-      "updatedAt": "2026-12-31T13:11:16Z",
+      "updatedAt": "2026-12-31T22:45:50Z",
       "starredAt": "2026-02-16T16:46:56Z",
       "category": "Mobile"
     },
@@ -1772,11 +1772,11 @@
       "htmlUrl": "https://github.com/zhongyang219/TrafficMonitor",
       "description": "这是一个用于显示当前网速、CPU及内存利用率的桌面悬浮窗软件，并支持任务栏显示，支持更换皮肤。",
       "language": "C++",
-      "stars": 47544,
-      "forks": 3921,
+      "stars": 47543,
+      "forks": 3922,
       "topics": [],
       "homepage": "",
-      "updatedAt": "2026-12-31T12:30:16Z",
+      "updatedAt": "2026-12-31T16:09:36Z",
       "starredAt": "2024-09-25T19:45:37Z",
       "category": "Other"
     },
@@ -1788,8 +1788,8 @@
       "htmlUrl": "https://github.com/payloadcms/payload",
       "description": "Payload is the open-source, fullstack Next.js framework, giving you instant backend superpowers. Get a full TypeScript backend and admin panel instantly. Use Payload as a headless CMS or for building powerful applications.",
       "language": "TypeScript",
-      "stars": 46424,
-      "forks": 4677,
+      "stars": 46426,
+      "forks": 4678,
       "topics": [
         "cms",
         "content-management",
@@ -1812,7 +1812,7 @@
         "typescript"
       ],
       "homepage": "https://payloadcms.com",
-      "updatedAt": "2026-12-31T09:35:09Z",
+      "updatedAt": "2026-12-31T14:52:15Z",
       "starredAt": "2026-01-05T01:07:09Z",
       "category": "Frontend"
     },
@@ -1824,8 +1824,8 @@
       "htmlUrl": "https://github.com/gitroomhq/postiz-app",
       "description": "📨 The ultimate agentic social media scheduling tool 🤖",
       "language": "TypeScript",
-      "stars": 44903,
-      "forks": 8746,
+      "stars": 44930,
+      "forks": 8750,
       "topics": [
         "agents",
         "ai-agents",
@@ -1843,7 +1843,7 @@
         "typescript"
       ],
       "homepage": "https://postiz.com",
-      "updatedAt": "2026-12-31T13:29:43Z",
+      "updatedAt": "2026-12-31T22:43:47Z",
       "starredAt": "2026-10-26T07:07:40Z",
       "category": "AI"
     },
@@ -1855,7 +1855,7 @@
       "htmlUrl": "https://github.com/NaiboWang/EasySpider",
       "description": "A visual no-code/code-free web crawler/spider易采集：一个可视化浏览器自动化测试/数据采集/网页爬虫软件，可以无代码图形化的设计和执行爬虫任务。别名：ServiceWrapper面向Web应用的智能化服务封装系统。",
       "language": "JavaScript",
-      "stars": 44873,
+      "stars": 44872,
       "forks": 5387,
       "topics": [
         "batch-processing",
@@ -1880,7 +1880,7 @@
         "www"
       ],
       "homepage": "https://www.easyspider.net",
-      "updatedAt": "2026-12-31T13:02:55Z",
+      "updatedAt": "2026-12-31T14:53:49Z",
       "starredAt": "2023-10-19T07:54:58Z",
       "category": "Frontend"
     },
@@ -1892,7 +1892,7 @@
       "htmlUrl": "https://github.com/storytold/artcraft",
       "description": "ArtCraft is an intentional crafting engine for artists, designers, and filmmakers",
       "language": "Rust",
-      "stars": 44700,
+      "stars": 44722,
       "forks": 6721,
       "topics": [
         "3d-graphics",
@@ -1902,7 +1902,7 @@
         "imagegeneration"
       ],
       "homepage": "https://getartcraft.com",
-      "updatedAt": "2026-12-31T13:05:20Z",
+      "updatedAt": "2026-12-31T22:50:01Z",
       "starredAt": "2026-10-10T05:08:52Z",
       "category": "AI"
     },
@@ -1914,7 +1914,7 @@
       "htmlUrl": "https://github.com/sxyazi/yazi",
       "description": "💥 Blazing fast terminal file manager written in Rust, based on async I/O.",
       "language": "Rust",
-      "stars": 44414,
+      "stars": 44422,
       "forks": 1099,
       "topics": [
         "android",
@@ -1938,7 +1938,7 @@
         "windows"
       ],
       "homepage": "https://yazi-rs.github.io",
-      "updatedAt": "2026-12-31T12:29:55Z",
+      "updatedAt": "2026-12-31T21:38:03Z",
       "starredAt": "2026-03-21T12:19:40Z",
       "category": "Frontend"
     },
@@ -1950,7 +1950,7 @@
       "htmlUrl": "https://github.com/exelban/stats",
       "description": "macOS system monitor in your menu bar",
       "language": "Swift",
-      "stars": 44368,
+      "stars": 44376,
       "forks": 1747,
       "topics": [
         "battery",
@@ -1969,7 +1969,7 @@
         "temperature"
       ],
       "homepage": "https://mac-stats.com",
-      "updatedAt": "2026-12-31T12:03:57Z",
+      "updatedAt": "2026-12-31T21:02:10Z",
       "starredAt": "2025-06-08T13:16:30Z",
       "category": "Mobile"
     },
@@ -1981,7 +1981,7 @@
       "htmlUrl": "https://github.com/lightpanda-io/browser",
       "description": "Lightpanda: the headless browser designed for AI and automation",
       "language": "Zig",
-      "stars": 44134,
+      "stars": 44146,
       "forks": 2280,
       "topics": [
         "browser",
@@ -1994,7 +1994,7 @@
         "zig"
       ],
       "homepage": "https://lightpanda.io",
-      "updatedAt": "2026-12-31T13:23:51Z",
+      "updatedAt": "2026-12-31T22:36:27Z",
       "starredAt": "2026-12-19T16:15:01Z",
       "category": "AI"
     },
@@ -2006,8 +2006,8 @@
       "htmlUrl": "https://github.com/maboloshi/github-chinese",
       "description": "GitHub 汉化插件，GitHub 中文化界面。 (GitHub Translation To Chinese)",
       "language": "JavaScript",
-      "stars": 43268,
-      "forks": 2332,
+      "stars": 43295,
+      "forks": 2336,
       "topics": [
         "github",
         "greasyfork",
@@ -2017,7 +2017,7 @@
         "violentmonkey"
       ],
       "homepage": "https://maboloshi.github.io/github-chinese/",
-      "updatedAt": "2026-12-31T13:28:24Z",
+      "updatedAt": "2026-12-31T22:50:10Z",
       "starredAt": "2026-03-01T13:26:24Z",
       "category": "Backend"
     },
@@ -2029,8 +2029,8 @@
       "htmlUrl": "https://github.com/wrong-nebula/sculta",
       "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
       "language": "Rust",
-      "stars": 42920,
-      "forks": 3297,
+      "stars": 43077,
+      "forks": 3309,
       "topics": [
         "3d",
         "3mf",
@@ -2042,7 +2042,7 @@
         "step"
       ],
       "homepage": "",
-      "updatedAt": "2026-12-31T13:30:03Z",
+      "updatedAt": "2026-12-31T22:48:21Z",
       "starredAt": "2026-12-26T08:46:58Z",
       "category": "AI"
     },
@@ -2054,8 +2054,8 @@
       "htmlUrl": "https://github.com/ahujasid/mcp-for-blender",
       "description": "Community plugin to control Blender 3D with any LLM of your choice. Not affiliated with the official Blender Foundation.",
       "language": "Python",
-      "stars": 42835,
-      "forks": 4096,
+      "stars": 42887,
+      "forks": 4101,
       "topics": [
         "3d-modeling",
         "ai",
@@ -2070,7 +2070,7 @@
         "python"
       ],
       "homepage": "https://www.mcp-for-blender.com/",
-      "updatedAt": "2026-12-31T13:24:03Z",
+      "updatedAt": "2026-12-31T22:33:09Z",
       "starredAt": "2026-07-14T01:42:41Z",
       "category": "AI"
     },
@@ -2082,7 +2082,7 @@
       "htmlUrl": "https://github.com/frappe/erpnext",
       "description": "Free and Open Source Enterprise Resource Planning (ERP)",
       "language": "Python",
-      "stars": 42685,
+      "stars": 42694,
       "forks": 13960,
       "topics": [
         "accounting",
@@ -2103,7 +2103,7 @@
         "support"
       ],
       "homepage": "https://frappe.io/erpnext",
-      "updatedAt": "2026-12-31T13:09:34Z",
+      "updatedAt": "2026-12-31T20:18:59Z",
       "starredAt": "2026-01-05T02:24:12Z",
       "category": "AI"
     },
@@ -2115,8 +2115,8 @@
       "htmlUrl": "https://github.com/chatwoot/chatwoot",
       "description": "Open-source live-chat, email support, omni-channel desk. An alternative to Intercom, Zendesk, Salesforce Service Cloud etc. 🔥💬",
       "language": "Ruby",
-      "stars": 42149,
-      "forks": 10291,
+      "stars": 42158,
+      "forks": 10296,
       "topics": [
         "actioncable",
         "chat-widget",
@@ -2139,7 +2139,7 @@
         "zendesk"
       ],
       "homepage": "https://www.chatwoot.com/help-center",
-      "updatedAt": "2026-12-31T13:12:12Z",
+      "updatedAt": "2026-12-31T22:05:54Z",
       "starredAt": "2025-12-28T14:40:45Z",
       "category": "AI"
     },
@@ -2151,8 +2151,8 @@
       "htmlUrl": "https://github.com/Yeachan-Heo/oh-my-claudecode",
       "description": "Teams-first Multi-agent orchestration for Claude Code",
       "language": "JavaScript",
-      "stars": 41484,
-      "forks": 3695,
+      "stars": 41490,
+      "forks": 3694,
       "topics": [
         "agentic-coding",
         "ai-agents",
@@ -2166,7 +2166,7 @@
         "vibe-coding"
       ],
       "homepage": "https://oh-my-claudecode.dev",
-      "updatedAt": "2026-12-31T13:04:01Z",
+      "updatedAt": "2026-12-31T19:01:03Z",
       "starredAt": "2026-02-08T11:31:28Z",
       "category": "AI"
     },
@@ -2178,8 +2178,8 @@
       "htmlUrl": "https://github.com/RVC-Project/Retrieval-based-Voice-Conversion-WebUI",
       "description": "Easily train a good VC model with voice data <= 10 mins!",
       "language": "Python",
-      "stars": 39884,
-      "forks": 5413,
+      "stars": 39886,
+      "forks": 5412,
       "topics": [
         "audio-analysis",
         "change",
@@ -2199,7 +2199,7 @@
         "voiceconversion"
       ],
       "homepage": "",
-      "updatedAt": "2026-12-31T11:46:19Z",
+      "updatedAt": "2026-12-31T15:53:39Z",
       "starredAt": "2024-06-04T11:28:04Z",
       "category": "AI"
     },
@@ -2211,7 +2211,7 @@
       "htmlUrl": "https://github.com/directus/directus",
       "description": "The flexible backend for all your projects 🐰 Turn your DB into a headless CMS, admin panels, or apps with a custom UI, instant APIs, auth & more.",
       "language": "TypeScript",
-      "stars": 39745,
+      "stars": 39759,
       "forks": 5013,
       "topics": [
         "api",
@@ -2236,7 +2236,7 @@
         "vue"
       ],
       "homepage": "https://directus.com",
-      "updatedAt": "2026-12-31T12:45:54Z",
+      "updatedAt": "2026-12-31T22:43:49Z",
       "starredAt": "2026-01-05T02:14:07Z",
       "category": "Frontend"
     },
@@ -2258,7 +2258,7 @@
         "rsshub"
       ],
       "homepage": "https://app.folo.is",
-      "updatedAt": "2026-12-31T13:13:49Z",
+      "updatedAt": "2026-12-31T21:17:53Z",
       "starredAt": "2024-10-10T03:53:14Z",
       "category": "AI"
     },
@@ -2270,8 +2270,8 @@
       "htmlUrl": "https://github.com/pbatard/rufus",
       "description": "The Reliable USB Formatting Utility",
       "language": "C",
-      "stars": 38911,
-      "forks": 3248,
+      "stars": 38915,
+      "forks": 3249,
       "topics": [
         "bios",
         "boot",
@@ -2295,7 +2295,7 @@
         "windows-to-go"
       ],
       "homepage": "https://rufus.ie",
-      "updatedAt": "2026-12-31T12:44:12Z",
+      "updatedAt": "2026-12-31T16:03:40Z",
       "starredAt": "2024-09-15T09:12:48Z",
       "category": "AI"
     },
@@ -2307,8 +2307,8 @@
       "htmlUrl": "https://github.com/mpv-player/mpv",
       "description": "🎥 Command line media player",
       "language": "C",
-      "stars": 38904,
-      "forks": 3808,
+      "stars": 38910,
+      "forks": 3809,
       "topics": [
         "audio",
         "c",
@@ -2319,7 +2319,7 @@
         "video"
       ],
       "homepage": "https://mpv.io",
-      "updatedAt": "2026-12-31T13:15:48Z",
+      "updatedAt": "2026-12-31T21:55:21Z",
       "starredAt": "2024-07-17T00:13:16Z",
       "category": "Other"
     },
@@ -2331,8 +2331,8 @@
       "htmlUrl": "https://github.com/anywhere-labs/dsh-desktop",
       "description": "为 DeepSeek Harness (DSH) 插件生态打造的现代化桌面端解决方案。万物皆「插件」，桌面本身也是「插件」。",
       "language": "TypeScript",
-      "stars": 38418,
-      "forks": 1719,
+      "stars": 38422,
+      "forks": 1718,
       "topics": [
         "cordis",
         "cordis-plugin",
@@ -2344,7 +2344,7 @@
         "dsh-plugin-desktop"
       ],
       "homepage": "https://dshdesktop.cn",
-      "updatedAt": "2026-12-31T13:23:08Z",
+      "updatedAt": "2026-12-31T17:51:55Z",
       "starredAt": "2026-08-15T09:39:04Z",
       "category": "Tooling"
     },
@@ -2356,7 +2356,7 @@
       "htmlUrl": "https://github.com/utmapp/UTM",
       "description": "Virtual machines for iOS and macOS",
       "language": "Swift",
-      "stars": 37709,
+      "stars": 37716,
       "forks": 1966,
       "topics": [
         "apple",
@@ -2370,7 +2370,7 @@
         "vm"
       ],
       "homepage": "https://getutm.app",
-      "updatedAt": "2026-12-31T12:32:54Z",
+      "updatedAt": "2026-12-31T22:12:44Z",
       "starredAt": "2026-12-17T17:57:09Z",
       "category": "AI"
     },
@@ -2382,8 +2382,8 @@
       "htmlUrl": "https://github.com/songquanpeng/one-api",
       "description": "LLM API 管理 & 分发系统，支持 OpenAI、Azure、Anthropic Claude、Google Gemini、DeepSeek、字节豆包、ChatGLM、文心一言、讯飞星火、通义千问、360 智脑、腾讯混元等主流模型，统一 API 适配，可用于 key 管理与二次分发。单可执行文件，提供 Docker 镜像，一键部署，开箱即用。LLM API management & key redistribution system, unifying multiple providers under a single API. Single binary, Docker-ready, with an English UI.",
       "language": "JavaScript",
-      "stars": 37645,
-      "forks": 6878,
+      "stars": 37644,
+      "forks": 6877,
       "topics": [
         "api",
         "api-gateway",
@@ -2398,7 +2398,7 @@
         "proxy"
       ],
       "homepage": "https://oneapi.justsong.cn/",
-      "updatedAt": "2026-12-31T09:55:34Z",
+      "updatedAt": "2026-12-31T20:06:53Z",
       "starredAt": "2023-05-31T08:17:51Z",
       "category": "AI"
     },
@@ -2410,15 +2410,15 @@
       "htmlUrl": "https://github.com/SillyTavern/SillyTavern",
       "description": "LLM Frontend for Power Users.",
       "language": "JavaScript",
-      "stars": 37284,
-      "forks": 6958,
+      "stars": 37295,
+      "forks": 6959,
       "topics": [
         "ai",
         "chat",
         "llm"
       ],
       "homepage": "https://sillytavern.app",
-      "updatedAt": "2026-12-31T13:03:56Z",
+      "updatedAt": "2026-12-31T22:05:17Z",
       "starredAt": "2026-07-13T00:53:15Z",
       "category": "AI"
     },
@@ -2430,8 +2430,8 @@
       "htmlUrl": "https://github.com/MetaCubeX/mihomo",
       "description": "A simple Python Pydantic model for Honkai: Star Rail parsed data from the Mihomo API.",
       "language": "Python",
-      "stars": 37134,
-      "forks": 5031,
+      "stars": 37144,
+      "forks": 5032,
       "topics": [
         "honkai-star-rail",
         "mihomo",
@@ -2439,7 +2439,7 @@
         "star-rail-api"
       ],
       "homepage": "https://wiki.metacubex.one",
-      "updatedAt": "2026-12-31T13:30:20Z",
+      "updatedAt": "2026-12-31T22:18:30Z",
       "starredAt": "2025-10-13T02:43:24Z",
       "category": "AI"
     },
@@ -2451,7 +2451,7 @@
       "htmlUrl": "https://github.com/drizzle-team/drizzle-orm",
       "description": "ORM",
       "language": "TypeScript",
-      "stars": 36806,
+      "stars": 36810,
       "forks": 1895,
       "topics": [
         "bunjs",
@@ -2466,7 +2466,7 @@
         "typescript"
       ],
       "homepage": "https://orm.drizzle.team",
-      "updatedAt": "2026-12-31T13:19:31Z",
+      "updatedAt": "2026-12-31T22:31:23Z",
       "starredAt": "2026-01-05T06:59:20Z",
       "category": "Backend"
     },
@@ -2478,8 +2478,8 @@
       "htmlUrl": "https://github.com/dgtlmoon/changedetection.io",
       "description": "Best and simplest tool for website change detection, web page monitoring, and website change alerts. Perfect for tracking content changes, price drops, restock alerts, and website defacement monitoring— MCP included! all for free or enjoy our SaaS plan!",
       "language": "Python",
-      "stars": 36784,
-      "forks": 2388,
+      "stars": 36793,
+      "forks": 2389,
       "topics": [
         "back-in-stock",
         "change-alert",
@@ -2503,7 +2503,7 @@
         "website-watcher"
       ],
       "homepage": "https://changedetection.io",
-      "updatedAt": "2026-12-31T13:30:41Z",
+      "updatedAt": "2026-12-31T22:05:39Z",
       "starredAt": "2024-03-02T21:34:17Z",
       "category": "Backend"
     },
@@ -2515,7 +2515,7 @@
       "htmlUrl": "https://github.com/reworkd/AgentGPT",
       "description": "🤖 Assemble, configure, and deploy autonomous AI Agents in your browser.",
       "language": "TypeScript",
-      "stars": 36256,
+      "stars": 36259,
       "forks": 9113,
       "topics": [
         "agent",
@@ -2535,7 +2535,7 @@
         "t3-stack"
       ],
       "homepage": "https://agentgpt.reworkd.ai",
-      "updatedAt": "2026-12-31T10:55:51Z",
+      "updatedAt": "2026-12-31T19:03:14Z",
       "starredAt": "2023-04-26T11:46:06Z",
       "category": "AI"
     },
@@ -2547,14 +2547,14 @@
       "htmlUrl": "https://github.com/lbjlaq/Antigravity-Manager",
       "description": "Professional Antigravity Account Manager & Switcher. One-click seamless account switching for Antigravity Tools. Built with Tauri v2 + React (Rust).专业的 Antigravity 账号管理与切换工具。为 Antigravity 提供一键无缝账号切换功能。",
       "language": "Rust",
-      "stars": 35971,
-      "forks": 3728,
+      "stars": 35970,
+      "forks": 3727,
       "topics": [
         "account-manager",
         "antigravity"
       ],
       "homepage": "https://lbjlaq.github.io/Antigravity-Manager/",
-      "updatedAt": "2026-12-31T13:08:14Z",
+      "updatedAt": "2026-12-31T19:41:30Z",
       "starredAt": "2025-12-26T03:41:41Z",
       "category": "Frontend"
     },
@@ -2566,8 +2566,8 @@
       "htmlUrl": "https://github.com/iOfficeAI/AionUi",
       "description": "Open-source 24/7 Cowork app for OpenClaw, Hermes, Claude Code, Codex, OpenCode and 20+ more CLI Agent | Customize your assistants | Team them up｜Star if you like it!",
       "language": "TypeScript",
-      "stars": 35100,
-      "forks": 3682,
+      "stars": 35103,
+      "forks": 3683,
       "topics": [
         "acp",
         "agent-team",
@@ -2591,7 +2591,7 @@
         "webui"
       ],
       "homepage": "https://www.aionui.com",
-      "updatedAt": "2026-12-31T13:03:51Z",
+      "updatedAt": "2026-12-31T17:28:00Z",
       "starredAt": "2026-02-01T14:42:08Z",
       "category": "AI"
     },
@@ -2603,8 +2603,8 @@
       "htmlUrl": "https://github.com/qier222/YesPlayMusic",
       "description": "All your music, in one refined player. An open-source desktop music player for macOS, Windows, and Linux — with plugin support.",
       "language": "Go",
-      "stars": 34298,
-      "forks": 4695,
+      "stars": 34302,
+      "forks": 4696,
       "topics": [
         "desktop-app",
         "emby",
@@ -2628,7 +2628,7 @@
         "yesplaymusic-plugin"
       ],
       "homepage": "https://yesplaymusic.0xtangerine.com",
-      "updatedAt": "2026-12-31T12:48:37Z",
+      "updatedAt": "2026-12-31T22:34:08Z",
       "starredAt": "2024-03-02T21:33:19Z",
       "category": "Backend"
     },
@@ -2640,8 +2640,8 @@
       "htmlUrl": "https://github.com/telegramdesktop/tdesktop",
       "description": "Telegram Desktop messaging app",
       "language": "C++",
-      "stars": 34092,
-      "forks": 8049,
+      "stars": 34098,
+      "forks": 8052,
       "topics": [
         "messenger",
         "multi-platform",
@@ -2650,7 +2650,7 @@
         "telegram-solution"
       ],
       "homepage": "https://desktop.telegram.org/",
-      "updatedAt": "2026-12-31T13:01:23Z",
+      "updatedAt": "2026-12-31T20:57:29Z",
       "starredAt": "2025-05-20T14:36:40Z",
       "category": "Other"
     },
@@ -2662,8 +2662,8 @@
       "htmlUrl": "https://github.com/jackwener/OpenCLI",
       "description": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
       "language": "JavaScript",
-      "stars": 33995,
-      "forks": 3329,
+      "stars": 34000,
+      "forks": 3330,
       "topics": [
         "agent-browser",
         "ai-agent",
@@ -2683,7 +2683,7 @@
         "web-automation"
       ],
       "homepage": "https://opencli.build/",
-      "updatedAt": "2026-12-31T12:17:42Z",
+      "updatedAt": "2026-12-31T22:34:17Z",
       "starredAt": "2026-04-03T01:47:46Z",
       "category": "AI"
     },
@@ -2695,7 +2695,7 @@
       "htmlUrl": "https://github.com/zeroclaw-labs/zeroclaw",
       "description": "Fast, small, and fully autonomous AI personal assistant infrastructure, any OS, any platform — deploy anywhere, swap anything 🦀",
       "language": "Rust",
-      "stars": 33961,
+      "stars": 33965,
       "forks": 5143,
       "topics": [
         "agent",
@@ -2713,7 +2713,7 @@
         "zeroclaw"
       ],
       "homepage": "https://www.zeroclaw.com/",
-      "updatedAt": "2026-12-31T13:04:07Z",
+      "updatedAt": "2026-12-31T22:43:30Z",
       "starredAt": "2026-02-15T13:22:39Z",
       "category": "AI"
     },
@@ -2725,8 +2725,8 @@
       "htmlUrl": "https://github.com/Zackriya-Solutions/meetily",
       "description": "Privacy-first AI meeting note taker for Windows, macOS and Linux. Free, open source (MIT). On-device Whisper/Parakeet transcription and speaker diarization, no meeting bot. Open-source alternative to Granola, Otter and Fireflies. https://meetily.ai",
       "language": "Rust",
-      "stars": 33886,
-      "forks": 3748,
+      "stars": 33892,
+      "forks": 3752,
       "topics": [
         "ai",
         "ai-meeting-assistant",
@@ -2750,7 +2750,7 @@
         "windows"
       ],
       "homepage": "https://meetily.ai",
-      "updatedAt": "2026-12-31T12:59:03Z",
+      "updatedAt": "2026-12-31T22:36:08Z",
       "starredAt": "2026-06-13T03:23:23Z",
       "category": "AI"
     },
@@ -2762,8 +2762,8 @@
       "htmlUrl": "https://github.com/milind-soni/OpenMausBot",
       "description": "Open-source Grok Bot alternative with a virtual machine that bots can use",
       "language": "TypeScript",
-      "stars": 33761,
-      "forks": 4906,
+      "stars": 33781,
+      "forks": 4913,
       "topics": [
         "ai-agents",
         "claude-code",
@@ -2778,7 +2778,7 @@
         "typescript"
       ],
       "homepage": "https://www.mausbot.com/",
-      "updatedAt": "2026-12-31T13:23:12Z",
+      "updatedAt": "2026-12-31T22:44:03Z",
       "starredAt": "2026-11-05T13:38:38Z",
       "category": "AI"
     },
@@ -2811,8 +2811,8 @@
       "htmlUrl": "https://github.com/zeromicro/go-zero",
       "description": "A cloud-native Go microservices framework with cli tool for productivity.",
       "language": "Go",
-      "stars": 33490,
-      "forks": 4352,
+      "stars": 33489,
+      "forks": 4353,
       "topics": [
         "ai-native",
         "ai-native-development",
@@ -2836,7 +2836,7 @@
         "web-framework"
       ],
       "homepage": "https://go-zero.dev",
-      "updatedAt": "2026-12-31T07:52:44Z",
+      "updatedAt": "2026-12-31T21:13:04Z",
       "starredAt": "2025-10-22T12:05:32Z",
       "category": "AI"
     },
@@ -2848,7 +2848,7 @@
       "htmlUrl": "https://github.com/Johnshall/Shadowrocket-ADBlock-Rules-Forever",
       "description": "提供多款 Shadowrocket 规则，拥有强劲的广告过滤功能。每日 8 时重新构建规则。",
       "language": "",
-      "stars": 33372,
+      "stars": 33375,
       "forks": 2193,
       "topics": [
         "adblock",
@@ -2858,7 +2858,7 @@
         "v2ray"
       ],
       "homepage": "https://johnshall.github.io/Shadowrocket-ADBlock-Rules-Forever/",
-      "updatedAt": "2026-12-31T13:27:52Z",
+      "updatedAt": "2026-12-31T20:44:49Z",
       "starredAt": "2026-01-27T02:33:55Z",
       "category": "Other"
     },
@@ -2870,7 +2870,7 @@
       "htmlUrl": "https://github.com/kingToolbox/WindTerm",
       "description": "A professional cross-platform SSH/Sftp/Shell/Telnet/Tmux/Serial terminal.",
       "language": "C",
-      "stars": 32963,
+      "stars": 32961,
       "forks": 2534,
       "topics": [
         "bash",
@@ -2895,7 +2895,7 @@
         "zmodem"
       ],
       "homepage": "https://kingtoolbox.github.io",
-      "updatedAt": "2026-12-31T11:25:20Z",
+      "updatedAt": "2026-12-31T16:44:54Z",
       "starredAt": "2024-11-01T08:43:11Z",
       "category": "Tooling"
     },
@@ -2907,7 +2907,7 @@
       "htmlUrl": "https://github.com/jumpserver/jumpserver",
       "description": "JumpServer is an Open-source Privileged Access Management (PAM) platform with AI-powered capabilities, providing DevOps and IT teams a unified workspace to securely access SSH, RDP, Kubernetes, databases, websites, RemoteApp, VirtualApp, and more.",
       "language": "Python",
-      "stars": 32223,
+      "stars": 32224,
       "forks": 5855,
       "topics": [
         "ai",
@@ -2923,7 +2923,7 @@
         "terminal"
       ],
       "homepage": "https://jumpserver.com",
-      "updatedAt": "2026-12-31T13:12:26Z",
+      "updatedAt": "2026-12-31T17:16:40Z",
       "starredAt": "2025-12-28T15:13:53Z",
       "category": "AI"
     },
@@ -2935,7 +2935,7 @@
       "htmlUrl": "https://github.com/coolsnowwolf/lede",
       "description": "Lean's LEDE source",
       "language": "C",
-      "stars": 31632,
+      "stars": 31631,
       "forks": 18871,
       "topics": [
         "lede",
@@ -2945,7 +2945,7 @@
         "openwrt-zh-cn"
       ],
       "homepage": "",
-      "updatedAt": "2026-12-31T12:31:53Z",
+      "updatedAt": "2026-12-31T16:01:50Z",
       "starredAt": "2020-03-22T08:55:32Z",
       "category": "Other"
     },
@@ -2957,7 +2957,7 @@
       "htmlUrl": "https://github.com/hesamsheikh/awesome-openclaw-usecases",
       "description": "A community collection of OpenClaw use cases for making life easier.",
       "language": "",
-      "stars": 31604,
+      "stars": 31605,
       "forks": 2691,
       "topics": [
         "awesome-list",
@@ -2970,7 +2970,7 @@
         "usecase"
       ],
       "homepage": "",
-      "updatedAt": "2026-12-31T05:36:22Z",
+      "updatedAt": "2026-12-31T14:22:23Z",
       "starredAt": "2026-03-10T05:05:35Z",
       "category": "Tooling"
     },
@@ -2982,11 +2982,11 @@
       "htmlUrl": "https://github.com/Chanzhaoyu/chatgpt-web",
       "description": "用 Express 和  Vue3 搭建的 ChatGPT 演示网页",
       "language": "Vue",
-      "stars": 31235,
-      "forks": 10488,
+      "stars": 31234,
+      "forks": 10487,
       "topics": [],
       "homepage": "",
-      "updatedAt": "2026-12-31T11:19:06Z",
+      "updatedAt": "2026-12-31T15:14:19Z",
       "starredAt": "2023-04-11T10:35:50Z",
       "category": "AI"
     },
@@ -2998,8 +2998,8 @@
       "htmlUrl": "https://github.com/citrolabs/ego-lite",
       "description": "The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, without disturbing you. Zero cost, zero config.",
       "language": "JavaScript",
-      "stars": 30746,
-      "forks": 1733,
+      "stars": 30780,
+      "forks": 1735,
       "topics": [
         "agent-skills",
         "ai-agent",
@@ -3013,7 +3013,7 @@
         "skills-sh"
       ],
       "homepage": "https://lite.ego.app",
-      "updatedAt": "2026-12-31T13:04:23Z",
+      "updatedAt": "2026-12-31T22:42:19Z",
       "starredAt": "2026-11-27T03:17:41Z",
       "category": "AI"
     },
@@ -3025,7 +3025,7 @@
       "htmlUrl": "https://github.com/jordanbaird/Ice",
       "description": "Powerful menu bar manager for macOS",
       "language": "Swift",
-      "stars": 30305,
+      "stars": 30303,
       "forks": 1099,
       "topics": [
         "macos",
@@ -3040,7 +3040,7 @@
         "utility"
       ],
       "homepage": "https://icemenubar.app",
-      "updatedAt": "2026-12-31T07:45:32Z",
+      "updatedAt": "2026-12-31T20:59:43Z",
       "starredAt": "2025-06-04T11:02:29Z",
       "category": "Frontend"
     },
@@ -3052,7 +3052,7 @@
       "htmlUrl": "https://github.com/labring/FastGPT",
       "description": "FastGPT is a knowledge-based platform built on the LLMs, offers a comprehensive suite of out-of-the-box capabilities such as data processing, RAG retrieval, and visual AI workflow orchestration, letting you easily develop and deploy complex question-answering systems without the need for extensive setup or configuration.",
       "language": "TypeScript",
-      "stars": 30259,
+      "stars": 30262,
       "forks": 7381,
       "topics": [
         "agent",
@@ -3067,7 +3067,7 @@
         "workflow"
       ],
       "homepage": "https://fastgpt.cn",
-      "updatedAt": "2026-12-31T10:53:50Z",
+      "updatedAt": "2026-12-31T22:39:09Z",
       "starredAt": "2023-07-05T10:55:31Z",
       "category": "AI"
     },
@@ -3079,11 +3079,11 @@
       "htmlUrl": "https://github.com/VincentGarreau/particles.js",
       "description": "A lightweight JavaScript library for creating particles",
       "language": "JavaScript",
-      "stars": 30153,
-      "forks": 4779,
+      "stars": 30152,
+      "forks": 4778,
       "topics": [],
       "homepage": "https://vincentgarreau.com/particles.js/",
-      "updatedAt": "2026-12-31T03:50:47Z",
+      "updatedAt": "2026-12-31T20:21:43Z",
       "starredAt": "2025-11-29T14:05:28Z",
       "category": "Backend"
     },
@@ -3095,8 +3095,8 @@
       "htmlUrl": "https://github.com/pppscn/SmsForwarder",
       "description": "短信转发器——监控Android手机短信、来电、APP通知，并根据指定规则转发到其他手机：钉钉群自定义机器人、钉钉企业内机器人、企业微信群机器人、飞书机器人、企业微信应用消息、邮箱、bark、webhook、Telegram机器人、Server酱、PushPlus、手机短信等。包括主动控制服务端与客户端，让你轻松远程发短信、查短信、查通话、查话簿、查电量等。（V3.0 新增）PS.这个APK主要是学习与自用，如有BUG请提ISSUE，同时欢迎大家提PR指正",
       "language": "Kotlin",
-      "stars": 29925,
-      "forks": 3652,
+      "stars": 29929,
+      "forks": 3653,
       "topics": [
         "android",
         "api",
@@ -3117,7 +3117,7 @@
         "wechatapp"
       ],
       "homepage": "",
-      "updatedAt": "2026-12-31T12:37:17Z",
+      "updatedAt": "2026-12-31T22:42:34Z",
       "starredAt": "2022-08-30T11:02:00Z",
       "category": "AI"
     },
@@ -3129,7 +3129,7 @@
       "htmlUrl": "https://github.com/alibaba/page-agent",
       "description": "JavaScript in-page GUI agent. Control web interfaces with natural language.",
       "language": "TypeScript",
-      "stars": 29884,
+      "stars": 29897,
       "forks": 2640,
       "topics": [
         "agent",
@@ -3142,7 +3142,7 @@
         "web"
       ],
       "homepage": "https://alibaba.github.io/page-agent/",
-      "updatedAt": "2026-12-31T13:27:52Z",
+      "updatedAt": "2026-12-31T22:39:25Z",
       "starredAt": "2026-06-28T12:53:26Z",
       "category": "AI"
     },
@@ -3154,8 +3154,8 @@
       "htmlUrl": "https://github.com/getpaseo/paseo",
       "description": "Orchestrate multiple coding agents from desktop and mobile",
       "language": "TypeScript",
-      "stars": 29486,
-      "forks": 3712,
+      "stars": 29503,
+      "forks": 3714,
       "topics": [
         "ade",
         "agents",
@@ -3174,7 +3174,7 @@
         "windows"
       ],
       "homepage": "https://paseo.sh",
-      "updatedAt": "2026-12-31T13:13:56Z",
+      "updatedAt": "2026-12-31T20:44:15Z",
       "starredAt": "2026-05-12T08:31:55Z",
       "category": "AI"
     },
@@ -3186,7 +3186,7 @@
       "htmlUrl": "https://github.com/manaflow-ai/cmux",
       "description": "Open source Ghostty-based macOS terminal with vertical tabs and notifications for AI coding agents. Built for multitasking, organization, and programmability.",
       "language": "Swift",
-      "stars": 29358,
+      "stars": 29366,
       "forks": 2799,
       "topics": [
         "amp",
@@ -3209,7 +3209,7 @@
         "workspace-manager"
       ],
       "homepage": "https://cmux.com",
-      "updatedAt": "2026-12-31T12:36:12Z",
+      "updatedAt": "2026-12-31T20:47:23Z",
       "starredAt": "2026-12-01T09:07:11Z",
       "category": "AI"
     },
@@ -3221,7 +3221,7 @@
       "htmlUrl": "https://github.com/cloudreve/cloudreve",
       "description": "🌩 Self-hosted file management and sharing system, supports multiple storage providers",
       "language": "Go",
-      "stars": 29140,
+      "stars": 29141,
       "forks": 3949,
       "topics": [
         "cloud",
@@ -3233,7 +3233,7 @@
         "golang"
       ],
       "homepage": "https://cloudreve.org",
-      "updatedAt": "2026-12-31T12:19:54Z",
+      "updatedAt": "2026-12-31T21:32:46Z",
       "starredAt": "2020-03-20T11:03:19Z",
       "category": "AI"
     },
@@ -3245,8 +3245,8 @@
       "htmlUrl": "https://github.com/LibreSpark/LibreTV",
       "description": "Deploy a self-hosted video streaming site in one minute",
       "language": "TypeScript",
-      "stars": 28531,
-      "forks": 32693,
+      "stars": 28535,
+      "forks": 32700,
       "topics": [
         "css",
         "film",
@@ -3257,7 +3257,7 @@
         "tv"
       ],
       "homepage": "https://libretv.is-an.org",
-      "updatedAt": "2026-12-31T13:13:57Z",
+      "updatedAt": "2026-12-31T20:11:45Z",
       "starredAt": "2026-10-23T06:41:06Z",
       "category": "Frontend"
     },
@@ -3269,11 +3269,11 @@
       "htmlUrl": "https://github.com/xai-org/grok-build",
       "description": "SpaceXAI's coding agent harness and TUI. Fullscreen, mouse interactive, extensible.",
       "language": "Rust",
-      "stars": 28490,
-      "forks": 5332,
+      "stars": 28493,
+      "forks": 5335,
       "topics": [],
       "homepage": "",
-      "updatedAt": "2026-12-31T13:04:22Z",
+      "updatedAt": "2026-12-31T22:05:02Z",
       "starredAt": "2026-07-16T04:43:22Z",
       "category": "AI"
     },
@@ -3285,8 +3285,8 @@
       "htmlUrl": "https://github.com/Anjok07/ultimatevocalremovergui",
       "description": " GUI for a Vocal Remover that uses Deep Neural Networks.",
       "language": "Python",
-      "stars": 28447,
-      "forks": 2202,
+      "stars": 28453,
+      "forks": 2203,
       "topics": [
         "audio",
         "instrumental",
@@ -3302,7 +3302,7 @@
         "vocals"
       ],
       "homepage": "",
-      "updatedAt": "2026-12-31T11:51:18Z",
+      "updatedAt": "2026-12-31T22:30:23Z",
       "starredAt": "2024-05-28T08:51:02Z",
       "category": "Frontend"
     },
@@ -3314,8 +3314,8 @@
       "htmlUrl": "https://github.com/Devolutions/UniGetUI",
       "description": "UniGetUI: The Graphical Interface for your package managers. Could be terribly described as a package manager manager to manage your package managers",
       "language": "C#",
-      "stars": 28287,
-      "forks": 1056,
+      "stars": 28301,
+      "forks": 1058,
       "topics": [
         "chocolatey",
         "cli",
@@ -3331,7 +3331,7 @@
         "winget"
       ],
       "homepage": "https://devolutions.net/unigetui/",
-      "updatedAt": "2026-12-31T13:27:43Z",
+      "updatedAt": "2026-12-31T22:49:09Z",
       "starredAt": "2024-08-19T15:56:36Z",
       "category": "Frontend"
     },
@@ -3343,7 +3343,7 @@
       "htmlUrl": "https://github.com/mihomo-party-org/clash-party",
       "description": ":electron: Another Mihomo GUI. ",
       "language": "TypeScript",
-      "stars": 27804,
+      "stars": 27811,
       "forks": 2193,
       "topics": [
         "clash",
@@ -3352,7 +3352,7 @@
         "mihomo"
       ],
       "homepage": "https://clashparty.org",
-      "updatedAt": "2026-12-31T13:29:15Z",
+      "updatedAt": "2026-12-31T22:38:26Z",
       "starredAt": "2024-12-18T09:07:46Z",
       "category": "Frontend"
     },
@@ -3364,8 +3364,8 @@
       "htmlUrl": "https://github.com/activepieces/activepieces",
       "description": "AI Agents & MCPs & AI Workflow Automation • (~400 MCP servers for AI agents) • AI Automation / AI Agent with MCPs • AI Workflows & AI Agents • MCPs for AI Agents",
       "language": "TypeScript",
-      "stars": 26406,
-      "forks": 4775,
+      "stars": 26415,
+      "forks": 4777,
       "topics": [
         "ai-agent",
         "ai-agent-tools",
@@ -3382,7 +3382,7 @@
         "workflows"
       ],
       "homepage": "https://www.activepieces.com",
-      "updatedAt": "2026-12-31T11:37:46Z",
+      "updatedAt": "2026-12-31T22:45:35Z",
       "starredAt": "2025-09-08T03:58:48Z",
       "category": "AI"
     },
@@ -3394,8 +3394,8 @@
       "htmlUrl": "https://github.com/monicahq/monica",
       "description": "Personal CRM and backend for your agents. Remember everything about your friends, family and business relationships.",
       "language": "PHP",
-      "stars": 26182,
-      "forks": 2696,
+      "stars": 26181,
+      "forks": 2697,
       "topics": [
         "crm",
         "family",
@@ -3406,7 +3406,7 @@
         "social"
       ],
       "homepage": "https://www.monicahq.com",
-      "updatedAt": "2026-12-31T12:45:16Z",
+      "updatedAt": "2026-12-31T19:19:34Z",
       "starredAt": "2025-01-03T12:39:24Z",
       "category": "AI"
     },
@@ -3418,8 +3418,8 @@
       "htmlUrl": "https://github.com/HBAI-Ltd/Toonflow-app",
       "description": "短剧、漫剧制作工具 Toonflow：开源 AI 视频创作平台，集成剧本创作、智能分镜、角色与场景资产管理、图像生成和视频生成。融合无限画布、AI Agent 与可视化工作流，支持本地部署、自选模型、跨平台客户端、MCP 与插件扩展。Open-source AI short drama and motion comic creation tool with an infinite canvas, AI agents, storyboarding, image and video generation. Self-hosted and extensible, with a canvas-based approach similar to LibTV and TapNow.",
       "language": "TypeScript",
-      "stars": 26003,
-      "forks": 4699,
+      "stars": 26026,
+      "forks": 4704,
       "topics": [
         "ai-agents",
         "ai-comic",
@@ -3443,7 +3443,7 @@
         "workflow-automation"
       ],
       "homepage": "https://toonflow.net",
-      "updatedAt": "2026-12-31T13:12:03Z",
+      "updatedAt": "2026-12-31T22:36:21Z",
       "starredAt": "2026-02-17T04:22:45Z",
       "category": "AI"
     },
@@ -3471,7 +3471,7 @@
       "htmlUrl": "https://github.com/slopus/happy",
       "description": "Orchestrate Claude, Codex and Grok in one app. Open-source (MIT), reuses the subscriptions you already pay for.",
       "language": "Swift",
-      "stars": 25250,
+      "stars": 25253,
       "forks": 2189,
       "topics": [
         "agent-orchestration",
@@ -3485,7 +3485,7 @@
         "hacktoberfest"
       ],
       "homepage": "https://happy.engineering/",
-      "updatedAt": "2026-12-31T12:48:30Z",
+      "updatedAt": "2026-12-31T21:47:34Z",
       "starredAt": "2026-04-07T07:59:24Z",
       "category": "AI"
     },
@@ -3522,8 +3522,8 @@
       "htmlUrl": "https://github.com/img2threejs/img2threejs",
       "description": "Rebuild the object in a reference image as a code-only, procedural, quality-gated, animation-ready Three.js model. Token-efficient image-to-3D.",
       "language": "Python",
-      "stars": 24380,
-      "forks": 2086,
+      "stars": 24422,
+      "forks": 2093,
       "topics": [
         "3d",
         "ai-agents",
@@ -3537,7 +3537,7 @@
         "webgl"
       ],
       "homepage": "https://img2threejs.io",
-      "updatedAt": "2026-12-31T13:24:20Z",
+      "updatedAt": "2026-12-31T22:48:02Z",
       "starredAt": "2026-07-20T04:00:01Z",
       "category": "AI"
     },
@@ -3550,7 +3550,7 @@
       "description": "Roo Code gives you a whole dev team of AI agents in your code editor.",
       "language": "TypeScript",
       "stars": 24214,
-      "forks": 3455,
+      "forks": 3454,
       "topics": [],
       "homepage": "https://roocode.com",
       "updatedAt": "2026-12-31T13:03:40Z",
@@ -3565,8 +3565,8 @@
       "htmlUrl": "https://github.com/steipete/CodexBar",
       "description": "Show usage stats for OpenAI Codex and Claude Code, without having to login.",
       "language": "Swift",
-      "stars": 23998,
-      "forks": 2380,
+      "stars": 24000,
+      "forks": 2381,
       "topics": [
         "ai",
         "claude-code",
@@ -3574,7 +3574,7 @@
         "swift"
       ],
       "homepage": "https://codex.bar",
-      "updatedAt": "2026-12-31T12:39:33Z",
+      "updatedAt": "2026-12-31T22:42:18Z",
       "starredAt": "2026-02-02T06:12:49Z",
       "category": "AI"
     },
@@ -3586,11 +3586,11 @@
       "htmlUrl": "https://github.com/claude-code-best/claude-code",
       "description": "原汁原昧 Claude Code 可运行,可构建, 可调试版; 生产级工程化, 企业级可靠性; 安全无毒, 内存泄露修复",
       "language": "TypeScript",
-      "stars": 23833,
+      "stars": 23840,
       "forks": 16402,
       "topics": [],
       "homepage": "https://ccb.agent-aura.top/",
-      "updatedAt": "2026-12-31T11:31:09Z",
+      "updatedAt": "2026-12-31T19:30:48Z",
       "starredAt": "2026-06-15T07:19:25Z",
       "category": "Frontend"
     },
@@ -3618,7 +3618,7 @@
         "rag"
       ],
       "homepage": "https://maxkb.cn",
-      "updatedAt": "2026-12-31T13:11:05Z",
+      "updatedAt": "2026-12-31T21:20:00Z",
       "starredAt": "2025-12-28T15:13:42Z",
       "category": "AI"
     },
@@ -3630,8 +3630,8 @@
       "htmlUrl": "https://github.com/MatsuriDayo/NekoBoxForAndroid",
       "description": "NekoBox for Android / sing-box / universal proxy toolchain for Android",
       "language": "Kotlin",
-      "stars": 23807,
-      "forks": 2057,
+      "stars": 23810,
+      "forks": 2058,
       "topics": [
         "android",
         "gfw",
@@ -3643,7 +3643,7 @@
         "vpn"
       ],
       "homepage": "https://matsuridayo.github.io/project-archive/",
-      "updatedAt": "2026-12-31T13:20:31Z",
+      "updatedAt": "2026-12-31T22:29:30Z",
       "starredAt": "2025-07-22T08:31:17Z",
       "category": "AI"
     },
@@ -3674,8 +3674,8 @@
       "htmlUrl": "https://github.com/czlonkowski/n8n-mcp",
       "description": "MCP server that lets Claude, ChatGPT, Cursor and other AI assistants operate n8n: debug, edit, validate, test and build workflows on any n8n instance",
       "language": "TypeScript",
-      "stars": 23486,
-      "forks": 3704,
+      "stars": 23489,
+      "forks": 3705,
       "topics": [
         "mcp",
         "mcp-server",
@@ -3683,7 +3683,7 @@
         "workflows"
       ],
       "homepage": "https://www.n8n-mcp.com/",
-      "updatedAt": "2026-12-31T12:37:55Z",
+      "updatedAt": "2026-12-31T20:39:10Z",
       "starredAt": "2025-12-27T11:52:51Z",
       "category": "AI"
     },
@@ -3695,8 +3695,8 @@
       "htmlUrl": "https://github.com/k4yt3x/video2x",
       "description": "A machine learning-based video super resolution and frame interpolation framework. Est. Hack the Valley II, 2018.",
       "language": "C++",
-      "stars": 23359,
-      "forks": 2052,
+      "stars": 23366,
+      "forks": 2053,
       "topics": [
         "anime4k",
         "frame-interpolation",
@@ -3710,7 +3710,7 @@
         "vulkan"
       ],
       "homepage": "https://docs.video2x.org",
-      "updatedAt": "2026-12-31T13:02:43Z",
+      "updatedAt": "2026-12-31T22:29:18Z",
       "starredAt": "2026-02-20T16:01:19Z",
       "category": "Frontend"
     },
@@ -3722,8 +3722,8 @@
       "htmlUrl": "https://github.com/jlcodes99/cockpit-tools",
       "description": " 🚀 通用 AI IDE 账号管理工具：支持 Antigravity / Codex / GitHub Copilot / Windsurf / Kiro / Cursor / Gemini-cli / CodeBuddy，多账号切换、配额监控、自动唤醒与多开实例管理。 🚀 Universal AI IDE account manager for Antigravity / Codex / GitHub Copilot / Windsurf / Kiro / Cursor / Gemini-cli / CodeBuddy, with multi-account switching, quota monitoring, wake-up automation, and multi-insta",
       "language": "Rust",
-      "stars": 23104,
-      "forks": 2132,
+      "stars": 23113,
+      "forks": 2135,
       "topics": [
         "account-manager",
         "ai",
@@ -3736,7 +3736,7 @@
         "windsurf"
       ],
       "homepage": "https://github.com/jlcodes99/cockpit-tools#readme",
-      "updatedAt": "2026-12-31T13:25:55Z",
+      "updatedAt": "2026-12-31T21:49:08Z",
       "starredAt": "2026-07-24T10:21:49Z",
       "category": "AI"
     },
@@ -3748,8 +3748,8 @@
       "htmlUrl": "https://github.com/bggRGjQaUbCoE/PiliPlus",
       "description": "PiliPlus",
       "language": "Dart",
-      "stars": 23012,
-      "forks": 2025,
+      "stars": 23022,
+      "forks": 2027,
       "topics": [
         "android",
         "flutter",
@@ -3759,7 +3759,7 @@
         "windows"
       ],
       "homepage": "",
-      "updatedAt": "2026-12-31T12:58:01Z",
+      "updatedAt": "2026-12-31T22:40:02Z",
       "starredAt": "2025-12-28T11:31:28Z",
       "category": "Mobile"
     },
@@ -3771,14 +3771,14 @@
       "htmlUrl": "https://github.com/newsnext/newsnow",
       "description": "Elegant reading of real-time and hottest news",
       "language": "TypeScript",
-      "stars": 22856,
+      "stars": 22857,
       "forks": 6227,
       "topics": [
         "elegant",
         "news"
       ],
       "homepage": "https://newsnow.busiyi.world",
-      "updatedAt": "2026-12-31T10:38:28Z",
+      "updatedAt": "2026-12-31T17:50:22Z",
       "starredAt": "2025-01-06T15:08:15Z",
       "category": "Frontend"
     },
@@ -3791,10 +3791,10 @@
       "description": "Ralph is an autonomous AI agent loop that runs repeatedly until all PRD items are complete. ",
       "language": "TypeScript",
       "stars": 22536,
-      "forks": 2128,
+      "forks": 2129,
       "topics": [],
       "homepage": "https://x.com/ryancarson/status/2008548371712135632",
-      "updatedAt": "2026-12-31T11:01:33Z",
+      "updatedAt": "2026-12-31T16:11:22Z",
       "starredAt": "2026-02-04T00:33:00Z",
       "category": "AI"
     },
@@ -3817,7 +3817,7 @@
         "xiaohongshu"
       ],
       "homepage": "https://github.com/putyy/res-downloader",
-      "updatedAt": "2026-12-31T13:03:25Z",
+      "updatedAt": "2026-12-31T18:08:46Z",
       "starredAt": "2024-04-12T12:33:14Z",
       "category": "AI"
     },
@@ -3829,7 +3829,7 @@
       "htmlUrl": "https://github.com/AutomaApp/automa",
       "description": "A browser extension for automating your browser by connecting blocks",
       "language": "Vue",
-      "stars": 21749,
+      "stars": 21750,
       "forks": 2330,
       "topics": [
         "automation",
@@ -3843,7 +3843,7 @@
         "workflow"
       ],
       "homepage": "https://www.goautoma.com/extension",
-      "updatedAt": "2026-12-31T10:15:03Z",
+      "updatedAt": "2026-12-31T21:29:30Z",
       "starredAt": "2024-12-25T01:45:29Z",
       "category": "Frontend"
     },
@@ -3855,7 +3855,7 @@
       "htmlUrl": "https://github.com/modelscope/FunASR",
       "description": "Open-source speech recognition toolkit for training, inference, streaming ASR, VAD, punctuation, speaker diarization pipelines, and OpenAI-compatible/MCP serving.",
       "language": "Python",
-      "stars": 21535,
+      "stars": 21538,
       "forks": 2237,
       "topics": [
         "asr",
@@ -3880,7 +3880,7 @@
         "whisper-alternative"
       ],
       "homepage": "https://www.funasr.com/",
-      "updatedAt": "2026-12-31T09:26:51Z",
+      "updatedAt": "2026-12-31T21:08:06Z",
       "starredAt": "2026-04-18T06:37:16Z",
       "category": "AI"
     },
@@ -3916,8 +3916,8 @@
       "htmlUrl": "https://github.com/birobirobiro/awesome-shadcn-ui",
       "description": "A curated list of awesome things related to shadcn/ui.",
       "language": "TypeScript",
-      "stars": 21013,
-      "forks": 1509,
+      "stars": 21014,
+      "forks": 1511,
       "topics": [
         "awesome",
         "awesome-list",
@@ -3929,7 +3929,7 @@
         "shadcn-ui"
       ],
       "homepage": "https://awesomeshadcn.dev/",
-      "updatedAt": "2026-12-31T10:42:01Z",
+      "updatedAt": "2026-12-31T13:42:24Z",
       "starredAt": "2026-01-18T17:25:04Z",
       "category": "Frontend"
     },
@@ -3941,7 +3941,7 @@
       "htmlUrl": "https://github.com/kortix-ai/CompanyOS",
       "description": "Kortix CompanyOS – the open-source operating system for the AI-native company. Connect every data source, orchestrate agents, and keep their skills, memory and connectors in one git repo you own. Any model, in our cloud or yours.",
       "language": "TypeScript",
-      "stars": 20996,
+      "stars": 20997,
       "forks": 3485,
       "topics": [
         "agent-orchestration",
@@ -3966,7 +3966,7 @@
         "self-hosted-ai"
       ],
       "homepage": "https://kortix.com",
-      "updatedAt": "2026-12-31T10:57:59Z",
+      "updatedAt": "2026-12-31T20:28:53Z",
       "starredAt": "2025-07-03T09:34:09Z",
       "category": "AI"
     },
@@ -3978,7 +3978,7 @@
       "htmlUrl": "https://github.com/datawhalechina/easy-vibe",
       "description": "💻  Vibe Coding 101｜Your First Course For AI Product Builders.",
       "language": "JavaScript",
-      "stars": 20769,
+      "stars": 20770,
       "forks": 2011,
       "topics": [
         "agent",
@@ -4003,7 +4003,7 @@
         "workflow"
       ],
       "homepage": "https://datawhalechina.github.io/easy-vibe/",
-      "updatedAt": "2026-12-31T12:09:38Z",
+      "updatedAt": "2026-12-31T19:51:26Z",
       "starredAt": "2026-04-18T06:30:00Z",
       "category": "AI"
     },
@@ -4015,7 +4015,7 @@
       "htmlUrl": "https://github.com/lively-community/lively",
       "description": "Free and open-source software that allows users to set animated desktop wallpapers and screensavers powered by WinUI 3.",
       "language": "C#",
-      "stars": 20662,
+      "stars": 20669,
       "forks": 1482,
       "topics": [
         "csharp",
@@ -4040,7 +4040,7 @@
         "winui3"
       ],
       "homepage": "https://livelywallpaper.net",
-      "updatedAt": "2026-12-31T12:46:57Z",
+      "updatedAt": "2026-12-31T22:42:45Z",
       "starredAt": "2024-09-25T20:12:33Z",
       "category": "Frontend"
     },
@@ -4052,8 +4052,8 @@
       "htmlUrl": "https://github.com/jianchang512/pyvideotrans",
       "description": "Translate the video from one language to another and embed dubbing & subtitles.",
       "language": "Python",
-      "stars": 20287,
-      "forks": 2584,
+      "stars": 20291,
+      "forks": 2585,
       "topics": [
         "speech-to-text",
         "stt",
@@ -4063,7 +4063,7 @@
         "video-transition"
       ],
       "homepage": "https://pyvideotrans.com",
-      "updatedAt": "2026-12-31T13:03:27Z",
+      "updatedAt": "2026-12-31T17:53:54Z",
       "starredAt": "2024-08-19T13:47:43Z",
       "category": "Backend"
     },
@@ -4075,8 +4075,8 @@
       "htmlUrl": "https://github.com/whyour/qinglong",
       "description": "支持 Python3、JavaScript、Shell、Typescript 的定时任务管理平台（Timed task management platform supporting Python3, JavaScript, Shell, Typescript）",
       "language": "JavaScript",
-      "stars": 20233,
-      "forks": 3232,
+      "stars": 20237,
+      "forks": 3233,
       "topics": [
         "crontab",
         "docker",
@@ -4087,7 +4087,7 @@
         "typescript"
       ],
       "homepage": "https://qinglong.online",
-      "updatedAt": "2026-12-31T12:51:03Z",
+      "updatedAt": "2026-12-31T21:38:19Z",
       "starredAt": "2021-10-12T09:45:27Z",
       "category": "Backend"
     },
@@ -4099,7 +4099,7 @@
       "htmlUrl": "https://github.com/lionsoul2014/ip2region",
       "description": "Ip2region is an offline IP-to-Region localization library and IP data management framework with both IPv4 and IPv6 supports, 10-microsecond level query efficiency, xdb search client for many programming languages",
       "language": "Java",
-      "stars": 20115,
+      "stars": 20116,
       "forks": 3123,
       "topics": [
         "ip-address",
@@ -4118,7 +4118,7 @@
         "xdb-ipv6"
       ],
       "homepage": "https://ip2region.net",
-      "updatedAt": "2026-12-31T10:58:33Z",
+      "updatedAt": "2026-12-31T19:25:46Z",
       "starredAt": "2025-10-23T15:30:47Z",
       "category": "Backend"
     },
@@ -4130,8 +4130,8 @@
       "htmlUrl": "https://github.com/lss233/kirara-ai",
       "description": "🤖 可 DIY 的 多模态 AI 聊天机器人 | 🚀 快速接入 微信、 QQ、Telegram、等聊天平台 | 🦈支持DeepSeek、Grok、Claude、Ollama、Gemini、OpenAI | 工作流系统、网页搜索、AI画图、人设调教、虚拟女仆、语音对话 | ",
       "language": "Python",
-      "stars": 19883,
-      "forks": 1871,
+      "stars": 19892,
+      "forks": 1872,
       "topics": [
         "bard",
         "bot",
@@ -4155,7 +4155,7 @@
         "xinghuo"
       ],
       "homepage": "https://kirara-docs.app.lss233.com/",
-      "updatedAt": "2026-12-31T12:55:54Z",
+      "updatedAt": "2026-12-31T22:40:15Z",
       "starredAt": "2023-05-24T07:39:45Z",
       "category": "AI"
     },
@@ -4167,11 +4167,11 @@
       "htmlUrl": "https://github.com/kvcache-ai/ktransformers",
       "description": "A Flexible Framework for Experiencing Heterogeneous LLM Inference/Fine-tune Optimizations",
       "language": "Python",
-      "stars": 19833,
-      "forks": 1640,
+      "stars": 19835,
+      "forks": 1641,
       "topics": [],
       "homepage": "https://kvcache-ai.github.io/ktransformers/",
-      "updatedAt": "2026-12-31T11:50:43Z",
+      "updatedAt": "2026-12-31T22:08:48Z",
       "starredAt": "2025-02-12T11:35:26Z",
       "category": "AI"
     },
@@ -4183,8 +4183,8 @@
       "htmlUrl": "https://github.com/Robbyant/lingbot-map",
       "description": "[ECCV 2026 Best Paper Award Candidate] LingBot-Map: Geometric Context Transformer for Streaming 3D Reconstruction",
       "language": "Python",
-      "stars": 19763,
-      "forks": 2010,
+      "stars": 19762,
+      "forks": 2009,
       "topics": [
         "3d-reconstruction",
         "3d-vision",
@@ -4194,7 +4194,7 @@
         "slam"
       ],
       "homepage": "",
-      "updatedAt": "2026-12-31T11:19:41Z",
+      "updatedAt": "2026-12-31T22:13:17Z",
       "starredAt": "2026-07-16T18:28:02Z",
       "category": "Backend"
     },
@@ -4206,8 +4206,8 @@
       "htmlUrl": "https://github.com/babalae/better-genshin-impact",
       "description": "📦BetterGI · 更好的原神 - 自动拾取 | 自动剧情 | 全自动钓鱼(AI) | 全自动七圣召唤 | 自动伐木 | 自动刷本 | 自动采集/挖矿/锄地 | 一条龙 | 全连音游 | 自动烹饪 | 桌面分身 - UI Automation Testing Tools For Genshin Impact",
       "language": "C#",
-      "stars": 19377,
-      "forks": 1478,
+      "stars": 19383,
+      "forks": 1477,
       "topics": [
         "auto-play-game",
         "automatic",
@@ -4217,7 +4217,7 @@
         "yuanshen"
       ],
       "homepage": "https://bettergi.com",
-      "updatedAt": "2026-12-31T13:15:26Z",
+      "updatedAt": "2026-12-31T20:37:17Z",
       "starredAt": "2024-10-31T07:36:48Z",
       "category": "AI"
     },
@@ -4229,8 +4229,8 @@
       "htmlUrl": "https://github.com/JoeanAmier/TikTokDownloader",
       "description": "抖音 / TikTok 平台作品下载/数据采集工具",
       "language": "JavaScript",
-      "stars": 18479,
-      "forks": 2948,
+      "stars": 18480,
+      "forks": 2949,
       "topics": [
         "api",
         "csv",
@@ -4251,7 +4251,7 @@
         "xlsx"
       ],
       "homepage": "https://discord.com/invite/ZYtmgKud9Y",
-      "updatedAt": "2026-12-31T11:17:27Z",
+      "updatedAt": "2026-12-31T15:47:46Z",
       "starredAt": "2024-05-29T03:47:49Z",
       "category": "Backend"
     },
@@ -4286,7 +4286,7 @@
       "description": "[NeurIPS 2022] Towards Robust Blind Face Restoration with Codebook Lookup Transformer",
       "language": "Python",
       "stars": 18313,
-      "forks": 3733,
+      "forks": 3732,
       "topics": [
         "codebook",
         "codeformer",
@@ -4310,7 +4310,7 @@
       "htmlUrl": "https://github.com/xpzouying/xiaohongshu-mcp",
       "description": "MCP for xiaohongshu.com",
       "language": "Go",
-      "stars": 18146,
+      "stars": 18148,
       "forks": 2652,
       "topics": [
         "mcp",
@@ -4318,7 +4318,7 @@
         "xiaohongshu-mcp"
       ],
       "homepage": "https://www.haha.ai/xiaohongshu-mcp",
-      "updatedAt": "2026-12-31T09:37:04Z",
+      "updatedAt": "2026-12-31T20:00:17Z",
       "starredAt": "2025-09-08T03:56:33Z",
       "category": "Backend"
     },
@@ -4330,8 +4330,8 @@
       "htmlUrl": "https://github.com/darkroomengineering/lenis",
       "description": "Smooth scroll as it should be",
       "language": "TypeScript",
-      "stars": 18115,
-      "forks": 890,
+      "stars": 18121,
+      "forks": 892,
       "topics": [
         "darkroom-engineering",
         "performance",
@@ -4344,7 +4344,7 @@
         "vue"
       ],
       "homepage": "https://lenis.dev",
-      "updatedAt": "2026-12-31T10:30:15Z",
+      "updatedAt": "2026-12-31T17:41:22Z",
       "starredAt": "2026-01-04T03:41:01Z",
       "category": "Frontend"
     },
@@ -4380,7 +4380,7 @@
       "htmlUrl": "https://github.com/OpenEmu/OpenEmu",
       "description": "🕹 Retro video game emulation for macOS",
       "language": "Swift",
-      "stars": 17912,
+      "stars": 17913,
       "forks": 1374,
       "topics": [
         "emulation",
@@ -4391,7 +4391,7 @@
         "retrogaming"
       ],
       "homepage": "https://openemu.org",
-      "updatedAt": "2026-12-31T12:41:10Z",
+      "updatedAt": "2026-12-31T20:35:29Z",
       "starredAt": "2020-03-01T07:57:39Z",
       "category": "Mobile"
     },
@@ -4403,11 +4403,11 @@
       "htmlUrl": "https://github.com/Lakr233/vphone-cli",
       "description": "Run a virtual iPhone on an Apple Silicon Mac.",
       "language": "Swift",
-      "stars": 17816,
-      "forks": 2083,
+      "stars": 17822,
+      "forks": 2084,
       "topics": [],
       "homepage": "",
-      "updatedAt": "2026-12-31T13:04:09Z",
+      "updatedAt": "2026-12-31T21:44:53Z",
       "starredAt": "2026-03-02T05:32:48Z",
       "category": "Mobile"
     },
@@ -4419,7 +4419,7 @@
       "htmlUrl": "https://github.com/ParadevAI/Paradev",
       "description": "Paradev is an open-source Codex App and Conductor alternative. Orchestrate an army coding agents in parallel with your own subscriptions.",
       "language": "TypeScript",
-      "stars": 17784,
+      "stars": 17789,
       "forks": 1626,
       "topics": [
         "ade",
@@ -4444,7 +4444,7 @@
         "worktrees"
       ],
       "homepage": "https://paradev.com",
-      "updatedAt": "2026-12-31T12:47:04Z",
+      "updatedAt": "2026-12-31T22:29:40Z",
       "starredAt": "2026-04-09T07:44:45Z",
       "category": "AI"
     },
@@ -4456,11 +4456,11 @@
       "htmlUrl": "https://github.com/Mikubill/sd-webui-controlnet",
       "description": "WebUI extension for ControlNet",
       "language": "Python",
-      "stars": 17760,
+      "stars": 17759,
       "forks": 1985,
       "topics": [],
       "homepage": "",
-      "updatedAt": "2026-12-31T06:28:44Z",
+      "updatedAt": "2026-12-31T16:56:01Z",
       "starredAt": "2023-04-21T05:11:43Z",
       "category": "Frontend"
     },
@@ -4472,8 +4472,8 @@
       "htmlUrl": "https://github.com/hicccc77/WeFlow",
       "description": "WeFlow - 一个本地的微信聊天记录导出和年度报告应用",
       "language": "TypeScript",
-      "stars": 17460,
-      "forks": 1121,
+      "stars": 17469,
+      "forks": 1123,
       "topics": [
         "annual-report",
         "data-analysis",
@@ -4482,7 +4482,7 @@
         "wechat"
       ],
       "homepage": "https://weflow.top",
-      "updatedAt": "2026-12-31T13:29:44Z",
+      "updatedAt": "2026-12-31T19:06:07Z",
       "starredAt": "2026-01-16T11:36:39Z",
       "category": "Data"
     },
@@ -4494,8 +4494,8 @@
       "htmlUrl": "https://github.com/CoplayDev/unity-mcp",
       "description": "Unity MCP acts as a bridge between AI assistants and your Unity Editor. Give your LLM tools to manage assets, control scenes, edit scripts, and automate tasks within Unity.",
       "language": "C#",
-      "stars": 17251,
-      "forks": 1768,
+      "stars": 17263,
+      "forks": 1769,
       "topics": [
         "ai",
         "ai-integration",
@@ -4515,7 +4515,7 @@
         "videogames"
       ],
       "homepage": "https://coplaydev.github.io/unity-mcp/",
-      "updatedAt": "2026-12-31T13:21:24Z",
+      "updatedAt": "2026-12-31T21:29:16Z",
       "starredAt": "2026-07-13T14:39:44Z",
       "category": "AI"
     },
@@ -4528,7 +4528,7 @@
       "description": "The most scalable and reliable MQTT broker for AI, IoT, IIoT and connected vehicles",
       "language": "Erlang",
       "stars": 17039,
-      "forks": 2611,
+      "forks": 2610,
       "topics": [
         "aiot",
         "broker",
@@ -4564,11 +4564,11 @@
       "htmlUrl": "https://github.com/LiveContainer/LiveContainer",
       "description": "Run iOS apps without actually installing them!",
       "language": "Swift",
-      "stars": 16277,
-      "forks": 1566,
+      "stars": 16292,
+      "forks": 1571,
       "topics": [],
       "homepage": "",
-      "updatedAt": "2026-12-31T12:43:39Z",
+      "updatedAt": "2026-12-31T22:23:38Z",
       "starredAt": "2026-12-17T17:56:07Z",
       "category": "AI"
     },
@@ -4580,11 +4580,11 @@
       "htmlUrl": "https://github.com/Fei-Away/Codex-Dream-Skin",
       "description": "Codex Dream Skin",
       "language": "JavaScript",
-      "stars": 15654,
+      "stars": 15656,
       "forks": 1410,
       "topics": [],
       "homepage": "https://www.dreamskin.cc",
-      "updatedAt": "2026-12-31T13:09:31Z",
+      "updatedAt": "2026-12-31T19:05:33Z",
       "starredAt": "2026-07-16T06:38:26Z",
       "category": "Backend"
     },
@@ -4596,7 +4596,7 @@
       "htmlUrl": "https://github.com/cockpit-project/cockpit",
       "description": "Cockpit is a web-based graphical interface for servers.",
       "language": "Python",
-      "stars": 15621,
+      "stars": 15625,
       "forks": 1399,
       "topics": [
         "cockpit",
@@ -4604,7 +4604,7 @@
         "linux-servers"
       ],
       "homepage": "http://www.cockpit-project.org/",
-      "updatedAt": "2026-12-31T12:56:22Z",
+      "updatedAt": "2026-12-31T19:28:52Z",
       "starredAt": "2026-06-20T09:58:45Z",
       "category": "Backend"
     },
@@ -4659,11 +4659,11 @@
       "htmlUrl": "https://github.com/alienator88/Pearcleaner",
       "description": "A free, source-available and fair-code licensed mac app cleaner",
       "language": "Swift",
-      "stars": 15383,
-      "forks": 427,
+      "stars": 15384,
+      "forks": 428,
       "topics": [],
       "homepage": "https://itsalin.com/appInfo/?id=pearcleaner",
-      "updatedAt": "2026-12-31T13:03:27Z",
+      "updatedAt": "2026-12-31T21:26:53Z",
       "starredAt": "2025-11-03T14:42:29Z",
       "category": "AI"
     },
@@ -4675,8 +4675,8 @@
       "htmlUrl": "https://github.com/siteboon/claudecodeui",
       "description": "Use Claude Code, OpenCode, Cursor CLI, and Codex on mobile and web with CloudCLI (aka Claude Code UI). CloudCLI is a free open source webui/GUI that helps you manage your Claude Code session and projects remotely.",
       "language": "TypeScript",
-      "stars": 15183,
-      "forks": 2268,
+      "stars": 15184,
+      "forks": 2267,
       "topics": [
         "anthropic",
         "anthropic-ai",
@@ -4693,7 +4693,7 @@
         "ui"
       ],
       "homepage": "https://cloudcli.ai",
-      "updatedAt": "2026-12-31T13:09:42Z",
+      "updatedAt": "2026-12-31T18:53:57Z",
       "starredAt": "2026-02-07T18:03:33Z",
       "category": "AI"
     },
@@ -4706,7 +4706,7 @@
       "description": "SMSBoom - Deprecate: Due to judicial reasons, the repository has been suspended!",
       "language": "Python",
       "stars": 15006,
-      "forks": 3503,
+      "forks": 3504,
       "topics": [
         "deprecated"
       ],
@@ -4723,7 +4723,7 @@
       "htmlUrl": "https://github.com/palmier-io/palmier-pro",
       "description": "macOS video editor built for AI",
       "language": "Swift",
-      "stars": 14964,
+      "stars": 14966,
       "forks": 1177,
       "topics": [
         "ai-video",
@@ -4735,7 +4735,7 @@
         "video-editor"
       ],
       "homepage": "https://palmier.io",
-      "updatedAt": "2026-12-31T12:20:51Z",
+      "updatedAt": "2026-12-31T22:01:46Z",
       "starredAt": "2026-06-22T16:25:35Z",
       "category": "AI"
     },
@@ -4757,7 +4757,7 @@
         "vsr"
       ],
       "homepage": "",
-      "updatedAt": "2026-12-31T13:03:27Z",
+      "updatedAt": "2026-12-31T15:53:41Z",
       "starredAt": "2025-02-20T14:41:45Z",
       "category": "AI"
     },
@@ -4769,7 +4769,7 @@
       "htmlUrl": "https://github.com/hq450/fancyss",
       "description": "fancyss is a project providing tools to across the GFW on asuswrt/merlin based router.",
       "language": "Shell",
-      "stars": 13932,
+      "stars": 13931,
       "forks": 3242,
       "topics": [
         "arm",
@@ -4784,7 +4784,7 @@
         "xray"
       ],
       "homepage": "",
-      "updatedAt": "2026-12-31T13:24:31Z",
+      "updatedAt": "2026-12-31T18:11:57Z",
       "starredAt": "2020-07-21T06:10:25Z",
       "category": "AI"
     },
@@ -4796,7 +4796,7 @@
       "htmlUrl": "https://github.com/sunnyyoung/WeChatTweak",
       "description": "A command-line tool for tweaking WeChat - 首款微信 macOS 客户端撤回拦截与多开 🔨",
       "language": "Swift",
-      "stars": 13825,
+      "stars": 13824,
       "forks": 1676,
       "topics": [
         "alfred",
@@ -4821,7 +4821,7 @@
         "weixin-tweak"
       ],
       "homepage": "https://www.tweaks.app",
-      "updatedAt": "2026-12-31T01:01:23Z",
+      "updatedAt": "2026-12-31T16:46:23Z",
       "starredAt": "2026-01-21T03:50:26Z",
       "category": "Mobile"
     },
@@ -4833,7 +4833,7 @@
       "htmlUrl": "https://github.com/metersphere/metersphere",
       "description": "MeterSphere 是新一代的开源持续测试工具，内置 AI 助手，让软件测试工作更简单、更高效，不再成为持续交付的瓶颈。",
       "language": "Java",
-      "stars": 13701,
+      "stars": 13702,
       "forks": 2849,
       "topics": [
         "api-testing",
@@ -4849,7 +4849,7 @@
         "testlink-alternative"
       ],
       "homepage": "https://metersphere.io/",
-      "updatedAt": "2026-12-31T07:37:08Z",
+      "updatedAt": "2026-12-31T16:16:19Z",
       "starredAt": "2024-08-23T16:45:26Z",
       "category": "AI"
     },
@@ -4861,8 +4861,8 @@
       "htmlUrl": "https://github.com/doocs/md",
       "description": "✍ WeChat Markdown Editor | 一款高度简洁的微信 Markdown 编辑器：支持 Markdown 语法、自定义主题样式、内容管理、多图床、AI 助手等特性",
       "language": "TypeScript",
-      "stars": 13689,
-      "forks": 2269,
+      "stars": 13690,
+      "forks": 2268,
       "topics": [
         "ai-bot",
         "doocs",
@@ -4878,7 +4878,7 @@
         "weixin"
       ],
       "homepage": "https://md.doocs.org",
-      "updatedAt": "2026-12-31T07:21:03Z",
+      "updatedAt": "2026-12-31T21:32:49Z",
       "starredAt": "2025-04-25T11:12:58Z",
       "category": "AI"
     },
@@ -4914,7 +4914,7 @@
       "htmlUrl": "https://github.com/libnyanpasu/clash-nyanpasu",
       "description": "Clash Nyanpasu～(∠・ω< )⌒☆​",
       "language": "Rust",
-      "stars": 13425,
+      "stars": 13427,
       "forks": 817,
       "topics": [
         "clash",
@@ -4930,7 +4930,7 @@
         "tauri-app"
       ],
       "homepage": "https://nyanpasu.org",
-      "updatedAt": "2026-12-31T12:09:23Z",
+      "updatedAt": "2026-12-31T17:23:51Z",
       "starredAt": "2024-08-24T04:47:41Z",
       "category": "Frontend"
     },
@@ -4942,8 +4942,8 @@
       "htmlUrl": "https://github.com/Wei-Shaw/claude-relay-service",
       "description": "CRS-自建Claude Code镜像，一站式开源中转服务，让 Claude、OpenAI、Gemini、Droid 订阅统一接入，支持拼车共享，更高效分摊成本，原生工具无缝使用。",
       "language": "JavaScript",
-      "stars": 12891,
-      "forks": 1884,
+      "stars": 12893,
+      "forks": 1885,
       "topics": [
         "claude",
         "claude-api",
@@ -4957,7 +4957,7 @@
         "gemini-cli"
       ],
       "homepage": "https://pincc.ai",
-      "updatedAt": "2026-12-31T13:03:50Z",
+      "updatedAt": "2026-12-31T17:30:08Z",
       "starredAt": "2026-02-05T01:04:02Z",
       "category": "AI"
     },
@@ -5000,7 +5000,7 @@
       "htmlUrl": "https://github.com/jason5ng32/MyIP",
       "description": "The best IP Toolbox. Check your IP address & geolocation, test IP for WebRTC and DNS IP leaks, run an IP quality check, browser fingerprint check, website availability check, network speed test, global latency test, MTR test, Whois search, and more.",
       "language": "JavaScript",
-      "stars": 12677,
+      "stars": 12678,
       "forks": 1321,
       "topics": [
         "awesome",
@@ -5025,7 +5025,7 @@
         "whois-lookup"
       ],
       "homepage": "https://ipcheck.ing",
-      "updatedAt": "2026-12-31T10:43:50Z",
+      "updatedAt": "2026-12-31T17:36:12Z",
       "starredAt": "2024-12-01T19:18:51Z",
       "category": "AI"
     },
@@ -5037,7 +5037,7 @@
       "htmlUrl": "https://github.com/typecho/typecho",
       "description": "A PHP Blogging Platform. Simple and Powerful.",
       "language": "PHP",
-      "stars": 12468,
+      "stars": 12470,
       "forks": 2104,
       "topics": [
         "blog",
@@ -5046,7 +5046,7 @@
         "typecho"
       ],
       "homepage": "http://typecho.org",
-      "updatedAt": "2026-12-31T12:58:22Z",
+      "updatedAt": "2026-12-31T21:38:12Z",
       "starredAt": "2024-10-14T13:09:26Z",
       "category": "Other"
     },
@@ -5078,7 +5078,7 @@
       "htmlUrl": "https://github.com/willwulfken/MidJourney-Styles-and-Keywords-Reference",
       "description": "A reference containing Styles and Keywords that you can use with MidJourney AI. There are also pages showing resolution comparison, image weights, and much more!",
       "language": "",
-      "stars": 12356,
+      "stars": 12355,
       "forks": 1597,
       "topics": [
         "ai",
@@ -5100,7 +5100,7 @@
         "styles"
       ],
       "homepage": "",
-      "updatedAt": "2026-12-30T08:06:06Z",
+      "updatedAt": "2026-12-31T13:41:59Z",
       "starredAt": "2023-06-16T07:11:47Z",
       "category": "AI"
     },
@@ -5112,7 +5112,7 @@
       "htmlUrl": "https://github.com/AIsouler/GKD_subscription",
       "description": "GKD 第三方订阅规则",
       "language": "TypeScript",
-      "stars": 12292,
+      "stars": 12297,
       "forks": 514,
       "topics": [
         "gkd",
@@ -5120,7 +5120,7 @@
         "typescript"
       ],
       "homepage": "",
-      "updatedAt": "2026-12-31T11:46:00Z",
+      "updatedAt": "2026-12-31T19:47:13Z",
       "starredAt": "2024-11-19T17:22:44Z",
       "category": "Frontend"
     },
@@ -5132,8 +5132,8 @@
       "htmlUrl": "https://github.com/getagentseal/codeburn",
       "description": "Free, local tool to track AI coding token usage and cost across 37 tools and agents (Claude Code, Cursor, Codex, Gemini and more), by model, project, and task. npx codeburn",
       "language": "TypeScript",
-      "stars": 12228,
-      "forks": 968,
+      "stars": 12230,
+      "forks": 969,
       "topics": [
         "ai-coding",
         "claude-code",
@@ -5149,7 +5149,7 @@
         "web-dashboard"
       ],
       "homepage": "https://codeburn.app/",
-      "updatedAt": "2026-12-31T11:11:11Z",
+      "updatedAt": "2026-12-31T17:03:32Z",
       "starredAt": "2026-04-16T14:10:44Z",
       "category": "AI"
     },
@@ -5161,15 +5161,15 @@
       "htmlUrl": "https://github.com/assimon/dujiaoka",
       "description": "🦄独角数卡(自动售货系统)-开源站长自动化售货解决方案、高效、稳定、快速！🚀🚀🎉🎉",
       "language": "",
-      "stars": 12092,
-      "forks": 2772,
+      "stars": 12091,
+      "forks": 2774,
       "topics": [
         "dujiaofaka",
         "dujiaoka",
         "faka"
       ],
       "homepage": "https://t.me/dujiaoka",
-      "updatedAt": "2026-12-31T13:02:43Z",
+      "updatedAt": "2026-12-31T15:42:23Z",
       "starredAt": "2023-03-07T12:14:13Z",
       "category": "Other"
     },
@@ -5181,11 +5181,11 @@
       "htmlUrl": "https://github.com/dontbesilent2025/dbskill",
       "description": "dontbesilent 的商业诊断 Skills",
       "language": "Python",
-      "stars": 11866,
+      "stars": 11867,
       "forks": 1369,
       "topics": [],
       "homepage": "",
-      "updatedAt": "2026-12-31T06:33:20Z",
+      "updatedAt": "2026-12-31T13:58:59Z",
       "starredAt": "2026-08-12T08:27:15Z",
       "category": "Backend"
     },
@@ -5197,8 +5197,8 @@
       "htmlUrl": "https://github.com/wangrongding/wechat-bot",
       "description": "🤖 Multi-platform IM AI Agent for Telegram, WhatsApp, Lark, and WeChat. Connects ChatGPT / Claude / Kimi / DeepSeek / Ollama / Pi for auto-replies, community analysis, contact management, and inactive-friend detection.",
       "language": "JavaScript",
-      "stars": 11822,
-      "forks": 1339,
+      "stars": 11820,
+      "forks": 1338,
       "topics": [
         "chatgpt",
         "openai",
@@ -5207,7 +5207,7 @@
         "wechaty"
       ],
       "homepage": "",
-      "updatedAt": "2026-12-31T06:32:56Z",
+      "updatedAt": "2026-12-31T16:01:48Z",
       "starredAt": "2025-02-21T07:36:01Z",
       "category": "AI"
     },
@@ -5219,11 +5219,11 @@
       "htmlUrl": "https://github.com/TheBoredTeam/boring.notch",
       "description": "TheBoringNotch: Not so boring notch That Rocks 🎸🎶",
       "language": "Swift",
-      "stars": 11692,
-      "forks": 1366,
+      "stars": 11693,
+      "forks": 1367,
       "topics": [],
       "homepage": "https://theboring.name/",
-      "updatedAt": "2026-12-31T12:53:37Z",
+      "updatedAt": "2026-12-31T21:17:17Z",
       "starredAt": "2026-03-03T02:12:08Z",
       "category": "Mobile"
     },
@@ -5235,11 +5235,11 @@
       "htmlUrl": "https://github.com/XxHuberrr/Mineradio-paused",
       "description": "Mineradio 官网：mineradio.cn ｜ 一款以电影镜头、粒子视觉和歌词舞台为核心的沉浸式音乐播放器。",
       "language": "JavaScript",
-      "stars": 11572,
+      "stars": 11573,
       "forks": 915,
       "topics": [],
       "homepage": "https://mineradio.cn/",
-      "updatedAt": "2026-12-31T11:49:44Z",
+      "updatedAt": "2026-12-31T19:19:01Z",
       "starredAt": "2026-06-28T08:10:19Z",
       "category": "Backend"
     },
@@ -5251,11 +5251,11 @@
       "htmlUrl": "https://github.com/ltaoo/wx_channels_download",
       "description": "微信视频号下载器",
       "language": "Go",
-      "stars": 11536,
-      "forks": 1909,
+      "stars": 11544,
+      "forks": 1911,
       "topics": [],
       "homepage": "https://ltaoo.github.io/wx_channels_download/",
-      "updatedAt": "2026-12-31T11:16:03Z",
+      "updatedAt": "2026-12-31T19:26:00Z",
       "starredAt": "2026-07-21T01:04:33Z",
       "category": "Backend"
     },
@@ -5267,7 +5267,7 @@
       "htmlUrl": "https://github.com/angristan/wireguard-install",
       "description": "WireGuard VPN installer for Linux servers",
       "language": "Shell",
-      "stars": 11525,
+      "stars": 11526,
       "forks": 1678,
       "topics": [
         "linux",
@@ -5277,7 +5277,7 @@
         "wireguard"
       ],
       "homepage": "https://stanislas.blog/2019/01/how-to-setup-vpn-server-wireguard-nat-ipv6/",
-      "updatedAt": "2026-12-31T07:31:10Z",
+      "updatedAt": "2026-12-31T14:16:33Z",
       "starredAt": "2024-09-13T14:53:35Z",
       "category": "Backend"
     },
@@ -5289,8 +5289,8 @@
       "htmlUrl": "https://github.com/yonggekkk/sing-box-yg",
       "description": "Sing-box精装桶五合一协议VPS专用脚本：三大独家功能！自签/acme双证书切换、Argo固定临时双隧道（可共存）、Psiphon赛风VPN（30个国家）分流功能、本地IP订阅生成",
       "language": "Shell",
-      "stars": 11448,
-      "forks": 3306,
+      "stars": 11450,
+      "forks": 3307,
       "topics": [
         "acme",
         "alpine",
@@ -5313,7 +5313,7 @@
         "xray"
       ],
       "homepage": "https://ygkkk.blogspot.com/2023/10/sing-box-yg.html",
-      "updatedAt": "2026-12-31T13:17:32Z",
+      "updatedAt": "2026-12-31T16:22:23Z",
       "starredAt": "2024-10-07T15:06:21Z",
       "category": "Frontend"
     },
@@ -5390,8 +5390,8 @@
       "htmlUrl": "https://github.com/dickwu/apple-design-skill",
       "description": "Cross-platform UI/UX design reviewer based on Apple HIG. Works with Flutter, Tauri, Electron, React Native. Compatible with Claude Code, Cursor, Codex.",
       "language": "JavaScript",
-      "stars": 10538,
-      "forks": 766,
+      "stars": 10602,
+      "forks": 772,
       "topics": [
         "apple-hig",
         "claude-code",
@@ -5405,7 +5405,7 @@
         "ui-ux"
       ],
       "homepage": "https://apple-design-skill.lifefarmer.ca",
-      "updatedAt": "2026-12-31T13:28:53Z",
+      "updatedAt": "2026-12-31T22:34:07Z",
       "starredAt": "2026-12-17T02:02:26Z",
       "category": "Frontend"
     },
@@ -5417,8 +5417,8 @@
       "htmlUrl": "https://github.com/alireza0/s-ui",
       "description": "An advanced Web Panel • Built for SagerNet/Sing-Box",
       "language": "Go",
-      "stars": 10528,
-      "forks": 1938,
+      "stars": 10529,
+      "forks": 1939,
       "topics": [
         "anytls",
         "http-proxy",
@@ -5442,7 +5442,7 @@
         "wireguard"
       ],
       "homepage": "https://docs.alireza0.dev/docs/s-ui/",
-      "updatedAt": "2026-12-31T13:03:30Z",
+      "updatedAt": "2026-12-31T21:35:28Z",
       "starredAt": "2025-11-11T11:29:46Z",
       "category": "AI"
     },
@@ -5454,7 +5454,7 @@
       "htmlUrl": "https://github.com/easydiffusion/easydiffusion",
       "description": "An easy 1-click way to create beautiful artwork on your PC using AI, with no tech knowledge. Provides a browser UI for generating images from text prompts and images. Just enter your text prompt, and see the generated image.",
       "language": "JavaScript",
-      "stars": 10496,
+      "stars": 10497,
       "forks": 858,
       "topics": [
         "art",
@@ -5464,7 +5464,7 @@
         "stable"
       ],
       "homepage": "https://easydiffusion.github.io/",
-      "updatedAt": "2026-12-31T10:55:49Z",
+      "updatedAt": "2026-12-31T14:59:26Z",
       "starredAt": "2023-04-12T09:38:09Z",
       "category": "AI"
     },
@@ -5512,7 +5512,7 @@
       "htmlUrl": "https://github.com/qiye45/wechatDownload",
       "description": "微信公众号文章批量下载工具，支持评论、合集下载，支持保存html/mhtml/md/pdf/docx/csv文件，保存文章内图片、视频、音频文件，支持MCP/Skill调用",
       "language": "HTML",
-      "stars": 10372,
+      "stars": 10371,
       "forks": 1171,
       "topics": [
         "download",
@@ -5520,7 +5520,7 @@
         "wechat"
       ],
       "homepage": "https://changfengbox.top/wechat",
-      "updatedAt": "2026-12-31T10:34:35Z",
+      "updatedAt": "2026-12-31T14:52:38Z",
       "starredAt": "2024-12-10T07:23:22Z",
       "category": "Data"
     },
@@ -5566,7 +5566,7 @@
       "htmlUrl": "https://github.com/shaxiu/XianyuAutoAgent",
       "description": "智能闲鱼客服机器人系统：专为闲鱼平台打造的AI值守解决方案，实现闲鱼平台7×24小时自动化值守，支持多专家协同决策、智能议价和上下文感知对话。",
       "language": "Python",
-      "stars": 10158,
+      "stars": 10157,
       "forks": 1756,
       "topics": [
         "agent",
@@ -5574,7 +5574,7 @@
         "llm"
       ],
       "homepage": "",
-      "updatedAt": "2026-12-31T05:27:15Z",
+      "updatedAt": "2026-12-31T21:13:12Z",
       "starredAt": "2025-11-03T11:17:18Z",
       "category": "AI"
     },
@@ -5586,8 +5586,8 @@
       "htmlUrl": "https://github.com/saadkamal/opensky",
       "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
       "language": "JavaScript",
-      "stars": 10079,
-      "forks": 1525,
+      "stars": 10134,
+      "forks": 1532,
       "topics": [
         "ai-agent",
         "chatgpt",
@@ -5611,7 +5611,7 @@
         "windows"
       ],
       "homepage": "https://saadkamal.github.io/opensky/",
-      "updatedAt": "2026-12-31T13:31:01Z",
+      "updatedAt": "2026-12-31T22:34:28Z",
       "starredAt": "2026-12-17T12:19:19Z",
       "category": "AI"
     },
@@ -5660,7 +5660,7 @@
       "htmlUrl": "https://github.com/Finb/Bark",
       "description": "Bark is an iOS App which allows you to push custom notifications to your iPhone",
       "language": "Swift",
-      "stars": 9869,
+      "stars": 9870,
       "forks": 795,
       "topics": [
         "ios",
@@ -5674,7 +5674,7 @@
         "rxswift"
       ],
       "homepage": "https://bark.day.app",
-      "updatedAt": "2026-12-31T09:06:07Z",
+      "updatedAt": "2026-12-31T14:18:26Z",
       "starredAt": "2024-10-19T07:28:15Z",
       "category": "Mobile"
     },
@@ -5686,7 +5686,7 @@
       "htmlUrl": "https://github.com/YaoFANGUK/video-subtitle-extractor",
       "description": "视频硬字幕提取，生成srt文件。无需申请第三方API，本地实现文本识别。基于深度学习的视频字幕提取框架，包含字幕区域检测、字幕内容提取。A GUI tool for extracting hard-coded subtitle (hardsub) from videos and generating srt files. ",
       "language": "Python",
-      "stars": 9855,
+      "stars": 9856,
       "forks": 999,
       "topics": [
         "deep-learning",
@@ -5699,7 +5699,7 @@
         "subtitles"
       ],
       "homepage": "",
-      "updatedAt": "2026-12-31T13:02:56Z",
+      "updatedAt": "2026-12-31T15:55:17Z",
       "starredAt": "2025-02-20T14:44:50Z",
       "category": "Frontend"
     },
@@ -5711,7 +5711,7 @@
       "htmlUrl": "https://github.com/coaidev/coai",
       "description": "🚀 Next Gen Multi-tenant AI One-Stop Solution. Builtin Admin & Billing System. Enterprise-Grade Unified LLM Gateway Support for 200+ Models And 35+ Providers, Load Balacing w/ Priority-base Routing, Cost Management, Chat Share, Cloud Sync, Credit/Subscription Billing, All File Parsing, Web Search, Built-in Model Cache.",
       "language": "TypeScript",
-      "stars": 9340,
+      "stars": 9339,
       "forks": 1220,
       "topics": [
         "ai-gateway",
@@ -5727,7 +5727,7 @@
         "react"
       ],
       "homepage": "https://coai.dev",
-      "updatedAt": "2026-12-31T13:03:23Z",
+      "updatedAt": "2026-12-31T15:47:59Z",
       "starredAt": "2024-04-01T06:37:38Z",
       "category": "AI"
     },
@@ -5739,7 +5739,7 @@
       "htmlUrl": "https://github.com/huntabyte/shadcn-svelte",
       "description": "shadcn/ui, but for Svelte. ✨",
       "language": "TypeScript",
-      "stars": 9309,
+      "stars": 9311,
       "forks": 578,
       "topics": [
         "bits-ui",
@@ -5754,7 +5754,7 @@
         "tailwindcss"
       ],
       "homepage": "https://shadcn-svelte.com",
-      "updatedAt": "2026-12-31T10:04:42Z",
+      "updatedAt": "2026-12-31T17:20:58Z",
       "starredAt": "2026-01-18T17:24:32Z",
       "category": "AI"
     },
@@ -5788,11 +5788,11 @@
       "htmlUrl": "https://github.com/AppHouseKitchen/AlDente-Battery_Care_and_Monitoring",
       "description": "Menu bar Tool to set Charge Limits and Prolong Battery Lifespan",
       "language": "Swift",
-      "stars": 9273,
+      "stars": 9272,
       "forks": 335,
       "topics": [],
       "homepage": "https://apphousekitchen.com/",
-      "updatedAt": "2026-12-31T12:06:45Z",
+      "updatedAt": "2026-12-31T13:31:51Z",
       "starredAt": "2026-02-20T10:55:21Z",
       "category": "Mobile"
     },
@@ -5829,7 +5829,7 @@
         "xiaomi-r3p"
       ],
       "homepage": "https://openwrt.ai",
-      "updatedAt": "2026-12-31T08:48:46Z",
+      "updatedAt": "2026-12-31T19:53:46Z",
       "starredAt": "2024-10-09T03:56:35Z",
       "category": "Other"
     },
@@ -5859,8 +5859,8 @@
       "htmlUrl": "https://github.com/vastsa/FileCodeBox",
       "description": "文件快递柜-匿名口令分享文本，文件，像拿快递一样取文件（FileCodeBox - File Express Cabinet - Anonymous Passcode Sharing Text, Files, Like Taking Express Delivery for Files）",
       "language": "Python",
-      "stars": 8904,
-      "forks": 1115,
+      "stars": 8907,
+      "forks": 1116,
       "topics": [
         "anonymous",
         "fastapi",
@@ -5871,7 +5871,7 @@
         "vue"
       ],
       "homepage": "https://fcb-docs.aiuo.net/",
-      "updatedAt": "2026-12-31T13:03:16Z",
+      "updatedAt": "2026-12-31T17:12:40Z",
       "starredAt": "2025-01-09T18:08:39Z",
       "category": "Frontend"
     },
@@ -5883,11 +5883,11 @@
       "htmlUrl": "https://github.com/zhinianboke/xianyu-auto-reply",
       "description": "闲鱼自动回复管理系统是一个基于 Python + FastAPI 开发的自动化客服系统，专为闲鱼平台设计。系统通过 WebSocket 连接闲鱼服务器，实时接收和处理消息，提供智能化的自动回复服务。同时集成闲鱼自动发货，自动评价，自动擦亮等功能，实现闲鱼虚拟商品自动化流程。",
       "language": "Python",
-      "stars": 8810,
+      "stars": 8811,
       "forks": 2210,
       "topics": [],
       "homepage": "https://xy.zhinianboke.com/",
-      "updatedAt": "2026-12-31T10:50:11Z",
+      "updatedAt": "2026-12-31T15:53:48Z",
       "starredAt": "2025-11-05T03:48:42Z",
       "category": "Backend"
     },
@@ -5899,7 +5899,7 @@
       "htmlUrl": "https://github.com/jev-chat/jev-chat-jarvis",
       "description": "The chat decision assistant: before you reply, Jev reads the chat, judges intent and risk, and drafts replies you fill in with one tap. You press send. Android · Windows · macOS · iOS | 聊天辅助决策工具：先看懂对方再回复，发不发由你。",
       "language": "Kotlin",
-      "stars": 8761,
+      "stars": 8762,
       "forks": 1371,
       "topics": [
         "accessibility-service",
@@ -5913,7 +5913,7 @@
         "whatsapp"
       ],
       "homepage": "https://chatjevs.com",
-      "updatedAt": "2026-12-31T09:01:19Z",
+      "updatedAt": "2026-12-31T14:41:22Z",
       "starredAt": "2026-09-23T06:15:09Z",
       "category": "AI"
     },
@@ -5925,8 +5925,8 @@
       "htmlUrl": "https://github.com/BewlyBewly/BewlyBewly",
       "description": "Just make a few small changes to your Bilibili homepage. (English | 简体中文 | 正體中文 | 廣東話)",
       "language": "Vue",
-      "stars": 8708,
-      "forks": 426,
+      "stars": 8707,
+      "forks": 427,
       "topics": [
         "bilibili",
         "browser-extension",
@@ -5935,7 +5935,7 @@
         "dark-theme"
       ],
       "homepage": "https://chromewebstore.google.com/detail/bewlybewly/bbbiejemhfihiooipfcjmjmbfdmobobp",
-      "updatedAt": "2026-12-31T10:10:41Z",
+      "updatedAt": "2026-12-31T14:57:10Z",
       "starredAt": "2024-04-12T06:49:34Z",
       "category": "Frontend"
     },
@@ -5998,8 +5998,8 @@
       "htmlUrl": "https://github.com/ztjhz/BetterChatGPT",
       "description": "An amazing UI for OpenAI's ChatGPT (Website + Windows + MacOS + Linux)",
       "language": "TypeScript",
-      "stars": 8363,
-      "forks": 2570,
+      "stars": 8362,
+      "forks": 2569,
       "topics": [
         "better-chat-gpt",
         "chatbot",
@@ -6009,7 +6009,7 @@
         "gpt-4"
       ],
       "homepage": "http://bettergpt.chat/",
-      "updatedAt": "2026-12-31T02:45:29Z",
+      "updatedAt": "2026-12-31T15:42:29Z",
       "starredAt": "2023-04-17T07:51:20Z",
       "category": "AI"
     },
@@ -6021,8 +6021,8 @@
       "htmlUrl": "https://github.com/nexu-io/opengame",
       "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
       "language": "TypeScript",
-      "stars": 8248,
-      "forks": 1219,
+      "stars": 8277,
+      "forks": 1223,
       "topics": [
         "agent-skills",
         "ai-agents",
@@ -6046,7 +6046,7 @@
         "wechat-minigame"
       ],
       "homepage": "https://open-design.ai/studio/game",
-      "updatedAt": "2026-12-31T12:52:09Z",
+      "updatedAt": "2026-12-31T22:18:57Z",
       "starredAt": "2026-12-02T15:15:08Z",
       "category": "AI"
     },
@@ -6058,7 +6058,7 @@
       "htmlUrl": "https://github.com/devlikeapro/waha",
       "description": "WAHA - WhatsApp HTTP API (REST API) you can configure in a click with multiple engines available!",
       "language": "TypeScript",
-      "stars": 8190,
+      "stars": 8195,
       "forks": 1996,
       "topics": [
         "ai-bot",
@@ -6078,7 +6078,7 @@
         "whatsapp-web-api"
       ],
       "homepage": "https://waha.devlike.pro/",
-      "updatedAt": "2026-12-31T07:20:59Z",
+      "updatedAt": "2026-12-31T20:10:52Z",
       "starredAt": "2026-12-06T07:55:02Z",
       "category": "AI"
     },
@@ -6090,11 +6090,11 @@
       "htmlUrl": "https://github.com/JefferyHcool/BiliNote",
       "description": "AI 视频笔记生成工具 让 AI 为你的视频做笔记",
       "language": "Python",
-      "stars": 8031,
+      "stars": 8032,
       "forks": 1024,
       "topics": [],
       "homepage": "https://www.bilinote.app/",
-      "updatedAt": "2026-12-31T13:16:26Z",
+      "updatedAt": "2026-12-31T16:53:42Z",
       "starredAt": "2026-01-04T13:49:46Z",
       "category": "AI"
     },
@@ -6106,8 +6106,8 @@
       "htmlUrl": "https://github.com/yzfly/Awesome-MCP-ZH",
       "description": "MCP 资源精选， MCP指南，Claude MCP，MCP Servers, MCP Clients",
       "language": "",
-      "stars": 7966,
-      "forks": 1979,
+      "stars": 7967,
+      "forks": 1989,
       "topics": [
         "claude",
         "claude-mcp",
@@ -6123,7 +6123,7 @@
         "qwen-mcp"
       ],
       "homepage": "",
-      "updatedAt": "2026-12-31T09:44:48Z",
+      "updatedAt": "2026-12-31T14:19:31Z",
       "starredAt": "2025-07-15T08:09:28Z",
       "category": "Backend"
     },
@@ -6135,11 +6135,11 @@
       "htmlUrl": "https://github.com/mli/autocut",
       "description": "用文本编辑器剪视频",
       "language": "Python",
-      "stars": 7904,
+      "stars": 7906,
       "forks": 838,
       "topics": [],
       "homepage": "",
-      "updatedAt": "2026-12-30T17:24:45Z",
+      "updatedAt": "2026-12-31T15:50:16Z",
       "starredAt": "2023-09-11T12:01:34Z",
       "category": "Backend"
     },
@@ -6151,7 +6151,7 @@
       "htmlUrl": "https://github.com/ChatLab/ChatLab",
       "description": "Local-first chat history analyzer with AI. | 本地优先的 AI 聊天记录分析工具",
       "language": "TypeScript",
-      "stars": 7866,
+      "stars": 7867,
       "forks": 1553,
       "topics": [
         "ai-agent",
@@ -6162,7 +6162,7 @@
         "harness"
       ],
       "homepage": "https://chatlab.fun",
-      "updatedAt": "2026-12-31T07:58:47Z",
+      "updatedAt": "2026-12-31T16:41:19Z",
       "starredAt": "2026-01-16T11:35:03Z",
       "category": "AI"
     },
@@ -6174,8 +6174,8 @@
       "htmlUrl": "https://github.com/ayangweb/EcoPaste",
       "description": "🎉跨平台的剪贴板管理工具 | Cross-platform clipboard management tool",
       "language": "Go",
-      "stars": 7840,
-      "forks": 436,
+      "stars": 7842,
+      "forks": 438,
       "topics": [
         "application",
         "clipboard",
@@ -6191,7 +6191,7 @@
         "windows"
       ],
       "homepage": "https://ecopaste-website.vercel.app",
-      "updatedAt": "2026-12-31T09:40:56Z",
+      "updatedAt": "2026-12-31T17:12:22Z",
       "starredAt": "2025-06-07T10:09:48Z",
       "category": "Backend"
     },
@@ -6267,8 +6267,8 @@
       "htmlUrl": "https://github.com/lymvista/DeskDive",
       "description": "Native Rust alternative to OpenAI Skydive (<= 25 MiB) for Linux, macOS & Windows. <6 ms capture, MCP for coding agents, instant takeover, any model.",
       "language": "Rust",
-      "stars": 7422,
-      "forks": 835,
+      "stars": 7460,
+      "forks": 841,
       "topics": [
         "claude-code",
         "codex",
@@ -6292,7 +6292,7 @@
         "windows"
       ],
       "homepage": "https://deskdive.dev/",
-      "updatedAt": "2026-12-31T13:14:38Z",
+      "updatedAt": "2026-12-31T22:36:50Z",
       "starredAt": "2026-12-17T12:16:31Z",
       "category": "AI"
     },
@@ -6329,11 +6329,11 @@
       "htmlUrl": "https://github.com/alembics/disco-diffusion",
       "description": "",
       "language": "Jupyter Notebook",
-      "stars": 7375,
+      "stars": 7374,
       "forks": 1074,
       "topics": [],
       "homepage": "",
-      "updatedAt": "2026-12-31T10:41:46Z",
+      "updatedAt": "2026-12-31T16:56:00Z",
       "starredAt": "2022-06-08T10:29:02Z",
       "category": "Other"
     },
@@ -6345,11 +6345,11 @@
       "htmlUrl": "https://github.com/craft-ai-agents/craft-agents-oss",
       "description": "",
       "language": "TypeScript",
-      "stars": 7370,
-      "forks": 1042,
+      "stars": 7372,
+      "forks": 1041,
       "topics": [],
       "homepage": "",
-      "updatedAt": "2026-12-31T12:45:05Z",
+      "updatedAt": "2026-12-31T19:06:00Z",
       "starredAt": "2026-04-28T10:43:02Z",
       "category": "AI"
     },
@@ -6414,7 +6414,7 @@
       "htmlUrl": "https://github.com/wiltodelta/remove-ai-watermarks",
       "description": "Remove visible and invisible AI watermarks from images, video, audio, text, and SVG, and strip AI provenance metadata. CLI, Python library, MCP server, and agent skill for SynthID, C2PA, and more. By Victor Kuznetsov.",
       "language": "Python",
-      "stars": 6960,
+      "stars": 6970,
       "forks": 657,
       "topics": [
         "agent-skill",
@@ -6439,7 +6439,7 @@
         "watermark-removal"
       ],
       "homepage": "https://raiw.cc",
-      "updatedAt": "2026-12-31T13:19:03Z",
+      "updatedAt": "2026-12-31T22:23:50Z",
       "starredAt": "2026-07-13T07:01:52Z",
       "category": "AI"
     },
@@ -6452,14 +6452,14 @@
       "description": "Free Weather Forecast API for non-commercial use",
       "language": "Swift",
       "stars": 6909,
-      "forks": 545,
+      "forks": 546,
       "topics": [
         "weather",
         "weather-api",
         "weather-forecast"
       ],
       "homepage": "https://open-meteo.com",
-      "updatedAt": "2026-12-31T11:10:18Z",
+      "updatedAt": "2026-12-31T15:51:20Z",
       "starredAt": "2026-04-27T13:52:51Z",
       "category": "Backend"
     },
@@ -6472,7 +6472,7 @@
       "description": "One UI is all done with chatgpt web, midjourney, gpts,suno,luma,runway,viggle,flux,ideogram,realtime,pika,udio; Simultaneous support  Web / PWA / Linux / Win / MacOS platform",
       "language": "JavaScript",
       "stars": 6808,
-      "forks": 1595,
+      "forks": 1594,
       "topics": [
         "chatgpt-ui",
         "fal-ai",
@@ -6505,7 +6505,7 @@
       "htmlUrl": "https://github.com/ejbills/DockDoor",
       "description": "Dock window previews, Alt+Tab and other enhancements for macOS 13+, on Apple silicon and Intel",
       "language": "Swift",
-      "stars": 6752,
+      "stars": 6753,
       "forks": 272,
       "topics": [
         "alt-tab",
@@ -6519,7 +6519,7 @@
         "window-switcher"
       ],
       "homepage": "https://dockdoor.net",
-      "updatedAt": "2026-12-31T10:27:02Z",
+      "updatedAt": "2026-12-31T17:37:12Z",
       "starredAt": "2026-12-20T05:36:17Z",
       "category": "Frontend"
     },
@@ -6531,7 +6531,7 @@
       "htmlUrl": "https://github.com/INK-Q/agy-fast",
       "description": "Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs.",
       "language": "TypeScript",
-      "stars": 6645,
+      "stars": 6650,
       "forks": 336,
       "topics": [
         "ai-agent",
@@ -6556,7 +6556,7 @@
         "token-optimization"
       ],
       "homepage": "",
-      "updatedAt": "2026-12-31T13:12:31Z",
+      "updatedAt": "2026-12-31T22:42:50Z",
       "starredAt": "2026-11-28T02:37:01Z",
       "category": "AI"
     },
@@ -6592,14 +6592,14 @@
       "htmlUrl": "https://github.com/Ceelog/DictionaryByGPT4",
       "description": "一本 GPT4 生成的单词书📚，超过 8000 个单词分析，涵盖了词义、例句、词根词缀、变形、文化背景、记忆技巧和小故事",
       "language": "HTML",
-      "stars": 6492,
-      "forks": 480,
+      "stars": 6506,
+      "forks": 482,
       "topics": [
         "gpt-4",
         "gpt4"
       ],
       "homepage": "https://ceelog.github.io/DictionaryByGPT4/",
-      "updatedAt": "2026-12-31T12:49:30Z",
+      "updatedAt": "2026-12-31T21:05:38Z",
       "starredAt": "2024-10-14T13:53:52Z",
       "category": "AI"
     },
@@ -6611,15 +6611,15 @@
       "htmlUrl": "https://github.com/TGX-Android/Telegram-X",
       "description": "The main repository of Telegram X — official alternative Telegram client for Android.",
       "language": "Java",
-      "stars": 6411,
-      "forks": 1285,
+      "stars": 6412,
+      "forks": 1287,
       "topics": [
         "android",
         "telegram",
         "telegram-x"
       ],
       "homepage": "https://play.google.com/store/apps/details?id=org.thunderdog.challegram",
-      "updatedAt": "2026-12-31T10:52:49Z",
+      "updatedAt": "2026-12-31T16:11:05Z",
       "starredAt": "2026-01-27T07:06:49Z",
       "category": "AI"
     },
@@ -6655,7 +6655,7 @@
       "htmlUrl": "https://github.com/JimmyLv/BibiGPT-v1",
       "description": "BibiGPT v1 · one-Click AI Summary for Audio/Video & Chat with Learning Content: Bilibili | YouTube | Tweet丨TikTok丨Dropbox丨Google Drive丨Local files | Websites丨Podcasts | Meetings | Lectures, etc. 音视频内容 AI 一键总结 & 对话：哔哩哔哩丨YouTube丨推特丨小红书丨抖音丨快手丨百度网盘丨阿里云盘丨网页丨播客丨会议丨本地文件等 (原 BiliGPT 省流神器 & AI课代表)",
       "language": "TypeScript",
-      "stars": 6308,
+      "stars": 6307,
       "forks": 805,
       "topics": [
         "bilibili",
@@ -6666,7 +6666,7 @@
         "youtube"
       ],
       "homepage": "https://bibigpt.co",
-      "updatedAt": "2026-12-31T06:23:04Z",
+      "updatedAt": "2026-12-31T15:17:04Z",
       "starredAt": "2023-04-25T07:17:59Z",
       "category": "AI"
     },
@@ -6699,11 +6699,11 @@
       "htmlUrl": "https://github.com/fmz200/wool_scripts",
       "description": "收集一些Loon、Surge、QuantumultX、ShadowRocket、Egern的配置与去广告规则。",
       "language": "Vim Snippet",
-      "stars": 6276,
+      "stars": 6280,
       "forks": 359,
       "topics": [],
       "homepage": "",
-      "updatedAt": "2026-12-31T13:16:27Z",
+      "updatedAt": "2026-12-31T22:37:13Z",
       "starredAt": "2023-07-03T18:15:18Z",
       "category": "Other"
     },
@@ -6732,7 +6732,7 @@
       "description": "The App Store for your multi-account eco system.",
       "language": "Swift",
       "stars": 6133,
-      "forks": 689,
+      "forks": 690,
       "topics": [],
       "homepage": "",
       "updatedAt": "2026-12-31T10:36:40Z",
@@ -6747,11 +6747,11 @@
       "htmlUrl": "https://github.com/zhongerxin/Cowart",
       "description": "",
       "language": "JavaScript",
-      "stars": 6120,
+      "stars": 6122,
       "forks": 453,
       "topics": [],
       "homepage": "",
-      "updatedAt": "2026-12-31T11:39:48Z",
+      "updatedAt": "2026-12-31T18:14:59Z",
       "starredAt": "2026-06-21T04:55:02Z",
       "category": "Backend"
     },
@@ -6763,7 +6763,7 @@
       "htmlUrl": "https://github.com/wenda-LLM/wenda",
       "description": "闻达：一个LLM调用平台。目标为针对特定环境的高效内容生成，同时考虑个人和中小企业的计算资源局限性，以及知识安全和私密性问题",
       "language": "JavaScript",
-      "stars": 6119,
+      "stars": 6118,
       "forks": 779,
       "topics": [
         "chatglm-6b",
@@ -6771,7 +6771,7 @@
         "rwkv"
       ],
       "homepage": "",
-      "updatedAt": "2026-12-31T06:03:59Z",
+      "updatedAt": "2026-12-31T14:53:40Z",
       "starredAt": "2023-06-15T10:52:25Z",
       "category": "AI"
     },
@@ -6783,11 +6783,11 @@
       "htmlUrl": "https://github.com/Reukix/Reloc",
       "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
       "language": "Swift",
-      "stars": 5958,
-      "forks": 1749,
+      "stars": 5969,
+      "forks": 1751,
       "topics": [],
       "homepage": "",
-      "updatedAt": "2026-12-31T13:14:08Z",
+      "updatedAt": "2026-12-31T19:10:04Z",
       "starredAt": "2026-12-17T18:15:38Z",
       "category": "Mobile"
     },
@@ -6799,13 +6799,50 @@
       "htmlUrl": "https://github.com/zarazhangrui/codebase-to-course",
       "description": "A Claude Code skill that turns any codebase into a beautiful, interactive single-page HTML course for non-technical vibe coders.",
       "language": "CSS",
-      "stars": 5946,
+      "stars": 5948,
       "forks": 583,
       "topics": [],
       "homepage": "",
-      "updatedAt": "2026-12-31T11:22:19Z",
+      "updatedAt": "2026-12-31T21:38:23Z",
       "starredAt": "2026-04-10T21:15:01Z",
       "category": "Frontend"
+    },
+    {
+      "id": 1223939135,
+      "fullName": "melgarafael/DeskcommCRM",
+      "name": "DeskcommCRM",
+      "owner": "melgarafael",
+      "htmlUrl": "https://github.com/melgarafael/DeskcommCRM",
+      "description": "Open-source AI sales OS — self-hosted CRM with native AI agents + WhatsApp (WAHA). Open alternative to Kommo, Octadesk & Intercom for any business that sells by chat. MCP-ready, multi-tenant, LGPD.",
+      "language": "TypeScript",
+      "stars": 5896,
+      "forks": 1856,
+      "topics": [
+        "ai",
+        "ai-agents",
+        "chatbot",
+        "crm",
+        "customer-support",
+        "kommo-alternative",
+        "lgpd",
+        "mcp",
+        "nextjs",
+        "nuvemshop",
+        "open-source",
+        "open-source-crm",
+        "rag",
+        "sales-automation",
+        "self-hosted",
+        "supabase",
+        "waha",
+        "whatsapp",
+        "whatsapp-api",
+        "whatsapp-crm"
+      ],
+      "homepage": "https://deskcomm.com.br",
+      "updatedAt": "2026-12-31T22:01:28Z",
+      "starredAt": "2026-12-06T08:10:58Z",
+      "category": "AI"
     },
     {
       "id": 220875250,
@@ -6831,43 +6868,6 @@
       "category": "Frontend"
     },
     {
-      "id": 1223939135,
-      "fullName": "melgarafael/DeskcommCRM",
-      "name": "DeskcommCRM",
-      "owner": "melgarafael",
-      "htmlUrl": "https://github.com/melgarafael/DeskcommCRM",
-      "description": "Open-source AI sales OS — self-hosted CRM with native AI agents + WhatsApp (WAHA). Open alternative to Kommo, Octadesk & Intercom for any business that sells by chat. MCP-ready, multi-tenant, LGPD.",
-      "language": "TypeScript",
-      "stars": 5889,
-      "forks": 1853,
-      "topics": [
-        "ai",
-        "ai-agents",
-        "chatbot",
-        "crm",
-        "customer-support",
-        "kommo-alternative",
-        "lgpd",
-        "mcp",
-        "nextjs",
-        "nuvemshop",
-        "open-source",
-        "open-source-crm",
-        "rag",
-        "sales-automation",
-        "self-hosted",
-        "supabase",
-        "waha",
-        "whatsapp",
-        "whatsapp-api",
-        "whatsapp-crm"
-      ],
-      "homepage": "https://deskcomm.com.br",
-      "updatedAt": "2026-12-31T11:22:13Z",
-      "starredAt": "2026-12-06T08:10:58Z",
-      "category": "AI"
-    },
-    {
       "id": 601185172,
       "fullName": "tangyoha/telegram_media_downloader",
       "name": "telegram_media_downloader",
@@ -6886,7 +6886,7 @@
         "telegram-bot"
       ],
       "homepage": "",
-      "updatedAt": "2026-12-31T10:38:09Z",
+      "updatedAt": "2026-12-31T13:35:32Z",
       "starredAt": "2026-01-01T06:26:13Z",
       "category": "Backend"
     },
@@ -6898,11 +6898,11 @@
       "htmlUrl": "https://github.com/21st-dev/1code",
       "description": "Orchestration layer for coding agents (Claude Code, Codex)",
       "language": "TypeScript",
-      "stars": 5543,
-      "forks": 598,
+      "stars": 5542,
+      "forks": 597,
       "topics": [],
       "homepage": "https://1code.dev",
-      "updatedAt": "2026-12-30T20:41:45Z",
+      "updatedAt": "2026-12-31T22:43:59Z",
       "starredAt": "2026-01-18T17:29:14Z",
       "category": "AI"
     },
@@ -6984,25 +6984,6 @@
       "category": "Frontend"
     },
     {
-      "id": 631993417,
-      "fullName": "novicezk/midjourney-proxy",
-      "name": "midjourney-proxy",
-      "owner": "novicezk",
-      "htmlUrl": "https://github.com/novicezk/midjourney-proxy",
-      "description": "代理 MidJourney 的discord频道，实现api形式调用AI绘图",
-      "language": "Java",
-      "stars": 5386,
-      "forks": 2367,
-      "topics": [
-        "midjourney",
-        "midjourney-api"
-      ],
-      "homepage": "https://api4midjourney.com",
-      "updatedAt": "2026-12-28T14:48:53Z",
-      "starredAt": "2023-05-16T11:10:45Z",
-      "category": "AI"
-    },
-    {
       "id": 739667828,
       "fullName": "nanbingxyz/5ire",
       "name": "5ire",
@@ -7010,7 +6991,7 @@
       "htmlUrl": "https://github.com/nanbingxyz/5ire",
       "description": "5ire is a cross-platform desktop AI assistant, MCP client. It compatible with major service providers,  supports local knowledge base and  tools via model context protocol servers .",
       "language": "TypeScript",
-      "stars": 5385,
+      "stars": 5386,
       "forks": 484,
       "topics": [
         "knowledge-base",
@@ -7020,8 +7001,27 @@
         "model-context-protocol"
       ],
       "homepage": "https://5ire.app",
-      "updatedAt": "2026-12-30T05:27:09Z",
+      "updatedAt": "2026-12-31T21:33:16Z",
       "starredAt": "2025-07-15T08:10:33Z",
+      "category": "AI"
+    },
+    {
+      "id": 631993417,
+      "fullName": "novicezk/midjourney-proxy",
+      "name": "midjourney-proxy",
+      "owner": "novicezk",
+      "htmlUrl": "https://github.com/novicezk/midjourney-proxy",
+      "description": "代理 MidJourney 的discord频道，实现api形式调用AI绘图",
+      "language": "Java",
+      "stars": 5385,
+      "forks": 2367,
+      "topics": [
+        "midjourney",
+        "midjourney-api"
+      ],
+      "homepage": "https://api4midjourney.com",
+      "updatedAt": "2026-12-31T20:41:00Z",
+      "starredAt": "2023-05-16T11:10:45Z",
       "category": "AI"
     },
     {
@@ -7032,8 +7032,8 @@
       "htmlUrl": "https://github.com/nickrunning/wechat-selkies",
       "description": "基于Selkies的Linux网页版微信/QQ，支持AI Agent Skills操作微信，支持本地中文输入法，支持AMD64和ARM64。",
       "language": "Python",
-      "stars": 5337,
-      "forks": 724,
+      "stars": 5339,
+      "forks": 725,
       "topics": [
         "docker",
         "qq",
@@ -7042,7 +7042,7 @@
         "wechat"
       ],
       "homepage": "https://hub.docker.com/r/nickrunning/wechat-selkies",
-      "updatedAt": "2026-12-31T08:23:03Z",
+      "updatedAt": "2026-12-31T18:52:53Z",
       "starredAt": "2026-02-08T11:37:05Z",
       "category": "AI"
     },
@@ -7106,8 +7106,8 @@
       "htmlUrl": "https://github.com/Anil-matcha/open-skydive",
       "description": "Open-source voice-and-screen agent. Say it, your Mac does it.",
       "language": "Python",
-      "stars": 5078,
-      "forks": 804,
+      "stars": 5082,
+      "forks": 805,
       "topics": [
         "ai-agent",
         "anthropic",
@@ -7131,7 +7131,7 @@
         "voice-control"
       ],
       "homepage": "",
-      "updatedAt": "2026-12-31T13:12:12Z",
+      "updatedAt": "2026-12-31T16:32:12Z",
       "starredAt": "2026-12-17T12:21:43Z",
       "category": "AI"
     },
@@ -7214,7 +7214,7 @@
       "htmlUrl": "https://github.com/huynhsontung/Screenbox",
       "description": "LibVLC-based media player for the Universal Windows Platform",
       "language": "C#",
-      "stars": 4936,
+      "stars": 4939,
       "forks": 242,
       "topics": [
         "csharp",
@@ -7226,7 +7226,7 @@
         "vlc"
       ],
       "homepage": "",
-      "updatedAt": "2026-12-31T09:26:17Z",
+      "updatedAt": "2026-12-31T17:40:01Z",
       "starredAt": "2026-05-08T05:02:53Z",
       "category": "Backend"
     },
@@ -7238,8 +7238,8 @@
       "htmlUrl": "https://github.com/osfans/trime",
       "description": "同文安卓輸入法平臺3.x/Android-rime/Rime Input Method Engine for Android",
       "language": "Kotlin",
-      "stars": 4916,
-      "forks": 612,
+      "stars": 4918,
+      "forks": 613,
       "topics": [
         "android",
         "chinese",
@@ -7249,7 +7249,7 @@
         "rime"
       ],
       "homepage": "http://osfans.github.io/trime/",
-      "updatedAt": "2026-12-31T12:40:10Z",
+      "updatedAt": "2026-12-31T15:52:17Z",
       "starredAt": "2025-06-27T09:56:34Z",
       "category": "Mobile"
     },
@@ -7306,7 +7306,7 @@
       "htmlUrl": "https://github.com/openutau/OpenUtau",
       "description": "Open singing synthesis platform / Open source UTAU successor",
       "language": "C#",
-      "stars": 4825,
+      "stars": 4827,
       "forks": 657,
       "topics": [
         "music",
@@ -7320,7 +7320,7 @@
         "vogen"
       ],
       "homepage": "http://www.openutau.com",
-      "updatedAt": "2026-12-31T13:22:04Z",
+      "updatedAt": "2026-12-31T21:35:57Z",
       "starredAt": "2024-09-16T16:33:07Z",
       "category": "Backend"
     },
@@ -7382,7 +7382,7 @@
       "htmlUrl": "https://github.com/graphif/project-graph",
       "description": "A node-based visual tool for organizing thoughts and notes in a non-linear way.",
       "language": "TypeScript",
-      "stars": 4639,
+      "stars": 4641,
       "forks": 317,
       "topics": [
         "canvas",
@@ -7400,7 +7400,7 @@
         "vitejs"
       ],
       "homepage": "https://graphif.dev",
-      "updatedAt": "2026-12-31T12:29:59Z",
+      "updatedAt": "2026-12-31T17:02:25Z",
       "starredAt": "2024-09-18T17:05:44Z",
       "category": "AI"
     },
@@ -7412,11 +7412,11 @@
       "htmlUrl": "https://github.com/zts212653/clowder-ai",
       "description": "Build AI teams, not just agents. Hard rails, soft power, shared mission.",
       "language": "Go",
-      "stars": 4607,
+      "stars": 4616,
       "forks": 1001,
       "topics": [],
       "homepage": "",
-      "updatedAt": "2026-12-31T11:31:18Z",
+      "updatedAt": "2026-12-31T22:11:24Z",
       "starredAt": "2026-06-26T01:37:28Z",
       "category": "AI"
     },
@@ -7484,7 +7484,7 @@
       "description": "An app to monitor the (Codex) situation",
       "language": "TypeScript",
       "stars": 4400,
-      "forks": 415,
+      "forks": 414,
       "topics": [
         "ai",
         "codex",
@@ -7563,6 +7563,37 @@
       "category": "Frontend"
     },
     {
+      "id": 973208983,
+      "fullName": "mixelpixx/KiCAD-MCP-Server",
+      "name": "KiCAD-MCP-Server",
+      "owner": "mixelpixx",
+      "htmlUrl": "https://github.com/mixelpixx/KiCAD-MCP-Server",
+      "description": "KiCAD MCP is a Model Context Protocol (MCP) implementation that enables Large Language Models (LLMs) like Claude to directly interact with KiCAD for printed circuit board design.",
+      "language": "Python",
+      "stars": 4221,
+      "forks": 553,
+      "topics": [
+        "ai",
+        "claude",
+        "eda",
+        "electronics",
+        "hardware",
+        "kicad",
+        "llm",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "pcb",
+        "pcb-design",
+        "python",
+        "typescript"
+      ],
+      "homepage": "https://kicad.orchis.ai",
+      "updatedAt": "2026-12-31T22:10:22Z",
+      "starredAt": "2026-08-24T10:32:21Z",
+      "category": "AI"
+    },
+    {
       "id": 722655859,
       "fullName": "donknap/dpanel",
       "name": "dpanel",
@@ -7592,39 +7623,8 @@
         "react"
       ],
       "homepage": "https://dpanel.cc",
-      "updatedAt": "2026-12-31T07:12:49Z",
+      "updatedAt": "2026-12-31T21:35:21Z",
       "starredAt": "2024-09-25T19:36:39Z",
-      "category": "AI"
-    },
-    {
-      "id": 973208983,
-      "fullName": "mixelpixx/KiCAD-MCP-Server",
-      "name": "KiCAD-MCP-Server",
-      "owner": "mixelpixx",
-      "htmlUrl": "https://github.com/mixelpixx/KiCAD-MCP-Server",
-      "description": "KiCAD MCP is a Model Context Protocol (MCP) implementation that enables Large Language Models (LLMs) like Claude to directly interact with KiCAD for printed circuit board design.",
-      "language": "Python",
-      "stars": 4219,
-      "forks": 551,
-      "topics": [
-        "ai",
-        "claude",
-        "eda",
-        "electronics",
-        "hardware",
-        "kicad",
-        "llm",
-        "mcp",
-        "mcp-server",
-        "model-context-protocol",
-        "pcb",
-        "pcb-design",
-        "python",
-        "typescript"
-      ],
-      "homepage": "https://kicad.orchis.ai",
-      "updatedAt": "2026-12-31T10:08:53Z",
-      "starredAt": "2026-08-24T10:32:21Z",
       "category": "AI"
     },
     {
@@ -7684,7 +7684,7 @@
       "htmlUrl": "https://github.com/Ruben2776/PicView",
       "description": "Fast, free and customizable picture viewer",
       "language": "C#",
-      "stars": 4070,
+      "stars": 4072,
       "forks": 240,
       "topics": [
         "avalonia",
@@ -7706,7 +7706,7 @@
         "xaml"
       ],
       "homepage": "https://picview.org",
-      "updatedAt": "2026-12-31T13:17:54Z",
+      "updatedAt": "2026-12-31T17:03:57Z",
       "starredAt": "2025-08-25T07:20:59Z",
       "category": "Frontend"
     },
@@ -7783,7 +7783,7 @@
       "htmlUrl": "https://github.com/AtalayaLabs/OxiCloud",
       "description": "☁️ Ultra-fast, secure & lightweight self-hosted cloud storage — your files, photos, calendars & contacts, all in one place. Built in Rust.",
       "language": "Rust",
-      "stars": 3871,
+      "stars": 3872,
       "forks": 218,
       "topics": [
         "cloud",
@@ -7808,7 +7808,7 @@
         "webdav"
       ],
       "homepage": "https://atalayalabs.github.io/OxiCloud/",
-      "updatedAt": "2026-12-31T02:47:28Z",
+      "updatedAt": "2026-12-31T19:11:08Z",
       "starredAt": "2025-03-24T05:33:52Z",
       "category": "AI"
     },
@@ -7820,11 +7820,11 @@
       "htmlUrl": "https://github.com/runjuu/InputSourcePro",
       "description": "Switch and track your input sources with ease ✨",
       "language": "Swift",
-      "stars": 3850,
+      "stars": 3851,
       "forks": 161,
       "topics": [],
       "homepage": "https://inputsource.pro",
-      "updatedAt": "2026-12-31T08:15:39Z",
+      "updatedAt": "2026-12-31T16:06:06Z",
       "starredAt": "2025-06-05T07:47:14Z",
       "category": "Mobile"
     },
@@ -7836,7 +7836,7 @@
       "htmlUrl": "https://github.com/Kuingsmile/PicList",
       "description": "An image upload and manage tool, base on PicGo",
       "language": "TypeScript",
-      "stars": 3820,
+      "stars": 3819,
       "forks": 159,
       "topics": [
         "alioss",
@@ -7855,7 +7855,7 @@
         "webdav-client"
       ],
       "homepage": "https://piclist.cn",
-      "updatedAt": "2026-12-31T08:24:24Z",
+      "updatedAt": "2026-12-31T14:03:17Z",
       "starredAt": "2023-06-30T11:00:23Z",
       "category": "Frontend"
     },
@@ -7911,7 +7911,7 @@
       "htmlUrl": "https://github.com/wzyn20051216/solidworks-automation-skill",
       "description": "Reliable AI Skill + MCP toolkit for agent-driven desktop CAD automation.",
       "language": "Python",
-      "stars": 3767,
+      "stars": 3771,
       "forks": 325,
       "topics": [
         "agent-tools",
@@ -7933,7 +7933,7 @@
         "tool-calling"
       ],
       "homepage": "",
-      "updatedAt": "2026-12-31T12:52:12Z",
+      "updatedAt": "2026-12-31T18:03:18Z",
       "starredAt": "2026-04-22T13:01:03Z",
       "category": "AI"
     },
@@ -7945,7 +7945,7 @@
       "htmlUrl": "https://github.com/glitternetwork/pinme",
       "description": "Deploy Your Frontend in a Single Command. Claude Code Skills supported.",
       "language": "TypeScript",
-      "stars": 3766,
+      "stars": 3767,
       "forks": 274,
       "topics": [
         "ai-tools",
@@ -7965,7 +7965,7 @@
         "zero-configuration"
       ],
       "homepage": "https://pinme.eth.limo",
-      "updatedAt": "2026-12-28T21:53:16Z",
+      "updatedAt": "2026-12-31T17:46:10Z",
       "starredAt": "2026-01-04T13:59:29Z",
       "category": "AI"
     },
@@ -7977,7 +7977,7 @@
       "htmlUrl": "https://github.com/Cats-Team/AdRules",
       "description": "List for blocking ads in the Chinese region. Block Ads, Trackers, Malware, HTTPDNS, PCDN.",
       "language": "Python",
-      "stars": 3722,
+      "stars": 3723,
       "forks": 226,
       "topics": [
         "adblock",
@@ -7987,7 +7987,7 @@
         "dns"
       ],
       "homepage": "https://adrules.top/",
-      "updatedAt": "2026-12-31T08:26:35Z",
+      "updatedAt": "2026-12-31T21:13:06Z",
       "starredAt": "2022-06-14T17:53:04Z",
       "category": "DevOps"
     },
@@ -8000,7 +8000,7 @@
       "description": "✦ Gemini ➜ OpenAI API proxy. Serverless!",
       "language": "JavaScript",
       "stars": 3688,
-      "forks": 5687,
+      "forks": 5685,
       "topics": [
         "chatgpt-api",
         "gemini",
@@ -8022,7 +8022,7 @@
       "htmlUrl": "https://github.com/SeemSeam/claude_codex_bridge",
       "description": "Visible multi-agent CLI workspace for mixing Codex, Claude, Gemini, Kimi, Qwen, Cursor, Copilot, Pi, OpenCode, and other AI coding agents",
       "language": "Python",
-      "stars": 3666,
+      "stars": 3667,
       "forks": 348,
       "topics": [
         "ai-coding",
@@ -8047,7 +8047,7 @@
         "tmux"
       ],
       "homepage": "",
-      "updatedAt": "2026-12-31T13:03:56Z",
+      "updatedAt": "2026-12-31T17:40:41Z",
       "starredAt": "2026-02-28T05:57:35Z",
       "category": "AI"
     },
@@ -8059,11 +8059,11 @@
       "htmlUrl": "https://github.com/QiuChenly/CoreInject",
       "description": "搞快点",
       "language": "HTML",
-      "stars": 3559,
+      "stars": 3560,
       "forks": 159,
       "topics": [],
       "homepage": "",
-      "updatedAt": "2026-12-31T08:00:54Z",
+      "updatedAt": "2026-12-31T19:39:02Z",
       "starredAt": "2025-07-14T02:37:56Z",
       "category": "Data"
     },
@@ -8075,7 +8075,7 @@
       "htmlUrl": "https://github.com/croffasia/itsaplan",
       "description": "⭐️⭐️⭐️ Open-source, self-hosted alternative to Linear and Plane. Project management and issue tracking where teams and AI agents work side by side to plan and ship products.",
       "language": "TypeScript",
-      "stars": 3556,
+      "stars": 3559,
       "forks": 494,
       "topics": [
         "agentic",
@@ -8100,7 +8100,7 @@
         "trello-alternative"
       ],
       "homepage": "https://itsaplan.dev/",
-      "updatedAt": "2026-12-31T12:47:25Z",
+      "updatedAt": "2026-12-31T22:23:22Z",
       "starredAt": "2026-11-19T14:10:34Z",
       "category": "AI"
     },
@@ -8183,7 +8183,7 @@
       "forks": 394,
       "topics": [],
       "homepage": "https://sayall.app",
-      "updatedAt": "2026-12-31T13:08:19Z",
+      "updatedAt": "2026-12-31T17:14:23Z",
       "starredAt": "2026-08-19T11:16:43Z",
       "category": "Mobile"
     },
@@ -8195,8 +8195,8 @@
       "htmlUrl": "https://github.com/KiCad/kicad-source-mirror",
       "description": "This is an active mirror of the KiCad development branch, which is hosted at GitLab (updated every time something is pushed). Pull requests on GitHub are not accepted or watched.",
       "language": "C++",
-      "stars": 3396,
-      "forks": 847,
+      "stars": 3397,
+      "forks": 848,
       "topics": [
         "cad",
         "eda",
@@ -8211,7 +8211,7 @@
         "wxwidgets"
       ],
       "homepage": "https://gitlab.com/kicad/code/kicad",
-      "updatedAt": "2026-12-31T08:06:06Z",
+      "updatedAt": "2026-12-31T16:31:36Z",
       "starredAt": "2025-12-29T02:41:45Z",
       "category": "Other"
     },
@@ -8223,7 +8223,7 @@
       "htmlUrl": "https://github.com/InkTimeRecord/TTime",
       "description": "🚀 Screenshots, word marking, OCR, AI, translation software || 截图、划词、文字识别、AI、翻译软件",
       "language": "TypeScript",
-      "stars": 3371,
+      "stars": 3372,
       "forks": 200,
       "topics": [
         "ai",
@@ -8238,7 +8238,7 @@
         "windows"
       ],
       "homepage": "https://ttime.timerecord.cn/",
-      "updatedAt": "2026-12-31T01:40:06Z",
+      "updatedAt": "2026-12-31T15:53:38Z",
       "starredAt": "2024-11-24T17:47:54Z",
       "category": "AI"
     },
@@ -8250,11 +8250,11 @@
       "htmlUrl": "https://github.com/Emanuele-web04/remodex",
       "description": "Remote Control for Codex.",
       "language": "Swift",
-      "stars": 3359,
+      "stars": 3358,
       "forks": 385,
       "topics": [],
       "homepage": "https://remodex.site",
-      "updatedAt": "2026-12-31T07:55:39Z",
+      "updatedAt": "2026-12-31T20:52:27Z",
       "starredAt": "2026-03-22T11:21:22Z",
       "category": "Mobile"
     },
@@ -8339,7 +8339,7 @@
       "htmlUrl": "https://github.com/rishikanthc/Scriberr",
       "description": "Self-hosted AI audio transcription",
       "language": "Go",
-      "stars": 3191,
+      "stars": 3192,
       "forks": 283,
       "topics": [
         "ai",
@@ -8348,7 +8348,7 @@
         "transcription"
       ],
       "homepage": "https://scriberr.app",
-      "updatedAt": "2026-12-30T21:31:08Z",
+      "updatedAt": "2026-12-31T13:37:13Z",
       "starredAt": "2026-06-13T03:16:56Z",
       "category": "AI"
     },
@@ -8396,7 +8396,7 @@
       "htmlUrl": "https://github.com/jackwener/twitter-cli",
       "description": "A CLI for Twitter/X — feed, bookmarks, and user timeline in terminal",
       "language": "Python",
-      "stars": 3133,
+      "stars": 3134,
       "forks": 311,
       "topics": [
         "ai-agent",
@@ -8413,7 +8413,7 @@
         "x"
       ],
       "homepage": "",
-      "updatedAt": "2026-12-30T06:30:16Z",
+      "updatedAt": "2026-12-31T15:51:09Z",
       "starredAt": "2026-03-10T06:46:22Z",
       "category": "AI"
     },
@@ -8509,7 +8509,7 @@
       "htmlUrl": "https://github.com/kaitranntt/ccs",
       "description": "Switch between Claude accounts, Gemini, Copilot, OpenRouter (300+ models) via CLIProxyAPI OAuth proxy. Visual dashboard, remote proxy support, WebSearch fallback. Zero-config to production-ready.",
       "language": "TypeScript",
-      "stars": 2930,
+      "stars": 2931,
       "forks": 288,
       "topics": [
         "ai-gateway",
@@ -8531,7 +8531,7 @@
         "websearch"
       ],
       "homepage": "https://ccs.kaitran.ca/",
-      "updatedAt": "2026-12-31T00:29:04Z",
+      "updatedAt": "2026-12-31T16:01:57Z",
       "starredAt": "2026-02-16T09:46:25Z",
       "category": "AI"
     },
@@ -8612,7 +8612,7 @@
       "description": "Production-grade C++ edge AI engine for video analytics and on-device VLM across Sophon, Rockchip RKNN, and x86, with visual orchestration, real-time OSD, events, and reproducible benchmarks.",
       "language": "C",
       "stars": 2761,
-      "forks": 393,
+      "forks": 394,
       "topics": [
         "bm1688",
         "computer-vision",
@@ -8660,7 +8660,7 @@
       "description": "Windows packaging for ungoogled-chromium",
       "language": "Python",
       "stars": 2726,
-      "forks": 274,
+      "forks": 273,
       "topics": [
         "chromium",
         "ungoogled-chromium",
@@ -8727,11 +8727,11 @@
       "htmlUrl": "https://github.com/sdyckjq-lab/llm-wiki-skill",
       "description": "基于 Karpathy llm-wiki 方法论的个人知识库构建 Skill，支持多平台！",
       "language": "TypeScript",
-      "stars": 2639,
+      "stars": 2640,
       "forks": 309,
       "topics": [],
       "homepage": "",
-      "updatedAt": "2026-12-30T14:26:57Z",
+      "updatedAt": "2026-12-31T15:37:09Z",
       "starredAt": "2026-12-22T04:30:54Z",
       "category": "AI"
     },
@@ -8743,7 +8743,7 @@
       "htmlUrl": "https://github.com/Neutree/COMTool",
       "description": "Cross platform communicate assistant(Serial/network/terminal tool)（ 跨平台 串口调试助手 网络调试助手 终端工具 linux windows mac Raspberry Pi ）支持插件和二次开发",
       "language": "Python",
-      "stars": 2638,
+      "stars": 2639,
       "forks": 447,
       "topics": [
         "assistant",
@@ -8759,7 +8759,7 @@
         "udp"
       ],
       "homepage": "https://neucrack.com/p/186",
-      "updatedAt": "2026-12-30T21:18:16Z",
+      "updatedAt": "2026-12-31T22:35:01Z",
       "starredAt": "2025-12-10T13:34:09Z",
       "category": "Tooling"
     },
@@ -8771,8 +8771,8 @@
       "htmlUrl": "https://github.com/pixpark/gpupixel",
       "description": "Real-time image filter engine based on GPU",
       "language": "C++",
-      "stars": 2564,
-      "forks": 373,
+      "stars": 2566,
+      "forks": 374,
       "topics": [
         "ai",
         "android",
@@ -8790,7 +8790,7 @@
         "webrtc"
       ],
       "homepage": "https://gpupixel.pixpark.net/",
-      "updatedAt": "2026-12-29T19:18:36Z",
+      "updatedAt": "2026-12-31T16:35:10Z",
       "starredAt": "2026-07-28T10:53:12Z",
       "category": "AI"
     },
@@ -8826,8 +8826,8 @@
       "htmlUrl": "https://github.com/HRuiCcc/RuiC-PoseAtlas",
       "description": "RuiC-PoseAtlas｜姿态 + 衣装双图鉴：288 组人体姿态 × 5 视角 × 1,439 张人台线稿，加 1,407 套无人物衣装 × 8 分类 × 86 个三语标签。中/英/日切换、搜索筛选、键盘浏览、原图下载，纯静态零依赖。",
       "language": "JavaScript",
-      "stars": 2483,
-      "forks": 507,
+      "stars": 2490,
+      "forks": 509,
       "topics": [
         "3d-modeling",
         "ai-art",
@@ -8841,7 +8841,7 @@
         "vanilla-javascript"
       ],
       "homepage": "https://hruiccc.github.io/RuiC-PoseAtlas/",
-      "updatedAt": "2026-12-31T11:35:40Z",
+      "updatedAt": "2026-12-31T17:51:02Z",
       "starredAt": "2026-12-07T06:54:33Z",
       "category": "AI"
     },
@@ -8946,8 +8946,8 @@
       "htmlUrl": "https://github.com/xiufengsun/TokenTracker",
       "description": "Local-first AI token usage & cost tracker for 31 coding tools incl. Claude Code, Codex, Cursor, Gemini & DeepSeek Harness—with native apps. Never reads prompts.",
       "language": "JavaScript",
-      "stars": 2428,
-      "forks": 291,
+      "stars": 2429,
+      "forks": 292,
       "topics": [
         "ai-coding-tools",
         "ai-tools",
@@ -8971,7 +8971,7 @@
         "windows-app"
       ],
       "homepage": "https://www.tokentracker.cc",
-      "updatedAt": "2026-12-31T13:21:30Z",
+      "updatedAt": "2026-12-31T19:59:00Z",
       "starredAt": "2026-08-10T06:10:28Z",
       "category": "AI"
     },
@@ -8999,7 +8999,7 @@
       "htmlUrl": "https://github.com/Meekdai/Gmeek",
       "description": "Gmeek is a Blog All in Github",
       "language": "Python",
-      "stars": 2382,
+      "stars": 2381,
       "forks": 375,
       "topics": [
         "blog",
@@ -9009,7 +9009,7 @@
         "issues-blog"
       ],
       "homepage": "https://meekdai.github.io",
-      "updatedAt": "2026-12-31T07:02:10Z",
+      "updatedAt": "2026-12-31T15:47:57Z",
       "starredAt": "2025-10-16T07:27:07Z",
       "category": "Backend"
     },
@@ -9123,11 +9123,11 @@
       "htmlUrl": "https://github.com/huami1314/Facet",
       "description": "iOS Wallet card face, status bar & system customization utility (iOS 26.0–27.4 beta & TrollStore)",
       "language": "Swift",
-      "stars": 2250,
+      "stars": 2263,
       "forks": 181,
       "topics": [],
       "homepage": "",
-      "updatedAt": "2026-12-31T13:24:26Z",
+      "updatedAt": "2026-12-31T21:46:50Z",
       "starredAt": "2026-12-17T17:57:59Z",
       "category": "Mobile"
     },
@@ -9155,11 +9155,11 @@
       "htmlUrl": "https://github.com/tiantianGPU/reg-factory",
       "description": "gmail兑换地址",
       "language": "Python",
-      "stars": 2157,
+      "stars": 2159,
       "forks": 816,
       "topics": [],
       "homepage": "https://gmails.tiantianai.pro/",
-      "updatedAt": "2026-12-31T09:39:38Z",
+      "updatedAt": "2026-12-31T18:53:47Z",
       "starredAt": "2026-06-28T12:50:38Z",
       "category": "AI"
     },
@@ -9267,7 +9267,7 @@
       "description": "Turn your Telegram Channel into a MicroBlog.",
       "language": "CSS",
       "stars": 2097,
-      "forks": 1028,
+      "forks": 1027,
       "topics": [
         "astro",
         "blog",
@@ -9293,7 +9293,7 @@
       "forks": 728,
       "topics": [],
       "homepage": "",
-      "updatedAt": "2026-12-28T18:20:03Z",
+      "updatedAt": "2026-12-31T22:11:38Z",
       "starredAt": "2024-04-17T09:57:53Z",
       "category": "Other"
     },
@@ -9338,7 +9338,7 @@
       "description": "Get a 1Password team account for free to support your open source initiatives!",
       "language": "Go",
       "stars": 2026,
-      "forks": 833,
+      "forks": 832,
       "topics": [],
       "homepage": "",
       "updatedAt": "2026-12-31T13:17:45Z",
@@ -9377,7 +9377,7 @@
       "description": "An SMS-forwarding Robot Running on Your Android Device.",
       "language": "Kotlin",
       "stars": 1978,
-      "forks": 209,
+      "forks": 210,
       "topics": [
         "android",
         "phone",
@@ -9440,7 +9440,7 @@
       "htmlUrl": "https://github.com/gitcoffee-os/postbot",
       "description": "PostBot 内容同步助手 一款开源的多平台内容同步分发生产力工具。 支持将文章、笔记、动态、图片、视频、音频等内容，一键同步发布至主流媒体平台。覆盖微信/微博/今日头条/小红书/知乎/百家号/企鹅号/视频号/抖音/快手/哔哩哔哩（B站）等国内主流媒体平台，可轻松扩展兼容 X（Twitter）、Facebook、Instagram、TikTok、YouTube、LinkedIn 等国际媒体平台。",
       "language": "TypeScript",
-      "stars": 1934,
+      "stars": 1937,
       "forks": 271,
       "topics": [
         "article",
@@ -9463,7 +9463,7 @@
         "video"
       ],
       "homepage": "",
-      "updatedAt": "2026-12-31T12:54:31Z",
+      "updatedAt": "2026-12-31T19:43:30Z",
       "starredAt": "2026-03-24T01:02:31Z",
       "category": "DevOps"
     },
@@ -9475,7 +9475,7 @@
       "htmlUrl": "https://github.com/caezium/burrow",
       "description": "🐹 Cleanup, app management, maintenance, disk analysis, and live status in one free, open-source, native Mac app + extensive support for AI agents.",
       "language": "Swift",
-      "stars": 1903,
+      "stars": 1902,
       "forks": 187,
       "topics": [
         "cleaner",
@@ -9492,7 +9492,7 @@
         "winui3"
       ],
       "homepage": "https://burrow.computer",
-      "updatedAt": "2026-12-31T06:09:23Z",
+      "updatedAt": "2026-12-31T17:55:51Z",
       "starredAt": "2026-06-10T03:38:30Z",
       "category": "AI"
     },
@@ -9617,7 +9617,7 @@
       "description": "VibeVoice: Expressive, longform conversational speech synthesis. (Community fork)",
       "language": "Python",
       "stars": 1707,
-      "forks": 807,
+      "forks": 808,
       "topics": [],
       "homepage": "https://discord.gg/ZDEYTTRxWG",
       "updatedAt": "2026-12-29T00:07:45Z",
@@ -9648,11 +9648,11 @@
       "htmlUrl": "https://github.com/Akegarasu/stable-diffusion-inspector",
       "description": "read pnginfo in stable diffusion generated images / inspect models",
       "language": "Vue",
-      "stars": 1671,
+      "stars": 1670,
       "forks": 125,
       "topics": [],
       "homepage": "http://spell.novelai.dev",
-      "updatedAt": "2026-12-31T07:23:42Z",
+      "updatedAt": "2026-12-31T18:59:19Z",
       "starredAt": "2023-04-12T09:34:59Z",
       "category": "AI"
     },
@@ -9719,7 +9719,7 @@
       "htmlUrl": "https://github.com/BinTianqi/OwnDroid",
       "description": "使用安卓Device owner特权管理你的设备。Use Android Device owner privilege to manage your device.",
       "language": "Kotlin",
-      "stars": 1614,
+      "stars": 1617,
       "forks": 95,
       "topics": [
         "android",
@@ -9727,7 +9727,7 @@
         "kotlin"
       ],
       "homepage": "https://bintianqi.com/OwnDroid",
-      "updatedAt": "2026-12-31T11:43:46Z",
+      "updatedAt": "2026-12-31T15:09:32Z",
       "starredAt": "2026-06-02T07:00:16Z",
       "category": "Mobile"
     },
@@ -9739,7 +9739,7 @@
       "htmlUrl": "https://github.com/TransparentLC/realesrgan-gui",
       "description": "实用、美观的 Real-ESRGAN 图形界面，同时支持 Windows、Ubuntu 和 macOS 平台。现在也支持 Real-CUGAN 了！(Cross-platform GUI for image upscaler Real-ESRGAN with additional features. Now with Real-CUGAN support!)",
       "language": "Python",
-      "stars": 1567,
+      "stars": 1568,
       "forks": 83,
       "topics": [
         "cross-platform",
@@ -9750,7 +9750,7 @@
         "upscaling"
       ],
       "homepage": "http://akarin.dev/realesrgan-gui/",
-      "updatedAt": "2026-12-31T03:29:52Z",
+      "updatedAt": "2026-12-31T18:45:08Z",
       "starredAt": "2023-02-27T05:33:59Z",
       "category": "Frontend"
     },
@@ -9762,7 +9762,7 @@
       "htmlUrl": "https://github.com/auroral-ui/hexo-theme-aurora",
       "description": "🏳️‍🌈 Futuristic auroral Hexo theme.",
       "language": "Vue",
-      "stars": 1550,
+      "stars": 1549,
       "forks": 208,
       "topics": [
         "aurora",
@@ -9778,7 +9778,7 @@
         "valine-plugins"
       ],
       "homepage": "https://blog.bennyxguo.com",
-      "updatedAt": "2026-12-30T07:20:47Z",
+      "updatedAt": "2026-12-31T15:12:15Z",
       "starredAt": "2024-10-14T14:30:54Z",
       "category": "Frontend"
     },
@@ -10056,7 +10056,7 @@
       "htmlUrl": "https://github.com/LinXiaoTao/FuckClaude",
       "description": "Free local browser fingerprint, IP purity & locale consistency checker for Claude, plus anti-ban guides and Chrome extension.",
       "language": "TypeScript",
-      "stars": 1332,
+      "stars": 1333,
       "forks": 119,
       "topics": [
         "anthropic",
@@ -10067,7 +10067,7 @@
         "ip-checker"
       ],
       "homepage": "https://fuck-claude.vercel.app",
-      "updatedAt": "2026-12-31T09:14:25Z",
+      "updatedAt": "2026-12-31T15:58:46Z",
       "starredAt": "2026-07-10T10:37:21Z",
       "category": "Frontend"
     },
@@ -10128,7 +10128,7 @@
       "description": "PicLite 图轻 — 本地优先的跨平台图片与 GIF 压缩工具，支持悬浮窗、封面制作和 MCP / AI 接入。Privacy-first image & GIF compression for Web, Windows, macOS and Linux, with floating results, cover creation and MCP / AI integration.",
       "language": "TypeScript",
       "stars": 1328,
-      "forks": 84,
+      "forks": 85,
       "topics": [],
       "homepage": "https://amiaoapp.github.io/PicLite/",
       "updatedAt": "2026-12-31T12:33:28Z",
@@ -10165,11 +10165,11 @@
       "htmlUrl": "https://github.com/jingcheng-chen/rhinomcp",
       "description": "RhinoMCP connects Rhino 3D to AI Agent through the Model Context Protocol (MCP)",
       "language": "Python",
-      "stars": 1299,
+      "stars": 1300,
       "forks": 117,
       "topics": [],
       "homepage": "",
-      "updatedAt": "2026-12-31T12:52:36Z",
+      "updatedAt": "2026-12-31T17:37:21Z",
       "starredAt": "2026-05-07T01:53:18Z",
       "category": "AI"
     },
@@ -10393,7 +10393,7 @@
       "description": "Mobile app for Chatwoot - React Native",
       "language": "TypeScript",
       "stars": 1122,
-      "forks": 584,
+      "forks": 586,
       "topics": [
         "android",
         "chatwoot",
@@ -10440,6 +10440,43 @@
       "category": "Mobile"
     },
     {
+      "id": 1434676402,
+      "fullName": "2hjaito/davish",
+      "name": "davish",
+      "owner": "2hjaito",
+      "htmlUrl": "https://github.com/2hjaito/davish",
+      "description": "Your server, as a desktop. A lightweight SSH client with an OS-like UI, for macOS, Windows, Linux, Android and iOS. Nothing to install on the server.",
+      "language": "Go",
+      "stars": 1096,
+      "forks": 97,
+      "topics": [
+        "android",
+        "desktop-app",
+        "devops",
+        "docker",
+        "golang",
+        "homelab",
+        "ios",
+        "linux",
+        "macos",
+        "self-hosted",
+        "server-management",
+        "server-monitor",
+        "sftp",
+        "ssh",
+        "ssh-client",
+        "svelte",
+        "sysadmin",
+        "terminal",
+        "wails",
+        "windows"
+      ],
+      "homepage": "https://davish.app",
+      "updatedAt": "2026-12-31T22:47:13Z",
+      "starredAt": "2026-12-29T07:35:48Z",
+      "category": "AI"
+    },
+    {
       "id": 644351982,
       "fullName": "WangRongsheng/XrayGLM",
       "name": "XrayGLM",
@@ -10477,43 +10514,6 @@
       "updatedAt": "2026-12-17T09:38:52Z",
       "starredAt": "2020-03-21T10:05:53Z",
       "category": "Data"
-    },
-    {
-      "id": 1434676402,
-      "fullName": "2hjaito/davish",
-      "name": "davish",
-      "owner": "2hjaito",
-      "htmlUrl": "https://github.com/2hjaito/davish",
-      "description": "Your server, as a desktop. A lightweight SSH client with an OS-like UI, for macOS, Windows, Linux, Android and iOS. Nothing to install on the server.",
-      "language": "Go",
-      "stars": 1066,
-      "forks": 97,
-      "topics": [
-        "android",
-        "desktop-app",
-        "devops",
-        "docker",
-        "golang",
-        "homelab",
-        "ios",
-        "linux",
-        "macos",
-        "self-hosted",
-        "server-management",
-        "server-monitor",
-        "sftp",
-        "ssh",
-        "ssh-client",
-        "svelte",
-        "sysadmin",
-        "terminal",
-        "wails",
-        "windows"
-      ],
-      "homepage": "https://davish.app",
-      "updatedAt": "2026-12-31T13:21:42Z",
-      "starredAt": "2026-12-29T07:35:48Z",
-      "category": "AI"
     },
     {
       "id": 437055168,
@@ -10627,7 +10627,7 @@
       "htmlUrl": "https://github.com/develon2015/Youtube-dl-REST",
       "description": "Youtube & BiliBili 视频在线解析下载 -- Website for downloading Youtube & BiliBili videos. ",
       "language": "JavaScript",
-      "stars": 972,
+      "stars": 971,
       "forks": 196,
       "topics": [
         "bilibili",
@@ -10639,7 +10639,7 @@
         "yt-dlp"
       ],
       "homepage": "https://y2b.455556.xyz",
-      "updatedAt": "2026-12-30T16:23:47Z",
+      "updatedAt": "2026-12-31T14:50:03Z",
       "starredAt": "2021-03-26T11:03:00Z",
       "category": "Backend"
     },
@@ -10905,7 +10905,7 @@
       "description": "Ultimate Vocal Remover 5 with Gradio UI. Separate an audio file into various stems, using multiple models",
       "language": "Python",
       "stars": 850,
-      "forks": 76,
+      "forks": 75,
       "topics": [
         "audio",
         "gradio-python-app",
@@ -10916,7 +10916,7 @@
         "vocal-remover"
       ],
       "homepage": "https://huggingface.co/spaces/TheStinger/UVR5_UI",
-      "updatedAt": "2026-12-31T04:13:34Z",
+      "updatedAt": "2026-12-31T21:42:11Z",
       "starredAt": "2025-02-27T16:04:24Z",
       "category": "AI"
     },
@@ -11015,30 +11015,6 @@
       "category": "AI"
     },
     {
-      "id": 774927799,
-      "fullName": "MrXujiang/next-admin",
-      "name": "next-admin",
-      "owner": "MrXujiang",
-      "htmlUrl": "https://github.com/MrXujiang/next-admin",
-      "description": "An out-of-the-box admin based on NextJS and AntDesign | 一款基于nextjs+antd5.0的中后台系统",
-      "language": "TypeScript",
-      "stars": 792,
-      "forks": 181,
-      "topics": [
-        "ant-design",
-        "antd",
-        "h5-dooring",
-        "next-auth",
-        "nextjs",
-        "nextjs14",
-        "react"
-      ],
-      "homepage": "http://pxcharts.com",
-      "updatedAt": "2026-12-26T20:19:55Z",
-      "starredAt": "2024-12-18T17:30:51Z",
-      "category": "Frontend"
-    },
-    {
       "id": 1286249203,
       "fullName": "henjicc/say-it",
       "name": "say-it",
@@ -11046,8 +11022,8 @@
       "htmlUrl": "https://github.com/henjicc/say-it",
       "description": "开源免费 AI 语音工具：本地离线/在线听写润色、悬浮球、选区改写、看屏助手与字幕校对 | Free open-source AI voice tool for offline/cloud dictation, polishing, voice rewrite, screen assistant & subtitles",
       "language": "Rust",
-      "stars": 788,
-      "forks": 45,
+      "stars": 794,
+      "forks": 46,
       "topics": [
         "ai",
         "asr",
@@ -11070,9 +11046,33 @@
         "windows"
       ],
       "homepage": "https://henjicc.com/t/sayit/",
-      "updatedAt": "2026-12-31T12:58:15Z",
+      "updatedAt": "2026-12-31T20:19:37Z",
       "starredAt": "2026-12-19T16:10:46Z",
       "category": "AI"
+    },
+    {
+      "id": 774927799,
+      "fullName": "MrXujiang/next-admin",
+      "name": "next-admin",
+      "owner": "MrXujiang",
+      "htmlUrl": "https://github.com/MrXujiang/next-admin",
+      "description": "An out-of-the-box admin based on NextJS and AntDesign | 一款基于nextjs+antd5.0的中后台系统",
+      "language": "TypeScript",
+      "stars": 792,
+      "forks": 181,
+      "topics": [
+        "ant-design",
+        "antd",
+        "h5-dooring",
+        "next-auth",
+        "nextjs",
+        "nextjs14",
+        "react"
+      ],
+      "homepage": "http://pxcharts.com",
+      "updatedAt": "2026-12-26T20:19:55Z",
+      "starredAt": "2024-12-18T17:30:51Z",
+      "category": "Frontend"
     },
     {
       "id": 134492896,
@@ -11185,8 +11185,8 @@
       "htmlUrl": "https://github.com/tover0314-w/opentypeless",
       "description": "Open-source AI voice typing for macOS, Windows, and Linux. Press a hotkey, speak naturally, get polished text in any app.",
       "language": "Rust",
-      "stars": 758,
-      "forks": 153,
+      "stars": 759,
+      "forks": 152,
       "topics": [
         "ai",
         "ai-tools",
@@ -11210,7 +11210,7 @@
         "windows"
       ],
       "homepage": "https://www.opentypeless.com/en",
-      "updatedAt": "2026-12-31T09:44:06Z",
+      "updatedAt": "2026-12-31T15:11:16Z",
       "starredAt": "2026-08-21T03:16:06Z",
       "category": "AI"
     },
@@ -11469,7 +11469,7 @@
       "description": "reference architecture for building a travel application with GPT3",
       "language": "TypeScript",
       "stars": 544,
-      "forks": 107,
+      "forks": 106,
       "topics": [
         "artificial-intelligence",
         "gpt-3",
@@ -12384,22 +12384,6 @@
       "category": "Frontend"
     },
     {
-      "id": 198174457,
-      "fullName": "dchijack/Travel-Mini-Program",
-      "name": "Travel-Mini-Program",
-      "owner": "dchijack",
-      "htmlUrl": "https://github.com/dchijack/Travel-Mini-Program",
-      "description": "基于 WordPress Mini Program API 插件创建的 WordPress 小程序之 Travel 主题，包括微信小程序、 QQ 小程序、百度智能小程序及今日头条小程序。",
-      "language": "JavaScript",
-      "stars": 241,
-      "forks": 86,
-      "topics": [],
-      "homepage": "https://www.imahui.com",
-      "updatedAt": "2026-12-31T10:38:18Z",
-      "starredAt": "2020-05-19T02:39:05Z",
-      "category": "Backend"
-    },
-    {
       "id": 1468240991,
       "fullName": "crismakes/Seven",
       "name": "Seven",
@@ -12407,7 +12391,7 @@
       "htmlUrl": "https://github.com/crismakes/Seven",
       "description": "Native macOS menu bar app for AI translation, screenshots, screen recording, clipboard history, and on-device OCR. 原生 macOS 菜单栏工具：AI 翻译、截图标注、录屏、剪贴板管理与本机 OCR。",
       "language": "Swift",
-      "stars": 240,
+      "stars": 242,
       "forks": 33,
       "topics": [
         "ai-translation",
@@ -12432,9 +12416,25 @@
         "translator"
       ],
       "homepage": "https://appseven.top",
-      "updatedAt": "2026-12-31T11:26:58Z",
+      "updatedAt": "2026-12-31T16:14:36Z",
       "starredAt": "2026-12-20T05:46:13Z",
       "category": "AI"
+    },
+    {
+      "id": 198174457,
+      "fullName": "dchijack/Travel-Mini-Program",
+      "name": "Travel-Mini-Program",
+      "owner": "dchijack",
+      "htmlUrl": "https://github.com/dchijack/Travel-Mini-Program",
+      "description": "基于 WordPress Mini Program API 插件创建的 WordPress 小程序之 Travel 主题，包括微信小程序、 QQ 小程序、百度智能小程序及今日头条小程序。",
+      "language": "JavaScript",
+      "stars": 241,
+      "forks": 86,
+      "topics": [],
+      "homepage": "https://www.imahui.com",
+      "updatedAt": "2026-12-31T10:38:18Z",
+      "starredAt": "2020-05-19T02:39:05Z",
+      "category": "Backend"
     },
     {
       "id": 1416121402,
@@ -12547,11 +12547,11 @@
       "htmlUrl": "https://github.com/netcccyun/wxredirect",
       "description": "微信公众号多域名回调系统",
       "language": "PHP",
-      "stars": 194,
+      "stars": 195,
       "forks": 61,
       "topics": [],
       "homepage": "",
-      "updatedAt": "2026-12-26T15:00:52Z",
+      "updatedAt": "2026-12-31T14:38:53Z",
       "starredAt": "2024-05-20T06:48:27Z",
       "category": "Other"
     },
@@ -13037,7 +13037,7 @@
       "description": "OpenCore EFI and reference material for the ASUS STRIX B450-I motherboard.",
       "language": "",
       "stars": 116,
-      "forks": 16,
+      "forks": 15,
       "topics": [
         "efi",
         "hackintosh",
@@ -13405,7 +13405,7 @@
       "description": "React Native widget for Chatwoot",
       "language": "JavaScript",
       "stars": 83,
-      "forks": 54,
+      "forks": 55,
       "topics": [],
       "homepage": "https://www.npmjs.com/package/@chatwoot/react-native-widget",
       "updatedAt": "2026-12-24T08:15:17Z",
@@ -14389,7 +14389,7 @@
         "winpe"
       ],
       "homepage": "https://uefi.gahingwoo.com/windows/",
-      "updatedAt": "2026-12-31T11:15:08Z",
+      "updatedAt": "2026-12-31T14:15:35Z",
       "starredAt": "2026-12-11T11:36:53Z",
       "category": "AI"
     },
